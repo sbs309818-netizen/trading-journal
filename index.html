@@ -26,6 +26,7 @@
       --text:#191f28;
       --muted:#5b6777;
       --subtle:#6f7c8c;
+      /* 의미 색(한국 증시 표준): 수익·승 = 빨강, 손실·패 = 파랑 */
       --up:#d92d20;
       --up-bg:rgba(217,45,32,.10);
       --down:#1b64da;
@@ -40,14 +41,13 @@
       --warn:#b45309;
       --bar-from:#3b82f6;
       --bar-to:#1d4ed8;
-      --dpnl-pos:#047857;
-      --dpnl-neg:#dc2626;
-      --dpnl-win:#047857;
-      --dpnl-loss:#dc2626;
-      --dpnl-bar-pos-a:#34d399;
-      --dpnl-bar-pos-b:#3b82f6;
-      --dpnl-bar-neg-a:#ef4444;
-      --dpnl-bar-neg-b:#b91c1c;
+      /* 일자별 손익 막대: 위(수익)=빨강, 아래(손실)=파랑 */
+      --dpnl-bar-pos-a:#f04438;
+      --dpnl-bar-pos-b:#b42318;
+      --dpnl-bar-neg-a:#3b82f6;
+      --dpnl-bar-neg-b:#1d4ed8;
+      --dpnl-track-pos:rgba(217,45,32,.06);
+      --dpnl-track-neg:rgba(27,100,218,.06);
       --shadow:0 1px 2px rgba(16,24,40,.05), 0 6px 18px rgba(16,24,40,.05);
       --backdrop:rgba(15,23,42,.45);
       --safe-b: env(safe-area-inset-bottom, 0px);
@@ -75,14 +75,12 @@
         --warn:#fbbf24;
         --bar-from:#5b9bff;
         --bar-to:#2563eb;
-        --dpnl-pos:#34d399;
-        --dpnl-neg:#f87171;
-        --dpnl-win:#34d399;
-        --dpnl-loss:#f87171;
-        --dpnl-bar-pos-a:#34d399;
-        --dpnl-bar-pos-b:#60a5fa;
-        --dpnl-bar-neg-a:#f87171;
-        --dpnl-bar-neg-b:#b91c1c;
+        --dpnl-bar-pos-a:#ff8a80;
+        --dpnl-bar-pos-b:#f04438;
+        --dpnl-bar-neg-a:#7cb3ff;
+        --dpnl-bar-neg-b:#3b82f6;
+        --dpnl-track-pos:rgba(255,107,97,.09);
+        --dpnl-track-neg:rgba(104,166,255,.09);
         --shadow:0 1px 3px rgba(0,0,0,.4);
         --backdrop:rgba(0,0,0,.6);
       }
@@ -216,7 +214,7 @@
     .dpnl-col { min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; }
     .dpnl-track {
       position: relative; height: 144px; border-radius: 10px;
-      background: linear-gradient(180deg, rgba(16,185,129,.05), transparent 49%, transparent 51%, rgba(239,68,68,.05));
+      background: linear-gradient(180deg, var(--dpnl-track-pos), transparent 49%, transparent 51%, var(--dpnl-track-neg));
     }
     .dpnl-track::before {
       content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--border);
@@ -234,8 +232,8 @@
     }
     .dpnl-hl { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 10px 2px 0; font-size: 12.5px; color: var(--muted); }
     .dpnl-hl b { font-weight: 800; }
-    .dpnl-pos { color: var(--dpnl-pos); }
-    .dpnl-neg { color: var(--dpnl-neg); }
+    .dpnl-pos { color: var(--up); }
+    .dpnl-neg { color: var(--down); }
     .dpnl-flat { color: var(--muted); }
     .dpnl-table-wrap {
       margin-top: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch;
@@ -269,8 +267,8 @@
     }
     .dpnl-row.open .dpnl-chev { transform: rotate(180deg); }
     .dpnl-record-inner { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-size: 11.5px; line-height: 1.25; }
-    .dpnl-win { color: var(--dpnl-win); }
-    .dpnl-loss { color: var(--dpnl-loss); }
+    .dpnl-win { color: var(--up); }
+    .dpnl-loss { color: var(--down); }
     .dpnl-day-total, .dpnl-cum { font-weight: 800; }
     .dpnl-rate { color: var(--muted); }
     .dpnl-detail-row > td { padding: 0; border-top: 1px solid var(--border); background: var(--surface-2); }
