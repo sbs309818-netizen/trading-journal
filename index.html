@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>단타 매매일지</title>
-  <meta name="description" content="단타 매매 기록 · 목표 500만 원 달성률 · 일별 요약 · JSON 백업">
+  <meta name="description" content="단타 매매 기록 · 목표 500만 원 달성률 · 일자별 손익 · JSON 백업">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f7">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1015">
@@ -40,6 +40,14 @@
       --warn:#b45309;
       --bar-from:#3b82f6;
       --bar-to:#1d4ed8;
+      --dpnl-pos:#047857;
+      --dpnl-neg:#dc2626;
+      --dpnl-win:#047857;
+      --dpnl-loss:#dc2626;
+      --dpnl-bar-pos-a:#34d399;
+      --dpnl-bar-pos-b:#3b82f6;
+      --dpnl-bar-neg-a:#ef4444;
+      --dpnl-bar-neg-b:#b91c1c;
       --shadow:0 1px 2px rgba(16,24,40,.05), 0 6px 18px rgba(16,24,40,.05);
       --backdrop:rgba(15,23,42,.45);
       --safe-b: env(safe-area-inset-bottom, 0px);
@@ -67,6 +75,14 @@
         --warn:#fbbf24;
         --bar-from:#5b9bff;
         --bar-to:#2563eb;
+        --dpnl-pos:#34d399;
+        --dpnl-neg:#f87171;
+        --dpnl-win:#34d399;
+        --dpnl-loss:#f87171;
+        --dpnl-bar-pos-a:#34d399;
+        --dpnl-bar-pos-b:#60a5fa;
+        --dpnl-bar-neg-a:#f87171;
+        --dpnl-bar-neg-b:#b91c1c;
         --shadow:0 1px 3px rgba(0,0,0,.4);
         --backdrop:rgba(0,0,0,.6);
       }
@@ -186,6 +202,92 @@
     .stat-value { font-size: 24px; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; overflow-wrap: anywhere; }
     .stat-value.small { font-size: 19px; }
     .stat-sub { font-size: 12.5px; color: var(--muted); }
+
+    /* ---------- daily pnl ---------- */
+    .dpnl-chart-scroll {
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      margin: 2px -2px 0; padding: 2px 2px 0;
+    }
+    .dpnl-chart { min-height: 168px; }
+    .dpnl-chart-inner {
+      display: grid; grid-template-columns: repeat(var(--cols, 1), minmax(25px, 1fr));
+      gap: 3px; min-width: calc(var(--cols, 1) * 28px); align-items: end;
+    }
+    .dpnl-col { min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; }
+    .dpnl-track {
+      position: relative; height: 144px; border-radius: 10px;
+      background: linear-gradient(180deg, rgba(16,185,129,.05), transparent 49%, transparent 51%, rgba(239,68,68,.05));
+    }
+    .dpnl-track::before {
+      content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--border);
+    }
+    .dpnl-bar {
+      position: absolute; left: 50%; width: 66%; max-width: 24px; min-height: 3px;
+      transform: translateX(-50%); border-radius: 5px;
+    }
+    .dpnl-bar.pos { bottom: 50%; background: linear-gradient(180deg, var(--dpnl-bar-pos-a) 0%, var(--dpnl-bar-pos-b) 100%); }
+    .dpnl-bar.neg { top: 50%; background: linear-gradient(180deg, var(--dpnl-bar-neg-a) 0%, var(--dpnl-bar-neg-b) 100%); border-radius: 2px 2px 5px 5px; }
+    .dpnl-bar.flat { bottom: calc(50% - 1px); height: 3px !important; background: var(--subtle); border-radius: 999px; }
+    .dpnl-x {
+      text-align: center; font-size: 10px; font-weight: 700; color: var(--muted);
+      white-space: nowrap; letter-spacing: -.03em; font-variant-numeric: tabular-nums;
+    }
+    .dpnl-hl { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 10px 2px 0; font-size: 12.5px; color: var(--muted); }
+    .dpnl-hl b { font-weight: 800; }
+    .dpnl-pos { color: var(--dpnl-pos); }
+    .dpnl-neg { color: var(--dpnl-neg); }
+    .dpnl-flat { color: var(--muted); }
+    .dpnl-table-wrap {
+      margin-top: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border); border-radius: 14px;
+    }
+    .dpnl-table {
+      width: 100%; min-width: 286px; border-collapse: collapse; table-layout: fixed;
+      font-variant-numeric: tabular-nums;
+    }
+    .dpnl-table th, .dpnl-table td { padding: 0 4px; text-align: right; vertical-align: middle; }
+    .dpnl-table thead th {
+      height: 38px; background: var(--surface-2); color: var(--muted);
+      font-size: 11.5px; font-weight: 700; white-space: nowrap;
+    }
+    .dpnl-table thead th:first-child, .dpnl-table tbody th { text-align: left; }
+    .dpnl-row { cursor: pointer; transition: background .12s ease; }
+    .dpnl-row:hover { background: var(--surface-2); }
+    .dpnl-row:active { background: var(--chip-bg); }
+    .dpnl-row td, .dpnl-row th {
+      height: 52px; border-top: 1px solid var(--border);
+      font-size: 12.5px; font-weight: 700; white-space: nowrap;
+    }
+    .dpnl-date-btn {
+      display: flex; align-items: center; gap: 3px; width: 100%; min-height: 44px; padding: 0;
+      border: 0; background: transparent; color: var(--text);
+      font-family: inherit; font-size: 12.5px; font-weight: 800; text-align: left; white-space: nowrap;
+    }
+    .dpnl-chev {
+      color: var(--subtle); font-size: 10px; transition: transform .15s ease;
+      display: inline-block; margin-left: auto;
+    }
+    .dpnl-row.open .dpnl-chev { transform: rotate(180deg); }
+    .dpnl-record-inner { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-size: 11.5px; line-height: 1.25; }
+    .dpnl-win { color: var(--dpnl-win); }
+    .dpnl-loss { color: var(--dpnl-loss); }
+    .dpnl-day-total, .dpnl-cum { font-weight: 800; }
+    .dpnl-rate { color: var(--muted); }
+    .dpnl-detail-row > td { padding: 0; border-top: 1px solid var(--border); background: var(--surface-2); }
+    .dpnl-detail { padding: 4px 8px 6px; }
+    .dpnl-detail-item {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 9px 4px; text-align: left;
+    }
+    .dpnl-detail-item + .dpnl-detail-item { border-top: 1px dashed var(--border); }
+    .dpnl-detail-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .dpnl-detail-name { font-size: 13px; font-weight: 800; color: var(--text); overflow-wrap: anywhere; }
+    .dpnl-detail-sector { font-size: 11px; color: var(--subtle); overflow-wrap: anywhere; }
+    .dpnl-detail-meta { font-size: 11.5px; color: var(--muted); overflow-wrap: anywhere; }
+    .dpnl-detail-memo { font-size: 11.5px; color: var(--text); line-height: 1.45; overflow-wrap: anywhere; }
+    .dpnl-detail-pnl { font-size: 13px; font-weight: 800; white-space: nowrap; padding-top: 1px; }
+    .dpnl-note { margin: 10px 2px 0; font-size: 12px; line-height: 1.5; color: var(--subtle); }
+    .dpnl-empty { padding: 26px 10px; text-align: center; color: var(--muted); font-size: 13px; }
+    .dpnl-empty-cell { height: 64px; text-align: center !important; color: var(--muted); font-size: 12.5px; }
 
     /* ---------- form ---------- */
     .edit-banner {
@@ -489,6 +591,37 @@
     </div>
   </section>
 
+  <!-- ===== 일자별 손익 ===== -->
+  <section class="panel daily-pnl" id="dailyPnlPanel" aria-labelledby="dailyPnlTitle">
+    <div class="section-head">
+      <h2 id="dailyPnlTitle">일자별 손익</h2>
+      <span class="section-tag" id="dailyPnlTag">계산 중…</span>
+    </div>
+    <div class="dpnl-chart-scroll">
+      <div class="dpnl-chart" id="dailyPnlChart" role="img" aria-label="일자별 손익 막대 차트"></div>
+    </div>
+    <div class="dpnl-hl" id="dailyPnlHl"></div>
+    <div class="dpnl-table-wrap">
+      <table class="dpnl-table">
+        <caption class="sr-only">일자별 손익 요약 표 (금액 단위: 원)</caption>
+        <colgroup>
+          <col style="width:30%"><col style="width:13%"><col style="width:21%"><col style="width:22%"><col style="width:14%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">날짜</th>
+            <th scope="col">승/패</th>
+            <th scope="col">일 손익</th>
+            <th scope="col">누적 손익</th>
+            <th scope="col">승률</th>
+          </tr>
+        </thead>
+        <tbody id="dailyPnlBody"></tbody>
+      </table>
+    </div>
+    <p class="dpnl-note">금액은 원 단위예요. 날짜 행을 누르면 그날 종목 내역이 펼쳐져요. 누적 손익은 날짜순 합계예요.</p>
+  </section>
+
   <!-- ===== 빠른 매매 기록 ===== -->
   <section class="panel" id="formPanel" aria-labelledby="formTitle">
     <div class="section-head">
@@ -679,6 +812,12 @@
     return sign + fmt(Math.abs(n)) + '원';
   }
 
+  function fmtSignedNum(n) {
+    n = toInt(n);
+    var sign = n > 0 ? '+' : (n < 0 ? '\u2212' : '');
+    return sign + fmt(Math.abs(n));
+  }
+
   function pnlClass(n) { return n > 0 ? 'up' : (n < 0 ? 'down' : 'flat'); }
 
   function pctText(pnl, buy) {
@@ -715,6 +854,12 @@
     var d = parseDate(s);
     var showYear = withYear === true || d.getFullYear() !== new Date().getFullYear();
     return (showYear ? d.getFullYear() + '.' : '') + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) + ' (' + WEEKDAYS[d.getDay()] + ')';
+  }
+
+  function dateShortLabel(s) {
+    if (!isDateStr(s)) return s || '';
+    var d = parseDate(s);
+    return pad2(d.getMonth() + 1) + '.' + pad2(d.getDate());
   }
 
   function monthLabel(ym) {
@@ -813,6 +958,7 @@
   var currentTab = 'list';
   var monthFilterVal = 'all';
   var openDays = {};
+  var openDailyPnl = {};
   var lastFocus = null;
   var toastTimer = null;
 
@@ -907,6 +1053,34 @@
     return s;
   }
 
+  function computeDaily(list) {
+    var groups = new Map();
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i];
+      if (!groups.has(t.date)) groups.set(t.date, []);
+      groups.get(t.date).push(t);
+    }
+    var dates = Array.from(groups.keys()).sort();
+    var cum = 0;
+    var days = [];
+    for (var j = 0; j < dates.length; j++) {
+      var date = dates[j];
+      var items = groups.get(date);
+      var st = computeStats(items);
+      cum += st.total;
+      var decided = st.wins + st.losses;
+      days.push({
+        date: date,
+        items: items,
+        st: st,
+        total: st.total,
+        cum: cum,
+        winRate: decided > 0 ? (st.wins / decided) * 100 : null
+      });
+    }
+    return days;
+  }
+
   // ---------------------------------------------------------------- render: dashboard
   function setSignedText(el, n) {
     el.textContent = fmtSigned(n);
@@ -966,6 +1140,110 @@
     var ms = computeStats(monthList);
     setSignedText(byId('monthPnl'), ms.total);
     byId('monthSub').textContent = Number(ym.slice(5)) + '월 · ' + ms.count + '건';
+  }
+
+  // ---------------------------------------------------------------- render: daily pnl
+  function dpnlPnlClass(n) { return n > 0 ? 'dpnl-pos' : (n < 0 ? 'dpnl-neg' : 'dpnl-flat'); }
+
+  function dailyPnlDetailHtml(items) {
+    var html = '<div class="dpnl-detail">';
+    for (var i = 0; i < items.length; i++) {
+      var t = items[i];
+      var meta = t.buy > 0 ? '매수 ' + fmtWon(t.buy) : '매수금액 미상';
+      var rate = pctText(t.pnl, t.buy);
+      if (rate) meta += ' · ' + rate;
+      html += '<div class="dpnl-detail-item">' +
+          '<div class="dpnl-detail-main">' +
+            '<span class="dpnl-detail-name">' + esc(t.name) + '</span>' +
+            (t.sector ? '<span class="dpnl-detail-sector">' + esc(t.sector) + '</span>' : '') +
+            '<span class="dpnl-detail-meta">' + esc(meta) + '</span>' +
+            (t.memo ? '<span class="dpnl-detail-memo">' + esc(t.memo) + '</span>' : '') +
+          '</div>' +
+          '<span class="dpnl-detail-pnl ' + dpnlPnlClass(t.pnl) + '">' + esc(fmtSigned(t.pnl)) + '</span>' +
+        '</div>';
+    }
+    return html + '</div>';
+  }
+
+  function dailyPnlRowHtml(d) {
+    var open = !!openDailyPnl[d.date];
+    var rateText = d.winRate === null ? '—' : d.winRate.toFixed(1) + '%';
+    return '<tr class="dpnl-row' + (open ? ' open' : '') + '" data-act="toggle-daily-pnl" data-day="' + esc(d.date) + '">' +
+        '<th scope="row" class="dpnl-date-cell">' +
+          '<button type="button" class="dpnl-date-btn" data-act="toggle-daily-pnl" data-day="' + esc(d.date) + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="dpnl-detail-' + esc(d.date) + '">' +
+            '<span>' + esc(dateLabel(d.date)) + '</span>' +
+            '<span class="dpnl-chev" aria-hidden="true">▾</span>' +
+          '</button>' +
+        '</th>' +
+        '<td><div class="dpnl-record-inner">' +
+          '<span class="dpnl-win">' + d.st.wins + '승</span>' +
+          '<span class="dpnl-loss">' + d.st.losses + '패</span>' +
+          (d.st.flat ? '<span class="dpnl-flat">' + d.st.flat + '본전</span>' : '') +
+        '</div></td>' +
+        '<td class="dpnl-day-total ' + dpnlPnlClass(d.total) + '">' + esc(fmtSignedNum(d.total)) + '</td>' +
+        '<td class="dpnl-cum ' + dpnlPnlClass(d.cum) + '">' + esc(fmtSignedNum(d.cum)) + '</td>' +
+        '<td class="dpnl-rate">' + esc(rateText) + '</td>' +
+      '</tr>' +
+      '<tr class="dpnl-detail-row" id="dpnl-detail-' + esc(d.date) + '"' + (open ? '' : ' hidden') + '>' +
+        '<td colspan="5">' + dailyPnlDetailHtml(d.items) + '</td>' +
+      '</tr>';
+  }
+
+  function renderDailyPnl(all) {
+    var days = computeDaily(all);
+    var chartEl = byId('dailyPnlChart');
+    var bodyEl = byId('dailyPnlBody');
+    var tagEl = byId('dailyPnlTag');
+    var hlEl = byId('dailyPnlHl');
+
+    if (!days.length) {
+      chartEl.innerHTML = '<div class="dpnl-empty">아직 일자별 손익이 없어요</div>';
+      chartEl.setAttribute('aria-label', '일자별 손익 막대 차트: 기록 없음');
+      hlEl.innerHTML = '';
+      bodyEl.innerHTML = '<tr><td colspan="5" class="dpnl-empty-cell">매매를 기록하면 날짜별 손익이 여기에 쌓여요.</td></tr>';
+      tagEl.textContent = '기록 없음';
+      return;
+    }
+
+    var maxAbs = 0, best = null, worst = null;
+    for (var i = 0; i < days.length; i++) {
+      var d = days[i];
+      var abs = Math.abs(d.total);
+      if (abs > maxAbs) maxAbs = abs;
+      if (d.total > 0 && (!best || d.total > best.total)) best = d;
+      if (d.total < 0 && (!worst || d.total < worst.total)) worst = d;
+    }
+
+    var cols = '';
+    for (var j = 0; j < days.length; j++) {
+      var day = days[j];
+      var cls = day.total > 0 ? 'pos' : (day.total < 0 ? 'neg' : 'flat');
+      var heightPct = maxAbs > 0 ? Math.max(4, (Math.abs(day.total) / maxAbs) * 44) : 0;
+      var style = 'height:' + heightPct.toFixed(2) + '%';
+      cols += '<div class="dpnl-col" title="' + esc(dateLabel(day.date) + ' ' + fmtSigned(day.total)) + '">' +
+          '<div class="dpnl-track"><span class="dpnl-bar ' + cls + '" style="' + style + '"></span></div>' +
+          '<span class="dpnl-x">' + esc(dateShortLabel(day.date)) + '</span>' +
+        '</div>';
+    }
+    chartEl.innerHTML = '<div class="dpnl-chart-inner" style="--cols:' + days.length + '">' + cols + '</div>';
+
+    var aria = days.length + '일 동안의 일자별 손익 막대 차트예요. ';
+    if (best) aria += '최고 수익일 ' + dateLabel(best.date) + ' ' + fmtSigned(best.total) + '. ';
+    if (worst) aria += '최대 손실일 ' + dateLabel(worst.date) + ' ' + fmtSigned(worst.total) + '.';
+    chartEl.setAttribute('aria-label', aria.trim());
+
+    var hl = '';
+    if (best) hl += '<span>최고 수익일 <b class="dpnl-pos">' + esc(dateLabel(best.date) + ' ' + fmtSigned(best.total)) + '</b></span>';
+    if (worst) hl += '<span>최대 손실일 <b class="dpnl-neg">' + esc(dateLabel(worst.date) + ' ' + fmtSigned(worst.total)) + '</b></span>';
+    hlEl.innerHTML = hl;
+
+    var total = days[days.length - 1].cum;
+    var avg = Math.round(total / days.length);
+    tagEl.textContent = days.length + '일 · 평균 ' + fmtSigned(avg);
+
+    var rows = '';
+    for (var k = days.length - 1; k >= 0; k--) rows += dailyPnlRowHtml(days[k]);
+    bodyEl.innerHTML = rows;
   }
 
   // ---------------------------------------------------------------- render: list & daily
@@ -1145,6 +1423,7 @@
   function renderAll() {
     var all = mergedTrades();
     renderDashboard(all);
+    renderDailyPnl(all);
     renderList(all);
     renderSyncInfo();
   }
@@ -1876,6 +2155,15 @@
       var day = btn.getAttribute('data-day');
       openDays[day] = !openDays[day];
       renderList(mergedTrades());
+    });
+    on('dailyPnlBody', 'click', function (e) {
+      var t = e && e.target;
+      var row = (t && t.closest) ? t.closest('[data-act="toggle-daily-pnl"]') : null;
+      if (!row) return;
+      var day = row.getAttribute('data-day');
+      if (!day) return;
+      openDailyPnl[day] = !openDailyPnl[day];
+      renderDailyPnl(mergedTrades());
     });
 
     // delete modal
