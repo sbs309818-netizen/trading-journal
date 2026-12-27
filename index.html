@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>단타 매매일지</title>
+  <meta name="description" content="단타 매매 기록 · 목표 500만 원 달성률 · 일별 요약 · JSON 백업">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f4f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1015">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="매매일지">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoi64uo7YOAIOunpOunpOydvOyngCIsInNob3J0X25hbWUiOiLrp6Trp6Tsnbzsp4AiLCJkZXNjcmlwdGlvbiI6IuuLqO2DgCDrp6Trp6Qg6riw66Gd6rO8IOuqqe2RnCA1MDDrp4wg7JuQIOuLrOyEseuloCIsImxhbmciOiJrbyIsImRpciI6Imx0ciIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwib3JpZW50YXRpb24iOiJwb3J0cmFpdCIsImJhY2tncm91bmRfY29sb3IiOiIjZjJmNGY3IiwidGhlbWVfY29sb3IiOiIjMTkxZjI4IiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0ExTVRJZ05URXlJajQ4Y21WamRDQjNhV1IwYUQwaU5URXlJaUJvWldsbmFIUTlJalV4TWlJZ2NuZzlJakV4TWlJZ1ptbHNiRDBpSXpFNU1XWXlPQ0l2UGp4eVpXTjBJSGc5SWpnNElpQjVQU0l6T1RJaUlIZHBaSFJvUFNJek16WWlJR2hsYVdkb2REMGlNalFpSUhKNFBTSXhNaUlnWm1sc2JEMGlJek5oTkRNMU15SXZQanh3WVhSb0lHUTlJazB4TURBZ016TXlJRXd4T1RZZ01qUTBJRXd5TnpJZ016QXdJRXcwTURRZ01UWXdJaUJtYVd4c1BTSnViMjVsSWlCemRISnZhMlU5SWlObVpqWmlOakVpSUhOMGNtOXJaUzEzYVdSMGFEMGlOREFpSUhOMGNtOXJaUzFzYVc1bFkyRndQU0p5YjNWdVpDSWdjM1J5YjJ0bExXeHBibVZxYjJsdVBTSnliM1Z1WkNJdlBqeGphWEpqYkdVZ1kzZzlJalF3TkNJZ1kzazlJakUyTUNJZ2NqMGlNellpSUdacGJHdzlJaU5tWmpaaU5qRWlMejQ4TDNOMlp6ND0iLCJzaXplcyI6ImFueSIsInR5cGUiOiJpbWFnZS9zdmcreG1sIiwicHVycG9zZSI6ImFueSJ9XX0=">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzE5MWYyOCIvPjxyZWN0IHg9Ijg4IiB5PSIzOTIiIHdpZHRoPSIzMzYiIGhlaWdodD0iMjQiIHJ4PSIxMiIgZmlsbD0iIzNhNDM1MyIvPjxwYXRoIGQ9Ik0xMDAgMzMyIEwxOTYgMjQ0IEwyNzIgMzAwIEw0MDQgMTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjZiNjEiIHN0cm9rZS13aWR0aD0iNDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQwNCIgY3k9IjE2MCIgcj0iMzYiIGZpbGw9IiNmZjZiNjEiLz48L3N2Zz4=">
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzE5MWYyOCIvPjxyZWN0IHg9Ijg4IiB5PSIzOTIiIHdpZHRoPSIzMzYiIGhlaWdodD0iMjQiIHJ4PSIxMiIgZmlsbD0iIzNhNDM1MyIvPjxwYXRoIGQ9Ik0xMDAgMzMyIEwxOTYgMjQ0IEwyNzIgMzAwIEw0MDQgMTYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjZiNjEiIHN0cm9rZS13aWR0aD0iNDAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQwNCIgY3k9IjE2MCIgcj0iMzYiIGZpbGw9IiNmZjZiNjEiLz48L3N2Zz4=">
+  <style>
+    :root{
+      color-scheme: light dark;
+      --bg:#f2f4f7;
+      --surface:#ffffff;
+      --surface-2:#f6f8fa;
+      --border:#e2e6ec;
+      --text:#191f28;
+      --muted:#5b6777;
+      --subtle:#6f7c8c;
+      --up:#d92d20;
+      --up-bg:rgba(217,45,32,.10);
+      --down:#1b64da;
+      --down-bg:rgba(27,100,218,.10);
+      --accent:#191f28;
+      --accent-text:#ffffff;
+      --link:#1b64da;
+      --chip-bg:#eaeef3;
+      --danger:#d92d20;
+      --danger-bg:rgba(217,45,32,.10);
+      --ok:#0b8a5f;
+      --warn:#b45309;
+      --bar-from:#3b82f6;
+      --bar-to:#1d4ed8;
+      --shadow:0 1px 2px rgba(16,24,40,.05), 0 6px 18px rgba(16,24,40,.05);
+      --backdrop:rgba(15,23,42,.45);
+      --safe-b: env(safe-area-inset-bottom, 0px);
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#0d1015;
+        --surface:#161a21;
+        --surface-2:#1e242d;
+        --border:#2a323d;
+        --text:#f1f4f8;
+        --muted:#9aa6b6;
+        --subtle:#8390a0;
+        --up:#ff6b61;
+        --up-bg:rgba(255,107,97,.15);
+        --down:#68a6ff;
+        --down-bg:rgba(104,166,255,.15);
+        --accent:#f1f4f8;
+        --accent-text:#0d1015;
+        --link:#7fb5ff;
+        --chip-bg:#242c36;
+        --danger:#ff6b61;
+        --danger-bg:rgba(255,107,97,.15);
+        --ok:#34d399;
+        --warn:#fbbf24;
+        --bar-from:#5b9bff;
+        --bar-to:#2563eb;
+        --shadow:0 1px 3px rgba(0,0,0,.4);
+        --backdrop:rgba(0,0,0,.6);
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    [hidden] { display: none !important; }
+    html { -webkit-text-size-adjust: 100%; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    body.modal-open { overflow: hidden; }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 18px 14px calc(44px + var(--safe-b));
+    }
+    .num, .cash-value, .stat-value, .trade-pnl, .trade-meta, .day-pnl, .day-row-pnl, .pnl-preview, .list-summary, .day-meta {
+      font-variant-numeric: tabular-nums;
+    }
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+    .flat { color: var(--muted); }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    button { font-family: inherit; cursor: pointer; touch-action: manipulation; }
+    button:active { transform: scale(.98); }
+    button:disabled { opacity: .45; cursor: default; }
+    button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+      outline: 2px solid var(--link); outline-offset: 2px;
+    }
+
+    /* ---------- header ---------- */
+    .app-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin: 2px 2px 14px;
+    }
+    .title-group { min-width: 0; }
+    .title-group h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+    .title-group p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+    .btn-soft {
+      flex: 0 0 auto; min-height: 44px; padding: 0 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 13.5px; font-weight: 700; white-space: nowrap;
+    }
+    .storage-warning {
+      margin: 0 0 12px; padding: 10px 12px; border-radius: 12px;
+      background: var(--danger-bg); color: var(--danger); font-size: 13px; font-weight: 700;
+    }
+
+    /* ---------- panels ---------- */
+    .panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 18px 16px; box-shadow: var(--shadow); margin-bottom: 14px;
+    }
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin: 0 2px 12px;
+    }
+    .section-head h2 { margin: 0; font-size: 16.5px; font-weight: 800; letter-spacing: -.01em; }
+    .section-tag { font-size: 12px; font-weight: 600; color: var(--muted); }
+
+    /* ---------- dashboard ---------- */
+    .cash-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .label { font-size: 13px; font-weight: 700; color: var(--muted); }
+    .link-btn {
+      min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px;
+      background: transparent; color: var(--link); font-size: 13.5px; font-weight: 700;
+    }
+    .cash-head .link-btn { margin: -10px -8px -10px 0; }
+    .cash-value {
+      font-size: 32px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2;
+      overflow-wrap: anywhere;
+    }
+    .cash-value .unit { font-size: 18px; font-weight: 700; margin-left: 3px; color: var(--muted); }
+    .cash-note { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+    .cash-form { margin-top: 10px; }
+    .cash-form-row { display: flex; gap: 8px; align-items: stretch; }
+    .cash-form-row input { flex: 1; min-width: 0; }
+    .hint { margin: 8px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+    .link-inline {
+      border: 0; background: transparent; padding: 4px 2px; color: var(--link);
+      font-size: 12.5px; font-weight: 700; text-decoration: underline;
+    }
+
+    .goal { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .goal-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .goal-label { font-size: 13.5px; font-weight: 700; color: var(--muted); }
+    .goal-label b { color: var(--text); }
+    .goal-pct { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
+    .bar {
+      position: relative; height: 12px; margin-top: 8px; border-radius: 999px;
+      background: var(--chip-bg); overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%; width: 0%; border-radius: 999px;
+      background: linear-gradient(90deg, var(--bar-from), var(--bar-to));
+      transition: width .35s ease;
+    }
+    .bar-fill.done { background: linear-gradient(90deg, #10b981, #059669); }
+    .goal-sub { margin-top: 7px; font-size: 13px; color: var(--muted); }
+    .goal-sub b { color: var(--text); font-weight: 800; }
+
+    .stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .stat {
+      background: var(--surface-2); border-radius: 14px; padding: 12px 14px;
+      display: flex; flex-direction: column; gap: 3px; min-width: 0;
+    }
+    .stat.wide { grid-column: 1 / -1; }
+    .stat-label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+    .stat-value { font-size: 24px; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; overflow-wrap: anywhere; }
+    .stat-value.small { font-size: 19px; }
+    .stat-sub { font-size: 12.5px; color: var(--muted); }
+
+    /* ---------- form ---------- */
+    .edit-banner {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin: 0 0 12px; padding: 9px 12px; border-radius: 12px;
+      background: var(--down-bg); color: var(--down); font-size: 13px; font-weight: 700;
+    }
+    .edit-banner span { min-width: 0; overflow-wrap: anywhere; }
+    .trade-form { display: flex; flex-direction: column; gap: 14px; }
+    .field-row { display: grid; grid-template-columns: 1fr 1.15fr; gap: 10px; }
+    .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+    .field label, .field .label { font-size: 13px; font-weight: 700; color: var(--muted); }
+    .opt { font-weight: 500; color: var(--subtle); }
+    input[type="text"], input[type="date"], select {
+      width: 100%; min-height: 48px; padding: 0 13px; border-radius: 12px;
+      border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text);
+      font-family: inherit; font-size: 16px; font-weight: 600; outline: none;
+      -webkit-appearance: none; appearance: none;
+    }
+    input::placeholder { color: var(--subtle); font-weight: 500; opacity: 1; }
+    input[type="date"] { min-width: 0; }
+    input:focus, select:focus { border-color: var(--link); box-shadow: 0 0 0 3px rgba(59,130,246,.18); }
+    input[aria-invalid="true"] { border-color: var(--danger); }
+    .input-affix { position: relative; display: flex; align-items: center; min-width: 0; }
+    .input-affix input { padding-right: 34px; }
+    .input-affix > span {
+      position: absolute; right: 13px; font-size: 14px; font-weight: 600; color: var(--muted);
+      pointer-events: none;
+    }
+    .pnl-row { display: flex; gap: 8px; align-items: stretch; }
+    .sign-toggle {
+      display: flex; flex: 0 0 auto; border: 1.5px solid var(--border);
+      border-radius: 12px; overflow: hidden; background: var(--surface-2);
+    }
+    .sign-btn {
+      min-height: 45px; padding: 0 11px; border: 0; background: transparent;
+      color: var(--muted); font-size: 14px; font-weight: 800; white-space: nowrap;
+    }
+    .sign-btn + .sign-btn { border-left: 1.5px solid var(--border); }
+    .sign-btn.active.plus { background: var(--up-bg); color: var(--up); }
+    .sign-btn.active.minus { background: var(--down-bg); color: var(--down); }
+    .pnl-row .input-affix { flex: 1; }
+    .pnl-preview { margin: 0; font-size: 13.5px; font-weight: 800; min-height: 19px; color: var(--muted); }
+    .switch-row {
+      position: relative; display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2);
+      cursor: pointer; min-height: 56px;
+    }
+    .switch-row > span:first-child { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .switch-row strong { font-size: 14px; font-weight: 700; }
+    .switch-row small { font-size: 12.5px; color: var(--muted); }
+    .switch-row input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .switch {
+      position: relative; flex: 0 0 auto; width: 50px; height: 30px; border-radius: 999px;
+      background: var(--border); transition: background .15s ease;
+    }
+    .switch::after {
+      content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px;
+      border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25);
+      transition: transform .15s ease;
+    }
+    .switch-row input:checked + .switch { background: var(--link); }
+    .switch-row input:checked + .switch::after { transform: translateX(20px); }
+    .switch-row input:focus-visible + .switch { outline: 2px solid var(--link); outline-offset: 2px; }
+    .switch-row input:disabled + .switch { opacity: .45; }
+    .form-error {
+      margin: 0; padding: 10px 12px; border-radius: 12px;
+      background: var(--danger-bg); color: var(--danger); font-size: 13.5px; font-weight: 700;
+    }
+    .form-actions { display: flex; gap: 8px; }
+
+    .btn-primary, .btn-ghost, .btn-danger {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 48px; padding: 0 16px; border-radius: 12px; border: 1px solid transparent;
+      font-size: 15.5px; font-weight: 800; transition: opacity .15s ease;
+    }
+    .btn-primary { background: var(--accent); color: var(--accent-text); }
+    .btn-ghost { background: var(--surface); border-color: var(--border); color: var(--text); }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-primary.sm, .btn-ghost.sm, .btn-danger.sm { min-height: 44px; padding: 0 14px; font-size: 14px; white-space: nowrap; }
+    .btn-primary.big, .btn-ghost.big, .btn-danger.big { width: 100%; min-height: 52px; font-size: 16px; }
+
+    /* ---------- list & tabs ---------- */
+    .tools-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin: 4px 2px 10px;
+    }
+    .tabs { display: flex; gap: 6px; min-width: 0; }
+    .tab {
+      min-height: 44px; padding: 0 16px; border-radius: 999px; white-space: nowrap;
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+      font-size: 14px; font-weight: 700;
+    }
+    .tab.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+    .month-select {
+      width: auto; flex: 1 1 auto; min-width: 112px; max-width: 170px; min-height: 44px;
+      padding: 0 10px; font-size: 13.5px; font-weight: 700; border-radius: 12px;
+      background: var(--surface); border-width: 1px;
+    }
+    .list-summary {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 4px 12px; margin: 0 2px 10px; font-size: 13px; color: var(--muted);
+    }
+    .list-summary b { color: var(--text); }
+    .list-summary b.up { color: var(--up); }
+    .list-summary b.down { color: var(--down); }
+    .trade-list { display: flex; flex-direction: column; gap: 10px; }
+    .trade-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 14px 16px 10px; box-shadow: var(--shadow);
+    }
+    .trade-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .trade-title { min-width: 0; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    .trade-name { font-size: 16px; font-weight: 800; letter-spacing: -.01em; word-break: keep-all; overflow-wrap: anywhere; }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip {
+      font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 7px;
+      background: var(--chip-bg); color: var(--muted); white-space: nowrap;
+    }
+    .chip-local { background: var(--down-bg); color: var(--down); }
+    .chip-edit { background: rgba(217,119,6,.14); color: var(--warn); }
+    .trade-pnl { font-size: 17px; font-weight: 800; white-space: nowrap; line-height: 1.35; }
+    .trade-meta {
+      display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 8px;
+      font-size: 13px; color: var(--muted);
+    }
+    .trade-meta .rate { font-weight: 800; }
+    .trade-memo {
+      margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed var(--border);
+      font-size: 13.5px; line-height: 1.5; color: var(--text); overflow-wrap: anywhere;
+    }
+    .trade-actions { display: flex; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+    .mini-btn {
+      min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--muted); font-size: 13.5px; font-weight: 700;
+    }
+    .mini-btn.danger { color: var(--danger); }
+
+    .day-list { display: flex; flex-direction: column; gap: 10px; }
+    .day-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      overflow: hidden; box-shadow: var(--shadow);
+    }
+    .day-head {
+      display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center;
+      gap: 10px; width: 100%; min-height: 58px; padding: 8px 14px; border: 0;
+      background: transparent; color: var(--text); text-align: left;
+    }
+    .day-date { font-weight: 800; font-size: 15px; white-space: nowrap; }
+    .day-meta { font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .day-pnl { font-weight: 800; font-size: 15px; white-space: nowrap; }
+    .chev { color: var(--subtle); font-size: 12px; transition: transform .15s ease; display: inline-block; }
+    .day-card.open .chev { transform: rotate(180deg); }
+    .day-body { border-top: 1px solid var(--border); background: var(--surface-2); padding: 2px 6px 6px; }
+    .day-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 10px; font-size: 13.5px; }
+    .day-row + .day-row { border-top: 1px solid var(--border); }
+    .day-row-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; min-width: 0; }
+    .day-row-name { font-weight: 700; overflow-wrap: anywhere; }
+    .day-row-sector { font-size: 11.5px; color: var(--subtle); }
+    .day-row-pnl { font-weight: 800; white-space: nowrap; }
+
+    .empty {
+      background: var(--surface); border: 1px dashed var(--border); border-radius: 16px;
+      padding: 28px 18px; text-align: center; color: var(--muted);
+    }
+    .empty strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 5px; }
+    .empty p { margin: 0; font-size: 13.5px; }
+
+    .footnote { margin: 18px 4px 0; font-size: 12.5px; line-height: 1.55; color: var(--subtle); text-align: center; }
+    .footnote p { margin: 0 0 4px; }
+
+    /* ---------- modals ---------- */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center;
+      padding: 18px; background: var(--backdrop);
+    }
+    .modal {
+      width: 100%; max-width: 420px; max-height: 86vh; overflow-y: auto;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px 18px calc(18px + var(--safe-b)); box-shadow: 0 18px 48px rgba(0,0,0,.28);
+      -webkit-overflow-scrolling: touch;
+    }
+    .modal h2 { margin: 0 0 12px; font-size: 18px; font-weight: 800; letter-spacing: -.01em; }
+    .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .modal-head h2 { margin: 0; }
+    .close-btn {
+      flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--muted); font-size: 16px; line-height: 1;
+    }
+    .modal-body { font-size: 14px; color: var(--text); }
+    .modal-item {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      padding: 10px 12px; border-radius: 12px; background: var(--surface-2); margin-top: 8px; font-size: 14px;
+    }
+    .modal-item > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .modal-item-meta { font-size: 12.5px; color: var(--muted); }
+    .modal-note { margin: 12px 0 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+    .modal-actions { display: flex; gap: 8px; margin-top: 16px; }
+    .modal-actions > * { flex: 1; }
+    .modal-actions.stack { flex-direction: column; }
+    .import-file { margin: 0 0 4px; font-size: 13px; font-weight: 700; color: var(--muted); overflow-wrap: anywhere; }
+
+    .data-status {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 8px 10px 8px 12px; border-radius: 12px; background: var(--surface-2);
+      font-size: 13.5px; font-weight: 700;
+    }
+    .data-status > div { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1; }
+    #syncText { overflow-wrap: anywhere; font-weight: 600; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; background: var(--subtle); }
+    .dot.ok { background: var(--ok); }
+    .dot.warn { background: var(--warn); }
+    .dot.loading { background: var(--link); animation: pulse 1s infinite; }
+    @keyframes pulse { 50% { opacity: .3; } }
+    .data-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+    .data-stats { margin-top: 12px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .data-stats b { color: var(--text); }
+    .link-btn.plain { display: block; width: 100%; margin-top: 4px; }
+
+    /* ---------- toast ---------- */
+    .toast {
+      position: fixed; left: 50%; bottom: calc(24px + var(--safe-b)); z-index: 80;
+      transform: translate(-50%, 12px); max-width: calc(100% - 32px); width: max-content;
+      padding: 11px 16px; border-radius: 16px; background: var(--accent); color: var(--accent-text);
+      font-size: 13.5px; font-weight: 700; text-align: center; line-height: 1.4;
+      opacity: 0; pointer-events: none; transition: opacity .18s ease, transform .18s ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (min-width: 560px) {
+      .wrap { padding: 24px 20px calc(48px + var(--safe-b)); }
+      .panel { padding: 22px 22px; }
+      .trade-card { padding: 16px 20px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+<noscript>
+  <p style="padding:16px;text-align:center;font-weight:700">이 매매일지를 쓰려면 JavaScript를 켜 주세요.</p>
+</noscript>
+<div class="wrap">
+  <header class="app-header">
+    <div class="title-group">
+      <h1>단타 매매일지</h1>
+      <p id="todayLabel">오늘</p>
+    </div>
+    <button type="button" class="btn-soft" id="openDataBtn" aria-haspopup="dialog">백업 · 데이터</button>
+  </header>
+
+  <p class="storage-warning" id="storageWarning" hidden>이 브라우저에서 저장소(localStorage)를 쓸 수 없어요. JSON으로 내보내 두세요.</p>
+
+  <!-- ===== 요약 대시보드 ===== -->
+  <section class="panel dash" aria-label="요약 대시보드">
+    <div class="cash-head">
+      <span class="label">현재 예수금</span>
+      <button type="button" class="link-btn" id="editCashBtn">수정</button>
+    </div>
+    <div class="cash-value" id="cashValue">0<span class="unit">원</span></div>
+    <div class="cash-note" id="cashNote" hidden></div>
+
+    <form id="cashForm" class="cash-form" hidden novalidate>
+      <div class="cash-form-row">
+        <label class="sr-only" for="cashInput">예수금 금액</label>
+        <input id="cashInput" type="text" inputmode="numeric" autocomplete="off" placeholder="예: 1,866,218">
+        <button type="submit" class="btn-primary sm">저장</button>
+        <button type="button" class="btn-ghost sm" id="cashCancelBtn">취소</button>
+      </div>
+      <p class="hint" id="cashBaseHint"></p>
+    </form>
+
+    <div class="goal">
+      <div class="goal-top">
+        <span class="goal-label" id="goalLabel">목표 500만 원 달성률</span>
+        <strong class="goal-pct" id="goalPct">0.0%</strong>
+      </div>
+      <div class="bar" id="goalProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="goalLabel">
+        <div class="bar-fill" id="goalBar"></div>
+      </div>
+      <div class="goal-sub" id="goalSub">남은 금액 0원</div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat wide">
+        <span class="stat-label">총 누적 실현손익</span>
+        <strong class="stat-value" id="totalPnl">0원</strong>
+        <span class="stat-sub" id="totalSub">0건 · 0일</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">승률</span>
+        <strong class="stat-value small" id="winRate">—</strong>
+        <span class="stat-sub" id="winSub">기록 없음</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">이번 달 손익</span>
+        <strong class="stat-value small" id="monthPnl">0원</strong>
+        <span class="stat-sub" id="monthSub">0건</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 빠른 매매 기록 ===== -->
+  <section class="panel" id="formPanel" aria-labelledby="formTitle">
+    <div class="section-head">
+      <h2 id="formTitle">빠른 매매 기록</h2>
+      <span class="section-tag" id="formTag">오늘 매매를 한 줄로</span>
+    </div>
+    <div class="edit-banner" id="editBanner" hidden>
+      <span id="editBannerText"></span>
+    </div>
+    <form id="tradeForm" class="trade-form" novalidate autocomplete="off">
+      <div class="field-row">
+        <div class="field">
+          <label for="dateInput">날짜</label>
+          <input id="dateInput" type="date" required>
+        </div>
+        <div class="field">
+          <label for="nameInput">종목명</label>
+          <input id="nameInput" type="text" maxlength="40" placeholder="예: 엔키화이트햇" enterkeyhint="next">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="buyInput">매수금액</label>
+        <div class="input-affix">
+          <input id="buyInput" type="text" inputmode="numeric" placeholder="0" enterkeyhint="next">
+          <span>원</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label" id="pnlLabel">실현손익</span>
+        <div class="pnl-row">
+          <div class="sign-toggle" role="group" aria-labelledby="pnlLabel">
+            <button type="button" class="sign-btn plus active" id="plusBtn" aria-pressed="true">＋ 수익</button>
+            <button type="button" class="sign-btn minus" id="minusBtn" aria-pressed="false">－ 손실</button>
+          </div>
+          <div class="input-affix">
+            <input id="pnlInput" type="text" inputmode="numeric" placeholder="0" aria-labelledby="pnlLabel" enterkeyhint="done">
+            <span>원</span>
+          </div>
+        </div>
+        <p class="pnl-preview flat" id="pnlPreview" aria-live="polite">0원</p>
+      </div>
+
+      <div class="field">
+        <label for="memoInput">한 줄 메모 <span class="opt">(선택)</span></label>
+        <input id="memoInput" type="text" maxlength="80" placeholder="타점 / 실수 한 줄" enterkeyhint="done">
+      </div>
+
+      <label class="switch-row" for="autoApplyToggle">
+        <span>
+          <strong>예수금에 자동 반영</strong>
+          <small>저장할 때 예수금에 손익을 더하고 빼요</small>
+        </span>
+        <input type="checkbox" id="autoApplyToggle" checked>
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <p class="hint" id="editNote" hidden></p>
+
+      <p class="form-error" id="formError" role="alert" hidden></p>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary big" id="saveBtn">저장하기</button>
+        <button type="button" class="btn-ghost big" id="formResetBtn" hidden>수정 취소</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ===== 내역 / 일별 요약 ===== -->
+  <section aria-label="매매 내역과 일별 요약">
+    <div class="tools-bar">
+      <div class="tabs" role="tablist" aria-label="보기 전환">
+        <button type="button" role="tab" class="tab active" id="tabList" aria-selected="true" aria-controls="viewList">매매 내역</button>
+        <button type="button" role="tab" class="tab" id="tabDaily" aria-selected="false" aria-controls="viewDaily">일별 요약</button>
+      </div>
+      <label class="sr-only" for="monthFilter">월 선택</label>
+      <select id="monthFilter" class="month-select">
+        <option value="all">전체 기간</option>
+      </select>
+    </div>
+
+    <div id="viewList" role="tabpanel" aria-labelledby="tabList">
+      <div class="list-summary" id="listSummary"></div>
+      <div class="trade-list" id="tradeList"></div>
+    </div>
+
+    <div id="viewDaily" role="tabpanel" aria-labelledby="tabDaily" hidden>
+      <div class="list-summary" id="dailySummary"></div>
+      <div class="day-list" id="dayList"></div>
+    </div>
+  </section>
+
+  <footer class="footnote">
+    <p id="syncFootnote">데이터를 준비하는 중…</p>
+    <p>기록은 이 브라우저(localStorage)에 저장돼요. 캐시를 지우면 사라지니 가끔 <b>백업 · 데이터</b>에서 JSON으로 내보내 두세요.</p>
+  </footer>
+</div>
+
+<!-- ===== 삭제 확인 ===== -->
+<div class="modal-backdrop" id="deleteModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="deleteTitle">
+    <h2 id="deleteTitle">매매 기록을 삭제할까요?</h2>
+    <div class="modal-body" id="deleteSummary"></div>
+    <p class="modal-note" id="deleteNote"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn-ghost big" id="deleteCancelBtn" data-autofocus>취소</button>
+      <button type="button" class="btn-danger big" id="deleteConfirmBtn">삭제</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 백업 · 데이터 ===== -->
+<div class="modal-backdrop" id="dataModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dataTitle">
+    <div class="modal-head">
+      <h2 id="dataTitle">백업 · 데이터</h2>
+      <button type="button" class="close-btn" id="dataCloseBtn" aria-label="닫기" data-autofocus>✕</button>
+    </div>
+    <div class="data-status">
+      <div><span class="dot" id="syncDot"></span><span id="syncText">서버 데이터 확인 중…</span></div>
+      <button type="button" class="btn-ghost sm" id="syncNowBtn">새로고침</button>
+    </div>
+    <p class="hint" id="syncHint"></p>
+    <div class="data-actions">
+      <button type="button" class="btn-primary big" id="exportBtn">JSON 내보내기</button>
+      <button type="button" class="btn-ghost big" id="importBtn">JSON 가져오기</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+    <button type="button" class="link-btn plain" id="copyJsonBtn">JSON 텍스트로 복사</button>
+    <div class="data-stats" id="dataStats"></div>
+    <p class="hint">내보낸 파일은 캐시가 지워졌을 때 그대로 되돌릴 수 있어요. 서버에 <code>trades.json</code>이 있으면 앱을 열 때마다 최신 데이터를 다시 불러와 내 기록과 함께 보여 줘요. 인터넷이 없거나 파일로 직접 열면 내장된 기본 데이터를 써요.</p>
+  </div>
+</div>
+
+<!-- ===== 가져오기 확인 ===== -->
+<div class="modal-backdrop" id="importModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+    <h2 id="importTitle">백업을 불러올까요?</h2>
+    <div class="modal-body" id="importSummary"></div>
+    <div class="modal-actions stack">
+      <button type="button" class="btn-primary big" id="importMergeBtn" data-autofocus>기존 기록에 합치기</button>
+      <button type="button" class="btn-ghost big" id="importReplaceBtn">덮어쓰기</button>
+      <button type="button" class="btn-ghost big" id="importCancelBtn">취소</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="embeddedData">{"app":"trading-journal-webapp","schema":1,"title":"단타 매매일지 기본 데이터 (12/14~12/24)","source":{"type":"pickle-mini-app","miniAppId":"61a2f885-d794-4080-a93f-3aa03b9fbd6b","name":"단타 매매일지","seen":"vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAYA","fetchedAt":"2026-12-27T14:28:58+09:00"},"updatedAt":"2026-12-24","goal":5000000,"cash":1866218,"cashUpdatedAt":"2026-12-24","summary":{"count":83,"days":9,"firstDate":"2026-12-14","lastDate":"2026-12-24","totalPnl":224916,"wins":53,"losses":30,"flat":0,"winRate":63.9,"buyTotal":272911470},"trades":[{"id":"20261214_1","date":"2026-12-14","name":"우리투자제1호스팩","sector":"국내 스팩","buy":1888530,"buyPrice":2346,"sellPrice":2320,"qty":805,"pnl":-24875,"memo":"09:00~09:02 매매 후 빠른 손절 (수수료+세금 4,290원)","createdAt":1797209797001},{"id":"20261214_2","date":"2026-12-14","name":"엔키화이트햇","sector":"국내 보안","buy":20139245,"buyPrice":58715,"sellPrice":58791,"qty":343,"pnl":-20265,"memo":"09:00~09:17 스캘핑 · 수수료+세금 46,365원 영향","createdAt":1797209797002},{"id":"20261214_3","date":"2026-12-14","name":"제주항공","sector":"국내 항공","buy":1546045,"buyPrice":11285,"sellPrice":11290,"qty":137,"pnl":-2923,"memo":"수수료+세금 3,553원","createdAt":1797209797003},{"id":"20261214_4","date":"2026-12-14","name":"인텔리빅스","sector":"국내 AI/보안","buy":388960,"buyPrice":11440,"sellPrice":11440,"qty":34,"pnl":-877,"memo":"본전 청산 · 수수료+세금 877원","createdAt":1797209797004},{"id":"20261214_5","date":"2026-12-14","name":"모니터랩","sector":"국내 보안","buy":1549800,"buyPrice":4200,"sellPrice":4220,"qty":369,"pnl":3808,"memo":"수수료+세금 3,572원","createdAt":1797209797005},{"id":"20261214_6","date":"2026-12-14","name":"한국정보","sector":"국내 보안/인증","buy":990190,"buyPrice":11930,"sellPrice":12030,"qty":83,"pnl":6064,"memo":"수수료+세금 2,276원","createdAt":1797209797006},{"id":"20261214_7","date":"2026-12-14","name":"에스투더블유","sector":"국내 보안","buy":799090,"buyPrice":19490,"sellPrice":19777,"qty":41,"pnl":9901,"memo":"수수료+세금 1,849원","createdAt":1797209797007},{"id":"20261214_8","date":"2026-12-14","name":"안랩","sector":"국내 보안","buy":1431000,"buyPrice":238500,"sellPrice":242000,"qty":6,"pnl":17676,"memo":"09:41 돌파 매수 -\u003e 09:44 매도 (수수료+세금 3,324원)","createdAt":1797209797008},{"id":"20261215_1","date":"2026-12-15","name":"매드업","sector":"국내 바이오","buy":3763264,"buyPrice":14816,"sellPrice":14973,"qty":254,"pnl":30985,"memo":"10:01·10:36 돌파 익절 · 최고가 부근 매도 (수수료+세금 8,735원)","createdAt":1797298900001},{"id":"20261215_2","date":"2026-12-15","name":"인텔리빅스","sector":"국내 AI/보안","buy":4261854,"buyPrice":12282,"sellPrice":12352,"qty":347,"pnl":14565,"memo":"수수료+세금 9,835원","createdAt":1797298900002},{"id":"20261215_3","date":"2026-12-15","name":"웹케시","sector":"국내 핀테크","buy":982440,"buyPrice":8187,"sellPrice":8310,"qty":120,"pnl":12497,"memo":"수수료+세금 2,273원","createdAt":1797298900003},{"id":"20261215_4","date":"2026-12-15","name":"안랩","sector":"국내 보안","buy":1385000,"buyPrice":277000,"sellPrice":278000,"qty":5,"pnl":1820,"memo":"수수료+세금 3,180원","createdAt":1797298900004},{"id":"20261215_5","date":"2026-12-15","name":"폴라리스","sector":"국내 AI/SW","buy":802030,"buyPrice":5770,"sellPrice":5796,"qty":139,"pnl":1819,"memo":"수수료+세금 1,851원","createdAt":1797298900005},{"id":"20261215_6","date":"2026-12-15","name":"깨끗한나라","sector":"국내 제지/생활","buy":1523223,"buyPrice":1833,"sellPrice":1839,"qty":831,"pnl":1495,"memo":"수수료+세금 3,491원","createdAt":1797298900006},{"id":"20261215_7","date":"2026-12-15","name":"한국피아이엠","sector":"국내 부품","buy":4785480,"buyPrice":85455,"sellPrice":85643,"qty":56,"pnl":-510,"memo":"매매차익 +10,500원 · 수수료+세금 11,010원 영향","createdAt":1797298900007},{"id":"20261215_8","date":"2026-12-15","name":"화신정공","sector":"국내 자동차부품","buy":1007385,"buyPrice":4215,"sellPrice":4185,"qty":239,"pnl":-9470,"memo":"09:23 즉시 손절로 추가 하락 회피 (수수료+세금 2,300원)","createdAt":1797298900008},{"id":"20261215_9","date":"2026-12-15","name":"코나아이","sector":"국내 핀테크","buy":966900,"buyPrice":29300,"sellPrice":29050,"qty":33,"pnl":-10447,"memo":"09:46 매수 -\u003e 09:47 손절 직후 09:54 최고 30,950원 급등","createdAt":1797298900009},{"id":"20261215_10","date":"2026-12-15","name":"에이엘로봇","sector":"국내 로봇","buy":1529500,"buyPrice":21850,"sellPrice":21700,"qty":70,"pnl":-13978,"memo":"09:59 매수 -\u003e 10:00 손절 직후 10:06 최고 23,550원 급등","createdAt":1797298900010},{"id":"20261215_11","date":"2026-12-15","name":"하나에어","sector":"국내 기타","buy":999530,"buyPrice":7630,"sellPrice":7530,"qty":131,"pnl":-15352,"memo":"수수료+세금 2,252원","createdAt":1797298900011},{"id":"20261215_12","date":"2026-12-15","name":"삼현","sector":"국내 로봇/모터","buy":8222112,"buyPrice":85647,"sellPrice":85642,"qty":96,"pnl":-19400,"memo":"96주 회전 · 수수료+세금 18,900원 영향","createdAt":1797298900012},{"id":"20261215_13","date":"2026-12-15","name":"엔키화이트햇","sector":"국내 보안","buy":10321155,"buyPrice":76453,"sellPrice":76383,"qty":135,"pnl":-33198,"memo":"135주 박스권 회전 · 수수료+세금 23,698원 영향","createdAt":1797298900013},{"id":"20261216_1","date":"2026-12-16","name":"카카오페이","sector":"국내 핀테크","buy":4687532,"buyPrice":44222,"sellPrice":44564,"qty":106,"pnl":25457,"memo":"08:03~08:04 NXT 고점(44,650원) 부근 익절 · 이후 38,700원 하락 회피 (수수료+세금 10,843원)","createdAt":1797380400001},{"id":"20261216_2","date":"2026-12-16","name":"엔키화이트햇","sector":"국내 보안","buy":2846706,"buyPrice":76938,"sellPrice":77397,"qty":37,"pnl":10436,"memo":"09:00~09:03 장초 고점(78,400원) 부근 익절 (수수료+세금 6,564원)","createdAt":1797380400002},{"id":"20261216_3","date":"2026-12-16","name":"위메이드","sector":"국내 게임","buy":1965600,"buyPrice":18900,"sellPrice":19040,"qty":104,"pnl":10020,"memo":"08:07 NXT 19,040원 익절 · 이후 17,210원 하락 회피 (수수료+세금 4,540원)","createdAt":1797380400003},{"id":"20261216_4","date":"2026-12-16","name":"삼현","sector":"국내 로봇/모터","buy":1024800,"buyPrice":85400,"sellPrice":86350,"qty":12,"pnl":9179,"memo":"전일 종베분 12주 매도 익절 +0.90% (수수료+세금 2,221원)","createdAt":1797380400004},{"id":"20261216_5","date":"2026-12-16","name":"플리토","sector":"국내 AI/SW","buy":770000,"buyPrice":10000,"sellPrice":10095,"qty":77,"pnl":5542,"memo":"수수료+세금 1,773원","createdAt":1797380400005},{"id":"20261216_6","date":"2026-12-16","name":"웹케시","sector":"국내 핀테크","buy":1018605,"buyPrice":9701,"sellPrice":9753,"qty":105,"pnl":3163,"memo":"수수료+세금 2,347원","createdAt":1797380400006},{"id":"20261216_7","date":"2026-12-16","name":"쿠콘","sector":"국내 핀테크","buy":6240494,"buyPrice":36926,"sellPrice":36996,"qty":169,"pnl":-2562,"memo":"08:01~08:03 NXT 2회전 · 매매차익 +11,800원이나 수수료+세금 14,362원으로 약손실","createdAt":1797380400007},{"id":"20261216_8","date":"2026-12-16","name":"코난테크놀로지","sector":"국내 AI/SW","buy":1563300,"buyPrice":19300,"sellPrice":19147,"qty":81,"pnl":-15971,"memo":"08:00 NXT 시초 매수 -\u003e 08:01 즉시 손절로 이후 17,250원 급락 회피 (수수료+세금 3,561원)","createdAt":1797380400008},{"id":"20261217_1","date":"2026-12-17","name":"안랩","sector":"국내 보안","buy":7025508,"buyPrice":260204,"sellPrice":261722,"qty":27,"pnl":24767,"memo":"프리장 2회 + 09:23~27 285k/287k/286.5k 분할 익절 (수수료+세금 16,233원)","createdAt":1797467400001},{"id":"20261217_2","date":"2026-12-17","name":"영광와이케이엠씨","sector":"국내 반도체/소부장","buy":2084775,"buyPrice":9975,"sellPrice":10079,"qty":209,"pnl":16789,"memo":"09:01·09:04 고점(10,080원) 익절 후 9,680원 하락 회피 (수수료+세금 4,831원)","createdAt":1797467400002},{"id":"20261217_3","date":"2026-12-17","name":"F\u0026F홀딩스","sector":"국내 지주/소비재","buy":372000,"buyPrice":18600,"sellPrice":18950,"qty":20,"pnl":6143,"memo":"소액 +1.65% 알짜 수익 (수수료+세금 857원)","createdAt":1797467400003},{"id":"20261217_4","date":"2026-12-17","name":"엔키화이트햇","sector":"국내 보안","buy":2345184,"buyPrice":68976,"sellPrice":68926,"qty":34,"pnl":-7083,"memo":"09:06·09:13 매매 후 71,130원 조기 매도 · 이후 74,300원 급등 (수수료+세금 5,383원)","createdAt":1797467400004},{"id":"20261218_1","date":"2026-12-18","name":"안랩","sector":"국내 보안","buy":2857500,"buyPrice":317500,"sellPrice":321333,"qty":9,"pnl":27866,"memo":"08:00 315k-\u003e322.75k 익절 · 08:06 322.5k-\u003e318.5k 칼손절로 299.5k 급락 회피 (수수료+세금 6,634원)","createdAt":1797553400001},{"id":"20261218_2","date":"2026-12-18","name":"엔키화이트햇","sector":"국내 보안","buy":2797656,"buyPrice":82284,"sellPrice":82876,"qty":34,"pnl":13686,"memo":"09:06~09:10 분할 매매 · 최고 87,600원 코앞 87,400원 고점 익절 (수수료+세금 6,464원)","createdAt":1797553400002},{"id":"20261218_3","date":"2026-12-18","name":"자화전자","sector":"국내 전자부품","buy":1056000,"buyPrice":24000,"sellPrice":24313,"qty":44,"pnl":11305,"memo":"08:07~08:08 NXT 1타 +1.07% 깔끔 익절 (수수료+세금 2,445원)","createdAt":1797553400003},{"id":"20261218_4","date":"2026-12-18","name":"윈스테크넷","sector":"국내 보안","buy":1333384,"buyPrice":25642,"sellPrice":25888,"qty":52,"pnl":9712,"memo":"09:04·09:08 2회전 · 최고 26,600원 직전 26,400원 익절 후 24,800원 하락 회피 (수수료+세금 3,088원)","createdAt":1797553400004},{"id":"20261218_5","date":"2026-12-18","name":"삼현","sector":"국내 로봇/모터","buy":3092400,"buyPrice":85900,"sellPrice":86300,"qty":36,"pnl":7267,"memo":"08:04 프리장 0.1% 회전 + 09:16 88,100원 익절 · 수수료+세금 7,133원으로 매매차익 절반 지출","createdAt":1797553400005},{"id":"20261218_6","date":"2026-12-18","name":"다비오","sector":"국내 신규상장","buy":1299473,"buyPrice":17801,"sellPrice":17911,"qty":73,"pnl":4998,"memo":"신규상장주 09:03 18,840원 익절 + 09:20 소량 단타 (수수료+세금 2,992원)","createdAt":1797553400006},{"id":"20261221_1","date":"2026-12-21","name":"다우데이타","sector":"국내 보안/핀테크","buy":2048200,"buyPrice":26950,"sellPrice":27452,"qty":76,"pnl":33368,"memo":"08:02 NXT 매수 -\u003e 08:02~08:03 최고가(27,650원) 코앞 분할 익절 (수수료+세금 4,782원)","createdAt":1797812662001},{"id":"20261221_2","date":"2026-12-21","name":"엔키화이트햇","sector":"국내 보안","buy":11525250,"buyPrice":90750,"sellPrice":91154,"qty":127,"pnl":24703,"memo":"09:00~09:16 다수 회전 · 매매차익 +51,300원이나 수수료+세금 26,597원으로 절반 지출","createdAt":1797812662002},{"id":"20261221_3","date":"2026-12-21","name":"엠로","sector":"국내 AI/SW","buy":4446771,"buyPrice":17169,"sellPrice":17262,"qty":259,"pnl":13636,"memo":"08:07~08:14 NXT 분할 익절 + 09:07 상한가 직전 단타 (수수료+세금 10,264원)","createdAt":1797812662003},{"id":"20261221_4","date":"2026-12-21","name":"인터엑스","sector":"국내 신규상장","buy":1738000,"buyPrice":21725,"sellPrice":21914,"qty":80,"pnl":11075,"memo":"신규상장주 09:04·09:22~23 2회전 깔끔 익절 (수수료+세금 4,025원)","createdAt":1797812662004},{"id":"20261221_5","date":"2026-12-21","name":"드림시큐리티","sector":"국내 보안","buy":2621062,"buyPrice":4187,"sellPrice":4199,"qty":626,"pnl":1614,"memo":"매매차익 +7,650원 · 수수료+세금 6,036원 영향으로 본전권","createdAt":1797812662005},{"id":"20261221_6","date":"2026-12-21","name":"윈스테크넷","sector":"국내 보안","buy":760500,"buyPrice":29250,"sellPrice":28900,"qty":26,"pnl":-10820,"memo":"09:18 당일 최고가(29,350원) 직전 추격 매수 후 즉시 손절 (수수료+세금 1,720원)","createdAt":1797812662006},{"id":"20261221_7","date":"2026-12-21","name":"안랩","sector":"국내 보안","buy":10348500,"buyPrice":344950,"sellPrice":345350,"qty":30,"pnl":-11821,"memo":"08:00~08:20 다수 회전 · 매매차익 +12,000원이나 수수료+세금 23,821원으로 손실 전환","createdAt":1797812662007},{"id":"20261222_1","date":"2026-12-22","name":"한컴위드","sector":"국내 보안/양자보안","buy":4166316,"buyPrice":7348,"sellPrice":7464,"qty":567,"pnl":56404,"memo":"09:18~09:29 분할 매매. 09:27 눌림 재진입 후 09:28 고점 부근 분할 익절 깔끔 (수수료+세금 9,706원)","createdAt":1797899856001},{"id":"20261222_2","date":"2026-12-22","name":"바이오다인","sector":"바이오/체외진단","buy":687648,"buyPrice":7163,"sellPrice":7415,"qty":96,"pnl":22617,"memo":"08:06 NXT 장대양봉 진입 -\u003e 같은 분 슈팅 구간에서 7,415원 깔끔한 단타 익절 (수수료+세금 1,623원)","createdAt":1797899856002},{"id":"20261222_3","date":"2026-12-22","name":"엠비디","sector":"신규상장/바이오","buy":1755000,"buyPrice":7500,"sellPrice":7612,"qty":234,"pnl":22199,"memo":"09:15 급등 돌파(7,500원) 진입 -\u003e 고점 8,000원 직전 7,612원 익절 (수수료+세금 4,081원)","createdAt":1797899856003},{"id":"20261222_4","date":"2026-12-22","name":"자화전자","sector":"휴머노이드 로봇/부품","buy":7598444,"buyPrice":25244,"sellPrice":25339,"qty":301,"pnl":11233,"memo":"08:07~08:17 NXT 구간 301주(약 760만 원) 회전 -\u003e 세전 +28,750원 중 수수료+세금 17,517원 차감","createdAt":1797899856004},{"id":"20261222_5","date":"2026-12-22","name":"태웅","sector":"원전·풍력 단조","buy":1147450,"buyPrice":21650,"sellPrice":21800,"qty":53,"pnl":5300,"memo":"21,650원 진입 -\u003e 21,800원(+0.69%) 짧은 익절 (수수료+세금 2,650원)","createdAt":1797899856005},{"id":"20261222_6","date":"2026-12-22","name":"인텔리안테크","sector":"우주항공/위성통신","buy":1086000,"buyPrice":72400,"sellPrice":72900,"qty":15,"pnl":4993,"memo":"72,400원 진입 -\u003e 72,900원(+0.69%) 짧은 익절 (수수료+세금 2,507원)","createdAt":1797899856006},{"id":"20261222_7","date":"2026-12-22","name":"우리넷","sector":"국내 보안/양자암호","buy":1808950,"buyPrice":15730,"sellPrice":15808,"qty":115,"pnl":4767,"memo":"15,730원 진입 -\u003e 15,808원(+0.50%) 짧은 익절 (수수료+세금 4,173원)","createdAt":1797899856007},{"id":"20261222_8","date":"2026-12-22","name":"비에이치아이","sector":"원전·에너지설비","buy":1093750,"buyPrice":43750,"sellPrice":43950,"qty":25,"pnl":2483,"memo":"43,750원 진입 -\u003e 43,950원(+0.46%) 약익절 (수수료+세금 2,517원)","createdAt":1797899856008},{"id":"20261222_9","date":"2026-12-22","name":"엔키화이트햇","sector":"국내 보안/사이버보안","buy":3224809,"buyPrice":87157,"sellPrice":87516,"qty":37,"pnl":5866,"memo":"오전 1분 손절(-3,843원) 후 재진입으로 추가 회전해 +5,866원 익절 전환 (수수료+세금 7,434원)","createdAt":1797899856009},{"id":"20261222_10","date":"2026-12-22","name":"데스틴파워","sector":"신규상장/ESS·전력기기","buy":1299676,"buyPrice":17101,"sellPrice":17006,"qty":76,"pnl":-10154,"memo":"09:05 상장 첫날 고점권 17,960원 추격 손절 후 09:25 반등 재매매 (수수료+세금 2,964원)","createdAt":1797899856010},{"id":"20261222_11","date":"2026-12-22","name":"AP위성","sector":"우주항공/위성통신","buy":1152270,"buyPrice":12390,"sellPrice":12150,"qty":93,"pnl":-24909,"memo":"09:24 고점 이후 반등 구간 12,390원 진입 -\u003e 같은 분 12,150원 1분 손절 (수수료+세금 2,589원)","createdAt":1797899856011},{"id":"20261222_12","date":"2026-12-22","name":"뷰노","sector":"AI 의료/비대면진료","buy":1310770,"buyPrice":9430,"sellPrice":9196,"qty":139,"pnl":-35533,"memo":"08:03~08:04 NXT 고점 직후 9,500·9,394원 추격 매수 -\u003e 08:04~08:07 분할 손절 (수수료+세금 2,933원)","createdAt":1797899856012},{"id":"20261222_13","date":"2026-12-22","name":"하나에어로","sector":"우주항공·방산","buy":9830184,"buyPrice":7716,"sellPrice":7706,"qty":1274,"pnl":-35606,"memo":"09:06~09:14 약 983만 원 회전 -\u003e 세전 -13,040원 손실 + 수수료+세금 22,566원 최대 손실","createdAt":1797899856013},{"id":"20261222_14","date":"2026-12-22","name":"루미르","sector":"우주항공/SAR위성","buy":19830,"buyPrice":6610,"sellPrice":6310,"qty":3,"pnl":-937,"memo":"3주 소액 매매 손절 (수수료+세금 37원)","createdAt":1797899856014},{"id":"20261222_15","date":"2026-12-22","name":"DSC인베스트먼트","sector":"창투사/AI·피클 투자사","buy":2172820,"buyPrice":7930,"sellPrice":8089,"qty":274,"pnl":38560,"memo":"애프터마켓 274주(약 217만 원) 깔끔한 익절 (+1.77%, 수수료+세금 5,080원)","createdAt":1797899856015},{"id":"20261223_1","date":"2026-12-23","name":"아이티센글로벌","sector":"양자내성암호/IT서비스","buy":2286600,"buyPrice":22200,"sellPrice":21550,"qty":103,"pnl":-72059,"memo":"08:01 NXT 프리마켓 최고점 추격 후 같은 분 즉시 손절 (-3.15%)","createdAt":1797970400001},{"id":"20261223_2","date":"2026-12-23","name":"엔키화이트햇","sector":"사이버보안","buy":12904210,"buyPrice":88385,"sellPrice":88336,"qty":146,"pnl":-36851,"memo":"단기과열 30분 단일가 중 추가 매매로 일부 만회 (-0.29%, 수수료 29,651원)","createdAt":1797970400002},{"id":"20261223_3","date":"2026-12-23","name":"데스틴파워","sector":"신규상장/전력·에너지","buy":7935920,"buyPrice":8626,"sellPrice":8583,"qty":920,"pnl":-57003,"memo":"투자주의 적용일, 09:31 1분 손절 및 과다 회전 (수수료 18,163원)","createdAt":1797970400003},{"id":"20261223_4","date":"2026-12-23","name":"아주IB투자","sector":"창투사/스페이스X","buy":4538180,"buyPrice":4406,"sellPrice":4363,"qty":1030,"pnl":-55178,"memo":"09:08 고점 부근 454만 원 진입 후 1분 만에 분할 손절","createdAt":1797970400004},{"id":"20261223_5","date":"2026-12-23","name":"DSC인베스트먼트","sector":"창투사/피클 투자사","buy":2230410,"buyPrice":8170,"sellPrice":8057,"qty":273,"pnl":-35789,"memo":"09:04 시초 추격 후 같은 분 즉시 손절 (-1.60%)","createdAt":1797970400005},{"id":"20261223_6","date":"2026-12-23","name":"라온시큐어","sector":"사이버보안/양자내성암호","buy":3511767,"buyPrice":27223,"sellPrice":27123,"qty":129,"pnl":-20934,"memo":"0.37% 틱 손실에 수수료 8,034원 누적","createdAt":1797970400006},{"id":"20261223_7","date":"2026-12-23","name":"다비오","sector":"신규상장/공간정보·AI","buy":3668366,"buyPrice":18434,"sellPrice":18435,"qty":199,"pnl":-8275,"memo":"매수가·매도가 1원 차이 본전 매매에 수수료 8,435원 손실","createdAt":1797970400007},{"id":"20261223_8","date":"2026-12-23","name":"안랩","sector":"사이버보안","buy":1772500,"buyPrice":354500,"sellPrice":357000,"qty":5,"pnl":8410,"memo":"5주 단타 깔끔한 익절 (+0.47%)","createdAt":1797970400008},{"id":"20261223_9","date":"2026-12-23","name":"오르비텍","sector":"원전해체/우주항공","buy":1697080,"buyPrice":5320,"sellPrice":5360,"qty":319,"pnl":8844,"memo":"소형 깔끔한 익절 (+0.52%)","createdAt":1797970400009},{"id":"20261223_10","date":"2026-12-23","name":"제이에스링크","sector":"바이오·헬스케어","buy":1788600,"buyPrice":27100,"sellPrice":27300,"qty":66,"pnl":9067,"memo":"VI 급등주 짧게 수익 실현 (+0.51%)","createdAt":1797970400010},{"id":"20261223_11","date":"2026-12-23","name":"인터엑스","sector":"신규상장/AI·자율제조","buy":6781560,"buyPrice":10938,"sellPrice":10980,"qty":620,"pnl":10596,"memo":"620주 회전 대비 수수료 15,644원 비중 큼","createdAt":1797970400011},{"id":"20261223_12","date":"2026-12-23","name":"하나에어로","sector":"우주항공·방산","buy":8913250,"buyPrice":8825,"sellPrice":8875,"qty":1010,"pnl":30114,"memo":"09:06~09:07 급등 구간 연속 익절 (수수료 20,586원)","createdAt":1797970400012},{"id":"20261223_13","date":"2026-12-23","name":"엠디에스코리아","sector":"신규상장/식품","buy":14199050,"buyPrice":24694,"sellPrice":24888,"qty":575,"pnl":79031,"memo":"오늘 상장주 09:08 저점 반등 구간 공략 최고 수익 (+0.56%, 수수료 32,869원)","createdAt":1797970400013},{"id":"20261223_14","date":"2026-12-23","name":"한컴위드","sector":"사이버보안/양자내성암호","buy":6328989,"buyPrice":8083,"sellPrice":8145,"qty":783,"pnl":34078,"memo":"783주 단타 익절로 손실 일부 만회 (+0.54%, 수수료 14,642원)","createdAt":1797970400014},{"id":"20261223_15","date":"2026-12-23","name":"두산에너빌리티","sector":"원전/SMR","buy":0,"buyPrice":0,"sellPrice":0,"qty":0,"pnl":17957,"memo":"오후 두산에너빌리티 +0.81% 익절 (매도금 2,226,900원, 수수료 5,443원)","createdAt":1797970400015},{"id":"20261224_1","date":"2026-12-24","name":"엔키화이트햇","sector":"사이버보안/AI보안","buy":2142800,"buyPrice":97400,"sellPrice":99150,"qty":22,"pnl":33498,"memo":"09:01 장초반 반등 구간 돌파 공략 후 1분 만에 익절 (+1.56%)","createdAt":1798071420001},{"id":"20261224_2","date":"2026-12-24","name":"두산에너빌리티","sector":"원전/SMR","buy":2203500,"buyPrice":56500,"sellPrice":57400,"qty":39,"pnl":30296,"memo":"전일(12/23) 종베 39주 홀딩 후 08:00 NXT 프리마켓 고점 부근 전량 익절 (+1.37%)","createdAt":1798071420002},{"id":"20261224_3","date":"2026-12-24","name":"씨메스로보틱스","sector":"AI·물류로봇","buy":902700,"buyPrice":26550,"sellPrice":27150,"qty":34,"pnl":18294,"memo":"08:04 NXT 급등 돌파 진입 후 08:05 빠른 익절 (+2.03%)","createdAt":1798071420003},{"id":"20261224_4","date":"2026-12-24","name":"데스틴파워","sector":"전력기기/신규주","buy":9780,"buyPrice":9780,"sellPrice":9800,"qty":1,"pnl":1,"memo":"1주 소액 테스트 후 본전 탈출 (+0.01%)","createdAt":1798071420004},{"id":"20261224_5","date":"2026-12-24","name":"제논","sector":"기업용 생성형AI/신규상장","buy":509500,"buyPrice":25475,"sellPrice":25375,"qty":20,"pnl":-3155,"memo":"09:00 신규상장 시초가 부근 소액 진입 후 급락 직전 즉시 손절 (-0.62%)","createdAt":1798071420005},{"id":"20261224_6","date":"2026-12-24","name":"LS에코에너지","sector":"희토류·자석/전력","buy":1104000,"buyPrice":48000,"sellPrice":47600,"qty":23,"pnl":-11709,"memo":"08:02 갭하락 후 반등 시도 불발 확인 뒤 08:03 칼손절 (-1.06%)","createdAt":1798071420006},{"id":"20261224_7","date":"2026-12-24","name":"지니언스","sector":"사이버보안","buy":1976858,"buyPrice":76033,"sellPrice":76462,"qty":26,"pnl":6596,"memo":"오후 사이버보안 수급 재유입 구간 단타 익절 (+0.33%, 76,033→76,462원)","createdAt":1798071420007}]}</script>
+<script>
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'trading-journal-webapp.v1';
+  var DEFAULT_GOAL = 5000000;
+  var APP_ID = 'trading-journal-webapp';
+  var WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
+
+  // ---------------------------------------------------------------- helpers
+  function byId(id) { return document.getElementById(id); }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function toInt(v) {
+    if (typeof v === 'number' && isFinite(v)) return Math.round(v);
+    var s = String(v == null ? '' : v).replace(/,/g, '').replace(/[^0-9.+\-]/g, '');
+    var n = parseFloat(s);
+    return isFinite(n) ? Math.round(n) : 0;
+  }
+
+  function fmt(n) {
+    n = toInt(n);
+    var neg = n < 0;
+    var grouped = String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + grouped;
+  }
+
+  function fmtWon(n) { return fmt(n) + '원'; }
+
+  function fmtSigned(n) {
+    n = toInt(n);
+    var sign = n > 0 ? '+' : (n < 0 ? '\u2212' : '');
+    return sign + fmt(Math.abs(n)) + '원';
+  }
+
+  function pnlClass(n) { return n > 0 ? 'up' : (n < 0 ? 'down' : 'flat'); }
+
+  function pctText(pnl, buy) {
+    if (!buy || buy <= 0) return '';
+    var p = (pnl / buy) * 100;
+    var sign = p > 0 ? '+' : (p < 0 ? '\u2212' : '');
+    return sign + Math.abs(p).toFixed(2) + '%';
+  }
+
+  function pad2(n) { return String(n).padStart(2, '0'); }
+
+  function localDateStr(d) {
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+
+  function isDateStr(s) { return /^\d{4}-\d{2}-\d{2}$/.test(String(s || '')); }
+
+  function normalizeDateStr(v) {
+    var s = String(v == null ? '' : v).trim();
+    var m = s.match(/^(\d{4})[.\-\/](\d{1,2})[.\-\/](\d{1,2})/);
+    if (!m) return '';
+    var mo = Number(m[2]), da = Number(m[3]);
+    if (mo < 1 || mo > 12 || da < 1 || da > 31) return '';
+    return m[1] + '-' + pad2(mo) + '-' + pad2(da);
+  }
+
+  function parseDate(s) {
+    var p = s.split('-');
+    return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+  }
+
+  function dateLabel(s, withYear) {
+    if (!isDateStr(s)) return s || '';
+    var d = parseDate(s);
+    var showYear = withYear === true || d.getFullYear() !== new Date().getFullYear();
+    return (showYear ? d.getFullYear() + '.' : '') + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) + ' (' + WEEKDAYS[d.getDay()] + ')';
+  }
+
+  function monthLabel(ym) {
+    var p = ym.split('-');
+    return p[0] + '년 ' + Number(p[1]) + '월';
+  }
+
+  function timeStr(d) {
+    if (!(d instanceof Date)) return '';
+    return pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+  }
+
+  function uid() {
+    return 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  }
+
+  function hashCode(s) {
+    var h = 0;
+    for (var i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+    return h;
+  }
+
+  // ---------------------------------------------------------------- data model
+  function normalizeTrade(it) {
+    if (!it || typeof it !== 'object') return null;
+    var rawName = it.name != null ? it.name : (it.symbol != null ? it.symbol : (it.stock != null ? it.stock : it['종목명']));
+    var name = String(rawName == null ? '' : rawName).trim();
+    var date = normalizeDateStr(it.date != null ? it.date : it['날짜']);
+    if (!name || !date) return null;
+
+    var pnl = toInt(it.pnl != null ? it.pnl : (it.profit != null ? it.profit : it['손익']));
+    var buyPrice = toInt(it.buyPrice);
+    var sellPrice = toInt(it.sellPrice);
+    var qty = toInt(it.qty);
+    var buy = toInt(it.buy != null ? it.buy : (it.buyAmount != null ? it.buyAmount : it['매수금액']));
+    if (!buy && buyPrice > 0 && qty > 0) buy = buyPrice * qty;
+
+    var id = it.id != null && String(it.id).trim() !== ''
+      ? String(it.id).trim()
+      : 'x' + date.replace(/-/g, '') + '_' + Math.abs(hashCode(name + '|' + date + '|' + pnl + '|' + buy));
+
+    var out = {
+      id: id,
+      date: date,
+      name: name,
+      sector: String(it.sector != null ? it.sector : '').trim(),
+      buy: buy,
+      buyPrice: buyPrice,
+      sellPrice: sellPrice,
+      qty: qty,
+      pnl: pnl,
+      memo: String(it.memo != null ? it.memo : (it.note != null ? it.note : '')).trim(),
+      createdAt: toInt(it.createdAt)
+    };
+    if (it.applied === true) out.applied = true;
+    return out;
+  }
+
+  function normalizeBase(raw) {
+    var out = { cash: 0, goal: 0, updatedAt: '', cashUpdatedAt: '', trades: [] };
+    if (!raw || typeof raw !== 'object') return out;
+    out.cash = toInt(raw.cash);
+    out.goal = toInt(raw.goal);
+    out.updatedAt = typeof raw.updatedAt === 'string' ? raw.updatedAt : '';
+    out.cashUpdatedAt = typeof raw.cashUpdatedAt === 'string' ? raw.cashUpdatedAt : '';
+    var arr = Array.isArray(raw.trades) ? raw.trades : [];
+    var seen = {};
+    for (var i = 0; i < arr.length; i++) {
+      var t = normalizeTrade(arr[i]);
+      if (!t || seen[t.id]) continue;
+      seen[t.id] = true;
+      out.trades.push(t);
+    }
+    return out;
+  }
+
+  var EMBEDDED = (function () {
+    try {
+      var el = byId('embeddedData');
+      return el ? JSON.parse(el.textContent) : {};
+    } catch (e) {
+      return {};
+    }
+  })();
+
+  var base = normalizeBase(EMBEDDED);
+  var baseMap = new Map();
+  var syncInfo = { status: 'loading', at: null };
+  var storageOk = true;
+  var state = loadState();
+
+  var editingId = null;
+  var pendingDeleteId = null;
+  var pendingImport = null;
+  var signValue = 1;
+  var currentTab = 'list';
+  var monthFilterVal = 'all';
+  var openDays = {};
+  var lastFocus = null;
+  var toastTimer = null;
+
+  function defaultState() {
+    return { scheme: 1, cash: null, cashDirty: false, goal: DEFAULT_GOAL, autoApply: true, added: [], deleted: [] };
+  }
+
+  function loadState() {
+    var def = defaultState();
+    var raw = null;
+    try { raw = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || 'null'); } catch (e) { raw = null; storageOk = false; }
+    if (!raw || typeof raw !== 'object') return def;
+    def.cash = (typeof raw.cash === 'number' && isFinite(raw.cash)) ? Math.round(raw.cash) : null;
+    def.cashDirty = raw.cashDirty === true && def.cash !== null;
+    def.goal = toInt(raw.goal) > 0 ? toInt(raw.goal) : DEFAULT_GOAL;
+    def.autoApply = raw.autoApply !== false;
+    if (Array.isArray(raw.added)) {
+      for (var i = 0; i < raw.added.length; i++) {
+        var t = normalizeTrade(raw.added[i]);
+        if (t) def.added.push(t);
+      }
+    }
+    if (Array.isArray(raw.deleted)) {
+      for (var j = 0; j < raw.deleted.length; j++) {
+        if (raw.deleted[j] != null) def.deleted.push(String(raw.deleted[j]));
+      }
+    }
+    return def;
+  }
+
+  function saveState() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      storageOk = true;
+    } catch (e) {
+      storageOk = false;
+      var w = byId('storageWarning');
+      if (w) w.hidden = false;
+    }
+  }
+
+  function rebuildBaseMap() {
+    baseMap = new Map();
+    for (var i = 0; i < base.trades.length; i++) baseMap.set(base.trades[i].id, base.trades[i]);
+  }
+
+  function currentCash() {
+    if (state.cashDirty && state.cash !== null) return state.cash;
+    return base.cash;
+  }
+
+  function compareTradesDesc(a, b) {
+    if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+    if ((a.createdAt || 0) !== (b.createdAt || 0)) return (b.createdAt || 0) - (a.createdAt || 0);
+    return String(b.id).localeCompare(String(a.id));
+  }
+
+  function mergedTrades() {
+    var deleted = {};
+    for (var i = 0; i < state.deleted.length; i++) deleted[state.deleted[i]] = true;
+    var overrides = {};
+    for (var j = 0; j < state.added.length; j++) overrides[state.added[j].id] = state.added[j];
+
+    var map = new Map();
+    for (var k = 0; k < base.trades.length; k++) {
+      var bt = base.trades[k];
+      if (deleted[bt.id]) continue;
+      var ov = overrides[bt.id];
+      if (ov) map.set(bt.id, Object.assign({}, bt, ov, { origin: 'base', edited: true }));
+      else map.set(bt.id, Object.assign({}, bt, { origin: 'base', edited: false }));
+    }
+    for (var m = 0; m < state.added.length; m++) {
+      var lt = state.added[m];
+      if (deleted[lt.id] || map.has(lt.id)) continue;
+      map.set(lt.id, Object.assign({}, lt, { origin: 'local', edited: false }));
+    }
+    var arr = Array.from(map.values());
+    arr.sort(compareTradesDesc);
+    return arr;
+  }
+
+  function computeStats(list) {
+    var s = { count: list.length, total: 0, wins: 0, losses: 0, flat: 0, buy: 0, days: {}, dayCount: 0 };
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i];
+      s.total += t.pnl;
+      if (t.pnl > 0) s.wins++; else if (t.pnl < 0) s.losses++; else s.flat++;
+      s.buy += t.buy || 0;
+      s.days[t.date] = true;
+    }
+    s.dayCount = Object.keys(s.days).length;
+    return s;
+  }
+
+  // ---------------------------------------------------------------- render: dashboard
+  function setSignedText(el, n) {
+    el.textContent = fmtSigned(n);
+    el.classList.remove('up', 'down', 'flat');
+    el.classList.add(pnlClass(n));
+  }
+
+  function renderDashboard(all) {
+    var cash = currentCash();
+    var goal = state.goal || DEFAULT_GOAL;
+
+    byId('cashValue').innerHTML = esc(fmt(cash)) + '<span class="unit">원</span>';
+
+    var note = byId('cashNote');
+    if (state.cashDirty && base.cash > 0 && cash !== base.cash) {
+      note.textContent = '불러온 기준 예수금 ' + fmtWon(base.cash) + ' · 내 수정/기록 반영됨';
+      note.hidden = false;
+    } else {
+      note.hidden = true;
+      note.textContent = '';
+    }
+
+    var pctRaw = goal > 0 ? (cash / goal) * 100 : 0;
+    var pctClamped = Math.max(0, Math.min(100, pctRaw));
+
+    var goalLabelEl = byId('goalLabel');
+    goalLabelEl.textContent = '목표 ' + (goal === 5000000 ? '500만 원' : fmtWon(goal)) + ' 달성률';
+    byId('goalPct').textContent = pctRaw.toFixed(1) + '%';
+
+    var bar = byId('goalBar');
+    bar.style.width = pctClamped.toFixed(2) + '%';
+    bar.classList.toggle('done', pctRaw >= 100);
+
+    var pb = byId('goalProgress');
+    pb.setAttribute('aria-valuenow', String(Math.round(pctClamped)));
+    pb.setAttribute('aria-valuetext', pctRaw.toFixed(1) + '%');
+
+    var sub = byId('goalSub');
+    if (goal > 0 && cash >= goal) {
+      sub.innerHTML = '목표 달성! 🎉 <b>' + esc(fmtWon(cash - goal)) + '</b> 초과';
+    } else {
+      sub.innerHTML = '남은 금액 <b>' + esc(fmtWon(Math.max(0, goal - cash))) + '</b>';
+    }
+
+    var s = computeStats(all);
+    setSignedText(byId('totalPnl'), s.total);
+    byId('totalSub').textContent = s.count + '건 · ' + s.dayCount + '일';
+
+    var decided = s.wins + s.losses;
+    byId('winRate').textContent = decided > 0 ? ((s.wins / decided) * 100).toFixed(1) + '%' : '—';
+    byId('winSub').textContent = decided > 0
+      ? '승 ' + s.wins + ' · 패 ' + s.losses + (s.flat ? ' · 본전 ' + s.flat : '')
+      : '기록 없음';
+
+    var ym = localDateStr(new Date()).slice(0, 7);
+    var monthList = all.filter(function (t) { return t.date.slice(0, 7) === ym; });
+    var ms = computeStats(monthList);
+    setSignedText(byId('monthPnl'), ms.total);
+    byId('monthSub').textContent = Number(ym.slice(5)) + '월 · ' + ms.count + '건';
+  }
+
+  // ---------------------------------------------------------------- render: list & daily
+  function tradeCardHtml(t) {
+    var chips = '';
+    if (t.sector) chips += '<span class="chip">' + esc(t.sector) + '</span>';
+    if (t.origin === 'local') chips += '<span class="chip chip-local">내 기록</span>';
+    else if (t.edited) chips += '<span class="chip chip-edit">수정함</span>';
+
+    var meta = '<span>' + esc(dateLabel(t.date)) + '</span>';
+    if (t.buy > 0) {
+      meta += '<span>매수 ' + esc(fmtWon(t.buy)) + '</span>';
+      var rate = pctText(t.pnl, t.buy);
+      if (rate) meta += '<span class="rate ' + pnlClass(t.pnl) + '">' + esc(rate) + '</span>';
+    } else {
+      meta += '<span>매수금액 미상</span>';
+    }
+
+    var memoHtml = t.memo ? '<p class="trade-memo">' + esc(t.memo) + '</p>' : '';
+
+    return '<article class="trade-card" data-id="' + esc(t.id) + '">' +
+        '<div class="trade-top">' +
+          '<div class="trade-title">' +
+            '<strong class="trade-name">' + esc(t.name) + '</strong>' +
+            (chips ? '<div class="chips">' + chips + '</div>' : '') +
+          '</div>' +
+          '<div class="trade-pnl ' + pnlClass(t.pnl) + '">' + esc(fmtSigned(t.pnl)) + '</div>' +
+        '</div>' +
+        '<div class="trade-meta">' + meta + '</div>' +
+        memoHtml +
+        '<div class="trade-actions">' +
+          '<button type="button" class="mini-btn" data-act="edit" data-id="' + esc(t.id) + '">수정</button>' +
+          '<button type="button" class="mini-btn danger" data-act="delete" data-id="' + esc(t.id) + '">삭제</button>' +
+        '</div>' +
+      '</article>';
+  }
+
+  function dayGroupHtml(date, list) {
+    var st = computeStats(list);
+    var open = !!openDays[date];
+    var rows = '';
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i];
+      rows += '<div class="day-row">' +
+          '<span class="day-row-main">' +
+            '<span class="day-row-name">' + esc(t.name) + '</span>' +
+            (t.sector ? '<span class="day-row-sector">' + esc(t.sector) + '</span>' : '') +
+          '</span>' +
+          '<span class="day-row-pnl ' + pnlClass(t.pnl) + '">' + esc(fmtSigned(t.pnl)) + '</span>' +
+        '</div>';
+    }
+    return '<section class="day-card' + (open ? ' open' : '') + '" data-day="' + esc(date) + '">' +
+        '<button type="button" class="day-head" data-act="toggle-day" data-day="' + esc(date) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+          '<span class="day-date">' + esc(dateLabel(date)) + '</span>' +
+          '<span class="day-meta">' + st.count + '건 · 승 ' + st.wins + ' 패 ' + st.losses + (st.flat ? ' · 본전 ' + st.flat : '') + '</span>' +
+          '<span class="day-pnl ' + pnlClass(st.total) + '">' + esc(fmtSigned(st.total)) + '</span>' +
+          '<span class="chev" aria-hidden="true">▾</span>' +
+        '</button>' +
+        '<div class="day-body"' + (open ? '' : ' hidden') + '>' + rows + '</div>' +
+      '</section>';
+  }
+
+  function syncMonthOptions(all) {
+    var sel = byId('monthFilter');
+    var counts = {};
+    for (var i = 0; i < all.length; i++) {
+      var ym = all[i].date.slice(0, 7);
+      counts[ym] = (counts[ym] || 0) + 1;
+    }
+    var months = Object.keys(counts).sort().reverse();
+    if (monthFilterVal !== 'all' && !counts[monthFilterVal]) monthFilterVal = 'all';
+    var html = '<option value="all">전체 기간 (' + all.length + '건)</option>';
+    for (var j = 0; j < months.length; j++) {
+      html += '<option value="' + months[j] + '">' + esc(monthLabel(months[j])) + ' (' + counts[months[j]] + '건)</option>';
+    }
+    sel.innerHTML = html;
+    sel.value = monthFilterVal;
+  }
+
+  function renderList(all) {
+    syncMonthOptions(all);
+    var list = monthFilterVal === 'all' ? all.slice() : all.filter(function (t) { return t.date.slice(0, 7) === monthFilterVal; });
+
+    var isList = currentTab === 'list';
+    var tabList = byId('tabList'), tabDaily = byId('tabDaily');
+    tabList.setAttribute('aria-selected', isList ? 'true' : 'false');
+    tabDaily.setAttribute('aria-selected', isList ? 'false' : 'true');
+    tabList.classList.toggle('active', isList);
+    tabDaily.classList.toggle('active', !isList);
+    byId('viewList').hidden = !isList;
+    byId('viewDaily').hidden = isList;
+
+    var summaryEl = byId('listSummary');
+    var dailySummaryEl = byId('dailySummary');
+
+    if (!list.length) {
+      summaryEl.innerHTML = '';
+      dailySummaryEl.innerHTML = '';
+      var emptyMsg = all.length
+        ? '<div class="empty"><strong>이 기간에는 기록이 없어요</strong><p>다른 월을 골라 보세요.</p></div>'
+        : '<div class="empty"><strong>아직 매매 기록이 없어요</strong><p>위의 빠른 매매 기록에서 첫 기록을 남겨 보세요.</p></div>';
+      byId('tradeList').innerHTML = emptyMsg;
+      byId('dayList').innerHTML = emptyMsg;
+      return;
+    }
+
+    var st = computeStats(list);
+    var label = monthFilterVal === 'all' ? '전체' : esc(monthLabel(monthFilterVal));
+    var summaryHtml = '<span>' + label + ' <b>' + st.count + '건</b></span>' +
+      '<span>승 ' + st.wins + ' · 패 ' + st.losses + (st.flat ? ' · 본전 ' + st.flat : '') +
+      ' · <b class="' + pnlClass(st.total) + '">' + esc(fmtSigned(st.total)) + '</b></span>';
+    summaryEl.innerHTML = summaryHtml;
+
+    var cards = '';
+    for (var i = 0; i < list.length; i++) cards += tradeCardHtml(list[i]);
+    byId('tradeList').innerHTML = cards;
+
+    var groups = new Map();
+    for (var j = 0; j < list.length; j++) {
+      var t = list[j];
+      if (!groups.has(t.date)) groups.set(t.date, []);
+      groups.get(t.date).push(t);
+    }
+    var dates = Array.from(groups.keys()).sort().reverse();
+    var dayHtml = '';
+    for (var k = 0; k < dates.length; k++) dayHtml += dayGroupHtml(dates[k], groups.get(dates[k]));
+    byId('dayList').innerHTML = dayHtml;
+
+    var avg = st.dayCount > 0 ? Math.round(st.total / st.dayCount) : 0;
+    dailySummaryEl.innerHTML = '<span>' + label + ' <b>' + st.dayCount + '일</b> · ' + st.count + '건</span>' +
+      '<span>일평균 <b class="' + pnlClass(avg) + '">' + esc(fmtSigned(avg)) + '</b></span>';
+  }
+
+  // ---------------------------------------------------------------- render: sync info
+  function renderSyncInfo() {
+    var all = mergedTrades();
+    var dot = byId('syncDot'), text = byId('syncText'), hint = byId('syncHint'), foot = byId('syncFootnote');
+    var localCount = 0, editedCount = 0;
+    for (var i = 0; i < state.added.length; i++) {
+      if (baseMap.has(state.added[i].id)) editedCount++; else localCount++;
+    }
+
+    if (syncInfo.status === 'loading') {
+      dot.className = 'dot loading';
+      text.textContent = '서버 데이터 확인 중…';
+      hint.textContent = '서버의 trades.json을 확인하는 중이에요.';
+      foot.textContent = '데이터: 서버 확인 중…';
+    } else if (syncInfo.status === 'synced') {
+      dot.className = 'dot ok';
+      text.textContent = '서버 trades.json 동기화됨 · 기준일 ' + (base.updatedAt || '-');
+      hint.textContent = '마지막 확인 ' + timeStr(syncInfo.at) + ' · 서버 데이터 ' + base.trades.length + '건을 내 기록과 함께 보여줘요. 앱을 다시 열 때마다 새로 불러와요.';
+      foot.textContent = '데이터: 서버 trades.json 동기화됨 (' + timeStr(syncInfo.at) + ' 확인 · ' + base.trades.length + '건)';
+    } else if (syncInfo.status === 'fallback') {
+      dot.className = 'dot warn';
+      text.textContent = '서버 연결 실패 · 내장 데이터 사용 중';
+      hint.textContent = '오프라인이거나 trades.json에 닿지 못하면 파일 안에 내장된 기본 데이터(' + base.trades.length + '건)를 보여줘요. 내 기록은 이 기기에 그대로 남아 있어요.';
+      foot.textContent = '데이터: 오프라인 · 내장 데이터 ' + base.trades.length + '건 사용 중';
+    } else if (syncInfo.status === 'local') {
+      dot.className = 'dot';
+      text.textContent = '내장 데이터 사용 중 · ' + base.trades.length + '건';
+      hint.textContent = 'file:// 로 열어서 서버에서 새로 불러오지 못해 파일 안에 내장된 기본 데이터를 보여줘요.';
+      foot.textContent = '데이터: 내장 데이터 ' + base.trades.length + '건 (file://)';
+    } else {
+      dot.className = 'dot';
+      text.textContent = '내장 데이터 사용 중 · ' + base.trades.length + '건';
+      hint.textContent = '';
+      foot.textContent = '데이터: 내장 데이터 ' + base.trades.length + '건';
+    }
+
+    byId('dataStats').innerHTML =
+      '지금 표시 <b>' + all.length + '</b>건 · 불러온 기록 <b>' + base.trades.length + '</b>건' +
+      ' · 내가 추가 <b>' + localCount + '</b>건' +
+      (editedCount ? ' · 수정 <b>' + editedCount + '</b>건' : '') +
+      (state.deleted.length ? ' · 숨김 <b>' + state.deleted.length + '</b>건' : '');
+  }
+
+  function renderAll() {
+    var all = mergedTrades();
+    renderDashboard(all);
+    renderList(all);
+    renderSyncInfo();
+  }
+
+  // ---------------------------------------------------------------- sync with ./trades.json
+  function baseSignature(b) {
+    var sum = 0;
+    for (var i = 0; i < b.trades.length; i++) sum += b.trades[i].pnl;
+    return [b.cash, b.updatedAt, b.trades.length, sum].join('|');
+  }
+
+  function syncBase(manual) {
+    var proto = (typeof location !== 'undefined' && location.protocol) ? location.protocol : '';
+    if (typeof window.fetch !== 'function' || proto === 'file:') {
+      syncInfo = { status: 'local', at: new Date() };
+      renderSyncInfo();
+      if (manual) toast('file:// 로 열면 내장 데이터를 써요');
+      return Promise.resolve(false);
+    }
+
+    syncInfo.status = 'loading';
+    renderSyncInfo();
+    var before = baseSignature(base);
+    var url = './trades.json?t=' + Date.now();
+    var opts = { cache: 'no-store' };
+    if (typeof AbortController !== 'undefined') {
+      try {
+        var ctl = new AbortController();
+        opts.signal = ctl.signal;
+        setTimeout(function () { try { ctl.abort(); } catch (e) { } }, 6000);
+      } catch (e) { }
+    }
+
+    return window.fetch(url, opts).then(function (res) {
+      if (!res || !res.ok) throw new Error('HTTP ' + (res ? res.status : '?'));
+      return res.json();
+    }).then(function (json) {
+      var parsed = normalizeBase(json);
+      if (!parsed.trades.length) throw new Error('empty');
+      var after = baseSignature(parsed);
+      var changed = after !== before;
+      base = parsed;
+      rebuildBaseMap();
+      syncInfo = { status: 'synced', at: new Date() };
+      renderAll();
+      if (manual) toast(changed ? ('서버의 최신 데이터로 맞췄어요 (' + base.trades.length + '건)') : ('이미 최신 데이터예요 (' + base.trades.length + '건)'));
+      return changed;
+    }).catch(function () {
+      syncInfo = { status: 'fallback', at: new Date() };
+      renderSyncInfo();
+      if (manual) toast('서버에 연결하지 못했어요 · 내장 데이터를 계속 보여줘요');
+      return false;
+    });
+  }
+
+  // ---------------------------------------------------------------- toast & modals
+  function toast(msg) {
+    var el = byId('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2300);
+  }
+
+  function openModals() {
+    var list = document.querySelectorAll('.modal-backdrop');
+    var out = [];
+    for (var i = 0; i < list.length; i++) if (!list[i].hidden) out.push(list[i]);
+    return out;
+  }
+
+  function showModal(el) {
+    lastFocus = document.activeElement || null;
+    el.hidden = false;
+    if (document.body && document.body.classList) document.body.classList.add('modal-open');
+    var f = el.querySelector('[data-autofocus]') || el.querySelector('button, input, [href]');
+    if (f && f.focus) {
+      setTimeout(function () { try { f.focus(); } catch (e) { } }, 40);
+    }
+  }
+
+  function closeModal(el) {
+    if (!el) return;
+    el.hidden = true;
+    if (!openModals().length) {
+      if (document.body && document.body.classList) document.body.classList.remove('modal-open');
+      if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) { } }
+      lastFocus = null;
+    }
+  }
+
+  function trapKeydown(e) {
+    var open = openModals();
+    if (!open.length) return;
+    var top = open[open.length - 1];
+    if (e.key === 'Escape') {
+      if (e.preventDefault) e.preventDefault();
+      closeModal(top);
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    var nodes = top.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+    var f = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (n.disabled || n.hidden || n.type === 'hidden') continue;
+      if (typeof n.getClientRects === 'function' && n.getClientRects().length === 0) continue;
+      f.push(n);
+    }
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    var active = document.activeElement;
+    if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+  }
+
+  // ---------------------------------------------------------------- cash editing
+  function openCashForm() {
+    var cash = currentCash();
+    var input = byId('cashInput');
+    input.value = fmt(cash);
+    byId('cashForm').hidden = false;
+    byId('editCashBtn').hidden = true;
+    var hintEl = byId('cashBaseHint');
+    if (state.cashDirty && base.cash > 0 && cash !== base.cash) {
+      hintEl.innerHTML = '불러온 기준 예수금 ' + esc(fmtWon(base.cash)) + ' · <button type="button" class="link-inline" id="cashRestoreBtn">기준값으로 되돌리기</button>';
+    } else {
+      hintEl.textContent = '예수금을 직접 고쳐서 저장할 수 있어요. 쉼표는 자동으로 붙어요.';
+    }
+    input.setAttribute('aria-invalid', 'false');
+    try { input.focus(); input.setSelectionRange(input.value.length, input.value.length); } catch (e) { }
+  }
+
+  function closeCashForm() {
+    byId('cashForm').hidden = true;
+    byId('editCashBtn').hidden = false;
+    byId('cashInput').setAttribute('aria-invalid', 'false');
+  }
+
+  function onCashSubmit(ev) {
+    if (ev && ev.preventDefault) ev.preventDefault();
+    var input = byId('cashInput');
+    var digits = String(input.value).replace(/[^0-9]/g, '');
+    if (!digits) {
+      input.setAttribute('aria-invalid', 'true');
+      if (input.focus) input.focus();
+      toast('예수금을 숫자로 입력해 주세요');
+      return;
+    }
+    state.cash = Number(digits);
+    state.cashDirty = true;
+    saveState();
+    closeCashForm();
+    renderAll();
+    toast('예수금을 ' + fmtWon(state.cash) + '으로 저장했어요');
+  }
+
+  // ---------------------------------------------------------------- amount inputs
+  function formatAmountField(el) {
+    var raw = el.value;
+    var start = typeof el.selectionStart === 'number' ? el.selectionStart : raw.length;
+    var atEnd = start >= raw.length;
+    var digitsBefore = raw.slice(0, start).replace(/[^0-9]/g, '').length;
+    var digits = raw.replace(/[^0-9]/g, '').replace(/^0+(?=\d)/, '');
+    var formatted = digits ? fmt(Number(digits)) : '';
+    if (formatted === raw) return;
+    el.value = formatted;
+    if (typeof el.setSelectionRange !== 'function') return;
+    var pos;
+    if (atEnd) {
+      pos = formatted.length;
+    } else {
+      pos = 0;
+      var seen = 0;
+      while (pos < formatted.length && seen < digitsBefore) {
+        var ch = formatted.charAt(pos);
+        if (ch >= '0' && ch <= '9') seen++;
+        pos++;
+      }
+    }
+    try { el.setSelectionRange(pos, pos); } catch (e) { }
+  }
+
+  function readPnlAbs() {
+    var d = String(byId('pnlInput').value).replace(/[^0-9]/g, '');
+    return d ? Number(d) : 0;
+  }
+
+  function updatePnlPreview() {
+    var v = signValue * readPnlAbs();
+    var el = byId('pnlPreview');
+    el.textContent = v === 0 ? '0원' : fmtSigned(v);
+    el.className = 'pnl-preview ' + pnlClass(v);
+  }
+
+  function setSign(v) {
+    signValue = v < 0 ? -1 : 1;
+    var plus = byId('plusBtn'), minus = byId('minusBtn');
+    plus.classList.toggle('active', signValue > 0);
+    minus.classList.toggle('active', signValue < 0);
+    plus.setAttribute('aria-pressed', signValue > 0 ? 'true' : 'false');
+    minus.setAttribute('aria-pressed', signValue < 0 ? 'true' : 'false');
+    updatePnlPreview();
+  }
+
+  // ---------------------------------------------------------------- form errors
+  function showFormError(msg, target) {
+    var el = byId('formError');
+    el.textContent = msg;
+    el.hidden = false;
+    if (target) {
+      if (target.setAttribute) target.setAttribute('aria-invalid', 'true');
+      if (target.focus) target.focus();
+    }
+  }
+
+  function clearFormError() {
+    var el = byId('formError');
+    if (!el.hidden) { el.hidden = true; el.textContent = ''; }
+    var ids = ['dateInput', 'nameInput', 'buyInput'];
+    for (var i = 0; i < ids.length; i++) {
+      var f = byId(ids[i]);
+      if (f && f.setAttribute) f.setAttribute('aria-invalid', 'false');
+    }
+  }
+
+  // ---------------------------------------------------------------- trade form
+  function resetFormAfterSave() {
+    byId('nameInput').value = '';
+    byId('buyInput').value = '';
+    byId('pnlInput').value = '';
+    byId('memoInput').value = '';
+    setSign(1);
+    clearFormError();
+  }
+
+  function cancelEdit(doReset) {
+    editingId = null;
+    byId('editBanner').hidden = true;
+    byId('editBannerText').textContent = '';
+    byId('formResetBtn').hidden = true;
+    byId('saveBtn').textContent = '저장하기';
+    byId('formTitle').textContent = '빠른 매매 기록';
+    byId('formTag').textContent = '오늘 매매를 한 줄로';
+    byId('autoApplyToggle').disabled = false;
+    byId('autoApplyToggle').checked = state.autoApply;
+    var note = byId('editNote');
+    note.hidden = true;
+    note.textContent = '';
+    if (doReset !== false) resetFormAfterSave();
+  }
+
+  function startEdit(id) {
+    var found = null;
+    var list = mergedTrades();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) { found = list[i]; break; }
+    if (!found) return;
+
+    editingId = id;
+    byId('dateInput').value = found.date;
+    byId('nameInput').value = found.name;
+    byId('buyInput').value = found.buy > 0 ? fmt(found.buy) : '';
+    byId('pnlInput').value = found.pnl !== 0 ? fmt(Math.abs(found.pnl)) : '';
+    setSign(found.pnl < 0 ? -1 : 1);
+    byId('memoInput').value = found.memo || '';
+
+    var isBase = baseMap.has(id);
+    var toggle = byId('autoApplyToggle');
+    toggle.checked = state.autoApply;
+    toggle.disabled = isBase;
+
+    byId('editBanner').hidden = false;
+    byId('editBannerText').textContent = found.name + ' · ' + dateLabel(found.date) + ' 수정 중';
+    byId('formTitle').textContent = '매매 기록 수정';
+    byId('formTag').textContent = '고친 뒤 수정 저장';
+    byId('saveBtn').textContent = '수정 저장';
+    byId('formResetBtn').hidden = false;
+
+    var note = byId('editNote');
+    note.hidden = false;
+    if (isBase) {
+      note.textContent = '불러온 기준 기록은 고쳐도 예수금에는 자동 반영되지 않아요. (예수금은 지금 값을 그대로 둬요)';
+    } else if (found.applied) {
+      note.textContent = '이 기록은 예수금에 반영돼 있어요. 저장하면 바뀐 손익만큼 예수금도 함께 조정돼요.';
+    } else {
+      note.textContent = '이 기록은 예수금에 반영되지 않았어요. 자동 반영을 켜고 저장하면 손익이 예수금에 반영돼요.';
+    }
+
+    clearFormError();
+    updatePnlPreview();
+
+    var panel = byId('formPanel');
+    if (panel && panel.scrollIntoView) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function onTradeSubmit(ev) {
+    if (ev && ev.preventDefault) ev.preventDefault();
+    clearFormError();
+
+    var date = byId('dateInput').value;
+    var name = byId('nameInput').value.trim();
+    var buyDigits = String(byId('buyInput').value).replace(/[^0-9]/g, '');
+    var pnlDigits = String(byId('pnlInput').value).replace(/[^0-9]/g, '');
+    var memo = byId('memoInput').value.trim().slice(0, 80);
+    var buy = buyDigits ? Number(buyDigits) : 0;
+    var pnlAbs = pnlDigits ? Number(pnlDigits) : 0;
+    var pnl = signValue * pnlAbs;
+
+    if (!isDateStr(date)) { showFormError('날짜를 선택해 주세요.', byId('dateInput')); return; }
+    if (!name) { showFormError('종목명을 입력해 주세요.', byId('nameInput')); return; }
+    if (!(buy > 0)) { showFormError('매수금액을 입력해 주세요.', byId('buyInput')); return; }
+
+    var auto = byId('autoApplyToggle').checked;
+    state.autoApply = auto;
+    var isEdit = !!editingId;
+
+    if (isEdit) {
+      var id = editingId;
+      var prev = null;
+      var visible = mergedTrades();
+      for (var i = 0; i < visible.length; i++) if (visible[i].id === id) { prev = visible[i]; break; }
+      if (!prev) { cancelEdit(true); return; }
+
+      var baseTrade = baseMap.get(id);
+      var next;
+      if (baseTrade) {
+        next = Object.assign({}, baseTrade, { date: date, name: name, buy: buy, pnl: pnl, memo: memo });
+        delete next.applied;
+      } else {
+        next = {
+          id: id,
+          date: date,
+          name: name,
+          sector: prev.sector || '',
+          buy: buy,
+          buyPrice: prev.buyPrice || 0,
+          sellPrice: prev.sellPrice || 0,
+          qty: prev.qty || 0,
+          pnl: pnl,
+          memo: memo,
+          createdAt: prev.createdAt || 0
+        };
+        if (prev.applied) {
+          state.cash = currentCash() + (pnl - prev.pnl);
+          state.cashDirty = true;
+          next.applied = true;
+        } else if (auto) {
+          state.cash = currentCash() + pnl;
+          state.cashDirty = true;
+          next.applied = true;
+        }
+      }
+      state.added = state.added.filter(function (t) { return t.id !== id; });
+      state.added.push(next);
+    } else {
+      var trade = {
+        id: uid(),
+        date: date,
+        name: name,
+        sector: '',
+        buy: buy,
+        buyPrice: 0,
+        sellPrice: 0,
+        qty: 0,
+        pnl: pnl,
+        memo: memo,
+        createdAt: Date.now()
+      };
+      if (auto) {
+        state.cash = currentCash() + pnl;
+        state.cashDirty = true;
+        trade.applied = true;
+      }
+      state.added.push(trade);
+    }
+
+    saveState();
+    cancelEdit(false);
+    resetFormAfterSave();
+    renderAll();
+    toast(isEdit ? '수정했어요' : (auto ? '저장했어요 · 예수금에 반영' : '저장했어요'));
+  }
+
+  // ---------------------------------------------------------------- delete
+  function openDelete(id) {
+    var found = null;
+    var list = mergedTrades();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) { found = list[i]; break; }
+    if (!found) return;
+    pendingDeleteId = id;
+
+    byId('deleteSummary').innerHTML =
+      '<div class="modal-item">' +
+        '<div><strong>' + esc(found.name) + '</strong>' +
+        '<span class="modal-item-meta">' + esc(dateLabel(found.date, true)) + (found.sector ? ' · ' + esc(found.sector) : '') + '</span></div>' +
+        '<strong class="' + pnlClass(found.pnl) + '">' + esc(fmtSigned(found.pnl)) + '</strong>' +
+      '</div>';
+
+    var note = byId('deleteNote');
+    if (found.origin === 'base') {
+      note.textContent = '불러온 기준 기록은 서버(미니앱) 원본은 그대로 두고, 이 브라우저 목록에서만 숨겨요. 예수금은 바뀌지 않아요.';
+    } else if (found.applied) {
+      note.textContent = '이 기록은 예수금에 반영돼 있어요. 삭제하면 예수금에 반영된 손익(' + fmtSigned(found.pnl) + ')도 함께 되돌려요.';
+    } else {
+      note.textContent = '이 기록은 예수금에 반영되지 않아서 예수금은 그대로예요.';
+    }
+    showModal(byId('deleteModal'));
+  }
+
+  function confirmDelete() {
+    var id = pendingDeleteId;
+    if (!id) { closeModal(byId('deleteModal')); return; }
+
+    var found = null;
+    var list = mergedTrades();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) { found = list[i]; break; }
+
+    if (found) {
+      if (found.origin === 'base') {
+        state.added = state.added.filter(function (t) { return t.id !== id; });
+        if (state.deleted.indexOf(id) === -1) state.deleted.push(id);
+      } else {
+        if (found.applied) {
+          state.cash = currentCash() - found.pnl;
+          state.cashDirty = true;
+        }
+        state.added = state.added.filter(function (t) { return t.id !== id; });
+      }
+    }
+
+    if (editingId === id) cancelEdit(true);
+    pendingDeleteId = null;
+    saveState();
+    closeModal(byId('deleteModal'));
+    renderAll();
+    toast('삭제했어요');
+  }
+
+  // ---------------------------------------------------------------- export / import
+  function buildExport() {
+    var list = mergedTrades();
+    var trades = [];
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i];
+      var item = {
+        id: t.id, date: t.date, name: t.name, sector: t.sector || '',
+        buy: t.buy, buyPrice: t.buyPrice || 0, sellPrice: t.sellPrice || 0, qty: t.qty || 0,
+        pnl: t.pnl, memo: t.memo || '', createdAt: t.createdAt || 0
+      };
+      if (t.origin === 'local' && t.applied) item.applied = true;
+      trades.push(item);
+    }
+    var st = computeStats(list);
+    return {
+      app: APP_ID,
+      schema: 1,
+      exportedAt: new Date().toISOString(),
+      cash: currentCash(),
+      goal: state.goal,
+      summary: { count: st.count, totalPnl: st.total, wins: st.wins, losses: st.losses, days: st.dayCount },
+      trades: trades
+    };
+  }
+
+  function exportJson() {
+    var data = buildExport();
+    var text = JSON.stringify(data, null, 2);
+    var name = '매매일지-백업-' + localDateStr(new Date()) + '.json';
+    try {
+      var blob = new Blob([text], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      if (a.parentNode) a.parentNode.removeChild(a);
+      setTimeout(function () { try { URL.revokeObjectURL(url); } catch (e) { } }, 1500);
+      toast('JSON 백업 파일을 내보냈어요 (' + data.trades.length + '건)');
+    } catch (e) {
+      toast('내보내기가 안 돼요 · JSON 복사를 써 보세요');
+    }
+  }
+
+  function copyJson() {
+    var text = JSON.stringify(buildExport(), null, 2);
+    function fallbackCopy() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '0';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      if (ta.parentNode) ta.parentNode.removeChild(ta);
+      toast(ok ? 'JSON을 클립보드에 복사했어요' : '복사가 안 돼요 · 내보내기를 써 주세요');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () {
+        toast('JSON을 클립보드에 복사했어요');
+      }, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  }
+
+  function parseBackup(raw) {
+    if (!raw) return null;
+    var arr = null, cash = null, goal = 0, exportedAt = '';
+    if (Array.isArray(raw)) {
+      arr = raw;
+    } else if (typeof raw === 'object' && Array.isArray(raw.trades)) {
+      arr = raw.trades;
+      if (raw.cash !== undefined && raw.cash !== null && String(raw.cash).trim() !== '' && isFinite(Number(String(raw.cash).replace(/,/g, '')))) {
+        cash = toInt(raw.cash);
+      }
+      goal = toInt(raw.goal);
+      exportedAt = typeof raw.exportedAt === 'string' ? raw.exportedAt : '';
+    } else {
+      return null;
+    }
+    var trades = [], seen = {};
+    for (var i = 0; i < arr.length; i++) {
+      var t = normalizeTrade(arr[i]);
+      if (!t) continue;
+      delete t.applied;
+      if (seen[t.id]) t.id = t.id + '_' + i;
+      seen[t.id] = true;
+      trades.push(t);
+    }
+    return { trades: trades, cash: cash, goal: goal, exportedAt: exportedAt };
+  }
+
+  function sameAsBase(t) {
+    var b = baseMap.get(t.id);
+    if (!b) return false;
+    return b.date === t.date && b.name === t.name && b.buy === t.buy && b.pnl === t.pnl &&
+      (b.memo || '') === (t.memo || '') && (b.sector || '') === (t.sector || '');
+  }
+
+  function handleImportText(text, filename) {
+    var raw;
+    try { raw = JSON.parse(text); } catch (e) { toast('JSON 파일을 읽지 못했어요'); return; }
+    var parsed = parseBackup(raw);
+    if (!parsed || !parsed.trades.length) { toast('가져올 매매 기록이 없어요'); return; }
+    pendingImport = parsed;
+    var st = computeStats(parsed.trades);
+    var dates = parsed.trades.map(function (t) { return t.date; }).sort();
+
+    byId('importSummary').innerHTML =
+      '<p class="import-file">' + esc(filename || '붙여넣은 JSON') + '</p>' +
+      '<div class="modal-item"><span>매매 기록</span><strong>' + st.count + '건</strong></div>' +
+      '<div class="modal-item"><span>합계 손익</span><strong class="' + pnlClass(st.total) + '">' + esc(fmtSigned(st.total)) + '</strong></div>' +
+      '<div class="modal-item"><span>기간</span><strong>' + esc(dates[0]) + ' ~ ' + esc(dates[dates.length - 1]) + '</strong></div>' +
+      (parsed.cash !== null ? '<div class="modal-item"><span>예수금</span><strong>' + esc(fmtWon(parsed.cash)) + '</strong></div>' : '') +
+      '<p class="modal-note">합치기는 지금 목록에 없는 기록만 더하고 예수금은 그대로 둬요. 덮어쓰기는 지금 목록을 이 파일의 기록으로 바꾸고 예수금도 파일 값으로 맞춰요.</p>';
+
+    closeModal(byId('dataModal'));
+    showModal(byId('importModal'));
+  }
+
+  function applyImport(mode) {
+    if (!pendingImport) return;
+    var imported = pendingImport.trades;
+    var addedCount = 0;
+
+    function put(t) {
+      for (var i = 0; i < state.added.length; i++) {
+        if (state.added[i].id === t.id) { state.added[i] = t; return; }
+      }
+      state.added.push(t);
+      addedCount++;
+    }
+
+    if (mode === 'replace') {
+      state.added = [];
+      state.deleted = [];
+      addedCount = 0;
+      for (var i = 0; i < imported.length; i++) {
+        if (!sameAsBase(imported[i])) put(imported[i]);
+      }
+      if (pendingImport.cash !== null) {
+        state.cash = pendingImport.cash;
+        state.cashDirty = true;
+      }
+      if (pendingImport.goal > 0) state.goal = pendingImport.goal;
+      cancelEdit(true);
+      saveState();
+      closeModal(byId('importModal'));
+      pendingImport = null;
+      renderAll();
+      toast('백업 ' + imported.length + '건으로 덮어썼어요');
+      return;
+    }
+
+    var visible = {};
+    var cur = mergedTrades();
+    for (var j = 0; j < cur.length; j++) visible[cur[j].id] = true;
+    for (var k = 0; k < imported.length; k++) {
+      var t = imported[k];
+      if (visible[t.id] || sameAsBase(t)) continue;
+      put(t);
+      visible[t.id] = true;
+    }
+    saveState();
+    closeModal(byId('importModal'));
+    pendingImport = null;
+    renderAll();
+    toast(addedCount > 0 ? (addedCount + '건을 기존 기록에 합쳤어요') : '새로 추가할 기록이 없어요');
+  }
+
+  function openDataModal() {
+    renderSyncInfo();
+    showModal(byId('dataModal'));
+  }
+
+  // ---------------------------------------------------------------- wiring
+  function on(id, type, handler) {
+    var el = byId(id);
+    if (el && el.addEventListener) el.addEventListener(type, handler);
+  }
+
+  function setTab(tab) {
+    currentTab = tab === 'daily' ? 'daily' : 'list';
+    renderList(mergedTrades());
+  }
+
+  function init() {
+    rebuildBaseMap();
+
+    var now = new Date();
+    byId('todayLabel').textContent = now.getFullYear() + '년 ' + (now.getMonth() + 1) + '월 ' + now.getDate() + '일 ' + WEEKDAYS[now.getDay()] + '요일';
+    byId('dateInput').value = localDateStr(now);
+    byId('autoApplyToggle').checked = state.autoApply;
+
+    // header / data modal
+    on('openDataBtn', 'click', openDataModal);
+    on('dataCloseBtn', 'click', function () { closeModal(byId('dataModal')); });
+    on('syncNowBtn', 'click', function () { syncBase(true); });
+    on('exportBtn', 'click', exportJson);
+    on('copyJsonBtn', 'click', copyJson);
+    on('importBtn', 'click', function () { var f = byId('importFile'); if (f && f.click) f.click(); });
+    on('importFile', 'change', function () {
+      var input = byId('importFile');
+      var file = input.files && input.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        input.value = '';
+        handleImportText(String(reader.result || ''), file.name);
+      };
+      reader.onerror = function () { input.value = ''; toast('파일을 읽지 못했어요'); };
+      reader.readAsText(file);
+    });
+
+    // import modal
+    on('importMergeBtn', 'click', function () { applyImport('merge'); });
+    on('importReplaceBtn', 'click', function () { applyImport('replace'); });
+    on('importCancelBtn', 'click', function () { pendingImport = null; closeModal(byId('importModal')); });
+
+    // cash
+    on('editCashBtn', 'click', openCashForm);
+    on('cashCancelBtn', 'click', closeCashForm);
+    on('cashForm', 'submit', onCashSubmit);
+    on('cashForm', 'click', function (e) {
+      var t = e && e.target;
+      if (t && t.id === 'cashRestoreBtn') {
+        state.cash = null;
+        state.cashDirty = false;
+        saveState();
+        closeCashForm();
+        renderAll();
+        toast('불러온 기준 예수금으로 되돌렸어요');
+      }
+    });
+    on('cashInput', 'input', function () { formatAmountField(byId('cashInput')); });
+
+    // trade form
+    on('tradeForm', 'submit', onTradeSubmit);
+    on('formResetBtn', 'click', function () { cancelEdit(true); });
+    on('plusBtn', 'click', function () { setSign(1); });
+    on('minusBtn', 'click', function () { setSign(-1); });
+
+    on('buyInput', 'input', function () {
+      formatAmountField(byId('buyInput'));
+      clearFormError();
+    });
+    on('pnlInput', 'input', function () {
+      var el = byId('pnlInput');
+      var raw = el.value;
+      if (raw.charAt(0) === '-' || raw.charAt(0) === '\u2212') { setSign(-1); el.value = raw.slice(1); }
+      else if (raw.charAt(0) === '+') { setSign(1); el.value = raw.slice(1); }
+      formatAmountField(el);
+      updatePnlPreview();
+      clearFormError();
+    });
+    on('nameInput', 'input', clearFormError);
+    on('dateInput', 'input', clearFormError);
+    on('dateInput', 'change', clearFormError);
+
+    // tabs & filter
+    on('tabList', 'click', function () { setTab('list'); });
+    on('tabDaily', 'click', function () { setTab('daily'); });
+    on('monthFilter', 'change', function () {
+      monthFilterVal = byId('monthFilter').value || 'all';
+      renderList(mergedTrades());
+    });
+
+    // list actions (delegated)
+    on('tradeList', 'click', function (e) {
+      var t = e && e.target;
+      var btn = (t && t.closest) ? t.closest('[data-act]') : null;
+      if (!btn) return;
+      var act = btn.getAttribute('data-act');
+      var id = btn.getAttribute('data-id');
+      if (act === 'edit') startEdit(id);
+      else if (act === 'delete') openDelete(id);
+    });
+    on('dayList', 'click', function (e) {
+      var t = e && e.target;
+      var btn = (t && t.closest) ? t.closest('[data-act="toggle-day"]') : null;
+      if (!btn) return;
+      var day = btn.getAttribute('data-day');
+      openDays[day] = !openDays[day];
+      renderList(mergedTrades());
+    });
+
+    // delete modal
+    on('deleteCancelBtn', 'click', function () { pendingDeleteId = null; closeModal(byId('deleteModal')); });
+    on('deleteConfirmBtn', 'click', confirmDelete);
+
+    // backdrop click
+    ['deleteModal', 'dataModal', 'importModal'].forEach(function (id) {
+      var el = byId(id);
+      if (el && el.addEventListener) {
+        el.addEventListener('click', function (e) { if (e.target === el) closeModal(el); });
+      }
+    });
+
+    document.addEventListener('keydown', trapKeydown);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && syncInfo.status !== 'loading' && syncInfo.at && (Date.now() - syncInfo.at.getTime() > 30000)) {
+        syncBase(false);
+      }
+    });
+
+    if (!storageOk) byId('storageWarning').hidden = false;
+
+    setSign(1);
+    renderAll();
+    syncBase(false);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
