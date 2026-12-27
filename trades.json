@@ -1105,5 +1105,1744 @@
       "memo": "오후 사이버보안 수급 재유입 구간 단타 익절 (+0.33%, 76,033→76,462원)",
       "createdAt": 1798071420007
     }
-  ]
+  ],
+  "marketByDate": {
+    "2026-12-14": {
+      "sectors": [
+        "사이버보안",
+        "2차전지",
+        "바이오",
+        "반도체"
+      ],
+      "stocks": [
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 30.0,
+          "amountEok": 3986,
+          "over100b": true,
+          "leader": true
+        },
+        {
+          "name": "한국전자인증",
+          "sector": "사이버보안",
+          "changePct": 29.88,
+          "amountEok": 1780,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 23.95,
+          "amountEok": 3062,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "모니터랩",
+          "sector": "사이버보안",
+          "changePct": 21.3,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "파이오링크",
+          "sector": "사이버보안",
+          "changePct": 21.18,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "화신정공",
+          "sector": "자동차부품",
+          "changePct": 17.19,
+          "amountEok": 1555,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "라온시큐어",
+          "sector": "사이버보안",
+          "changePct": 16.94,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "윈스테크넷",
+          "sector": "사이버보안",
+          "changePct": 15.79,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한국정보통신",
+          "sector": "IT서비스",
+          "changePct": 10.85,
+          "amountEok": 1204,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엑스게이트",
+          "sector": "사이버보안",
+          "changePct": 9.34,
+          "amountEok": 1454,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 8.96,
+          "amountEok": 1734,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성SDI",
+          "sector": "2차전지",
+          "changePct": 6.84,
+          "amountEok": 2518,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "대한항공",
+          "sector": "항공",
+          "changePct": 5.11,
+          "amountEok": 1766,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG에너지솔루션",
+          "sector": "2차전지",
+          "changePct": 4.55,
+          "amountEok": 1005,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 4.14,
+          "amountEok": 1354,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "셀트리온",
+          "sector": "바이오",
+          "changePct": 4.14,
+          "amountEok": 1259,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK하이닉스",
+          "sector": "반도체",
+          "changePct": 2.23,
+          "amountEok": 30117,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 2.12,
+          "amountEok": 2382,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG씨엔에스",
+          "sector": "IT서비스",
+          "changePct": 1.65,
+          "amountEok": 1219,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "신한지주",
+          "sector": "금융",
+          "changePct": 1.41,
+          "amountEok": 1086,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 1.32,
+          "amountEok": 2088,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자우",
+          "sector": "반도체",
+          "changePct": 1.22,
+          "amountEok": 3438,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 0.36,
+          "amountEok": 1134,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +1.32%·코스닥 +3.71% 반등. AI 해킹·PQC 이슈로 보안주 상한가 러시(샌즈랩·휴네시온도 상한가)."
+    },
+    "2026-12-15": {
+      "sectors": [
+        "핀테크",
+        "로봇",
+        "AI·SW",
+        "IT서비스"
+      ],
+      "stocks": [
+        {
+          "name": "코나아이",
+          "sector": "핀테크",
+          "changePct": 21.75,
+          "amountEok": 1217,
+          "over100b": true,
+          "leader": true
+        },
+        {
+          "name": "매드업",
+          "sector": "AI·SW",
+          "changePct": 20.19,
+          "amountEok": 1653,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "원익홀딩스",
+          "sector": "반도체장비",
+          "changePct": 8.75,
+          "amountEok": 1108,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "레인보우로보틱스",
+          "sector": "로봇",
+          "changePct": 7.27,
+          "amountEok": 1550,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "에스피지",
+          "sector": "로봇",
+          "changePct": 7.2,
+          "amountEok": 1165,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼현",
+          "sector": "로봇",
+          "changePct": 4.51,
+          "amountEok": 1214,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 3.19,
+          "amountEok": 2194,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 3.06,
+          "amountEok": 1552,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "주성엔지니어링",
+          "sector": "반도체장비",
+          "changePct": 2.68,
+          "amountEok": 1174,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "빅웨이브로보틱스",
+          "sector": "로봇",
+          "changePct": 2.56,
+          "amountEok": 1054,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG씨엔에스",
+          "sector": "IT서비스",
+          "changePct": 1.4,
+          "amountEok": 1274,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 1.37,
+          "amountEok": 8184,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "S-Oil",
+          "sector": "정유",
+          "changePct": 0.94,
+          "amountEok": 1117,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG에너지솔루션",
+          "sector": "2차전지",
+          "changePct": 0.14,
+          "amountEok": 1090,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 -2.36% 급락·코스닥 +0.86%. 핀테크·로봇·AI SW로 수급 이동(쿠콘·웹케시·더즌 상한가)."
+    },
+    "2026-12-16": {
+      "sectors": [
+        "반도체",
+        "금융",
+        "로봇",
+        "2차전지"
+      ],
+      "stocks": [
+        {
+          "name": "영광와이케이엠씨",
+          "sector": "반도체 소부장",
+          "changePct": 29.92,
+          "amountEok": 1065,
+          "over100b": true,
+          "leader": true
+        },
+        {
+          "name": "SFA반도체",
+          "sector": "반도체",
+          "changePct": 15.57,
+          "amountEok": 1275,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "웹케시",
+          "sector": "핀테크",
+          "changePct": 14.89,
+          "amountEok": 1065,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "한국피아이엠",
+          "sector": "로봇부품",
+          "changePct": 14.27,
+          "amountEok": 1165,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "미래에셋벤처투자",
+          "sector": "벤처캐피탈",
+          "changePct": 9.16,
+          "amountEok": 1871,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "빅웨이브로보틱스",
+          "sector": "로봇",
+          "changePct": 6.83,
+          "amountEok": 2544,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "한미반도체",
+          "sector": "반도체",
+          "changePct": 5.16,
+          "amountEok": 1426,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 4.07,
+          "amountEok": 5861,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 3.54,
+          "amountEok": 3748,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "주성엔지니어링",
+          "sector": "반도체장비",
+          "changePct": 2.47,
+          "amountEok": 1323,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK하이닉스",
+          "sector": "반도체",
+          "changePct": 1.82,
+          "amountEok": 38071,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성SDI",
+          "sector": "2차전지",
+          "changePct": 1.78,
+          "amountEok": 2156,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자",
+          "sector": "반도체",
+          "changePct": 1.34,
+          "amountEok": 26621,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "KB금융",
+          "sector": "금융",
+          "changePct": 1.27,
+          "amountEok": 2214,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "신한지주",
+          "sector": "금융",
+          "changePct": 1.12,
+          "amountEok": 1106,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자우",
+          "sector": "반도체",
+          "changePct": 0.96,
+          "amountEok": 4693,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "하나금융지주",
+          "sector": "금융",
+          "changePct": 0.66,
+          "amountEok": 1097,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +0.59%·코스닥 -1.08%. 반도체가 지수 방어, 보안주는 평균 -6.71% 차익 매물."
+    },
+    "2026-12-17": {
+      "sectors": [
+        "사이버보안",
+        "IT서비스",
+        "반도체",
+        "전력기기·건설"
+      ],
+      "stocks": [
+        {
+          "name": "윈스테크넷",
+          "sector": "사이버보안",
+          "changePct": 26.6,
+          "amountEok": 1588,
+          "over100b": true,
+          "leader": true
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 25.71,
+          "amountEok": 3805,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 23.34,
+          "amountEok": 9835,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "파이오링크",
+          "sector": "사이버보안",
+          "changePct": 16.73,
+          "amountEok": 142,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한국정보통신",
+          "sector": "IT서비스",
+          "changePct": 15.62,
+          "amountEok": 1241,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "라온시큐어",
+          "sector": "사이버보안",
+          "changePct": 13.04,
+          "amountEok": 620,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "휴네시온",
+          "sector": "사이버보안",
+          "changePct": 9.57,
+          "amountEok": 66,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한국전자인증",
+          "sector": "사이버보안",
+          "changePct": 8.04,
+          "amountEok": 131,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "LG전자",
+          "sector": "가전·로봇",
+          "changePct": 7.81,
+          "amountEok": 1656,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "모니터랩",
+          "sector": "사이버보안",
+          "changePct": 7.42,
+          "amountEok": 26,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "휴림로봇",
+          "sector": "로봇",
+          "changePct": 7.31,
+          "amountEok": 1030,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 6.97,
+          "amountEok": 2076,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 6.94,
+          "amountEok": 2039,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG씨엔에스",
+          "sector": "IT서비스",
+          "changePct": 6.72,
+          "amountEok": 2956,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성E&A",
+          "sector": "건설",
+          "changePct": 5.23,
+          "amountEok": 1334,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK하이닉스",
+          "sector": "반도체",
+          "changePct": 4.08,
+          "amountEok": 28811,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자우",
+          "sector": "반도체",
+          "changePct": 3.67,
+          "amountEok": 5355,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "sector": "전력기기",
+          "changePct": 3.59,
+          "amountEok": 1287,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 3.17,
+          "amountEok": 4340,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "주성엔지니어링",
+          "sector": "반도체장비",
+          "changePct": 3.15,
+          "amountEok": 1236,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "샌즈랩",
+          "sector": "사이버보안",
+          "changePct": 3.09,
+          "amountEok": 182,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "삼성전자",
+          "sector": "반도체",
+          "changePct": 2.87,
+          "amountEok": 29653,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 2.56,
+          "amountEok": 3366,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 2.09,
+          "amountEok": 1096,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "KB금융",
+          "sector": "금융",
+          "changePct": 1.18,
+          "amountEok": 1208,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "NAVER",
+          "sector": "유통·플랫폼",
+          "changePct": 1.02,
+          "amountEok": 1138,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +2.26%·코스닥 +1.49%. 보안주 재폭등(51종목 평균 +5.77%)·IT서비스·전력기기 강세."
+    },
+    "2026-12-18": {
+      "sectors": [
+        "신규상장",
+        "사이버보안",
+        "조선·원전",
+        "자동차부품"
+      ],
+      "stocks": [
+        {
+          "name": "다비오",
+          "sector": "신규상장",
+          "changePct": 180.0,
+          "amountEok": 16378,
+          "over100b": true,
+          "leader": true,
+          "note": "상장 첫날 · 공모가(10,000원) 대비"
+        },
+        {
+          "name": "페스카로",
+          "sector": "사이버보안",
+          "changePct": 29.93,
+          "amountEok": 467,
+          "over100b": false,
+          "leader": false,
+          "note": "상한가"
+        },
+        {
+          "name": "다우데이타",
+          "sector": "사이버보안",
+          "changePct": 29.85,
+          "amountEok": 731,
+          "over100b": false,
+          "leader": false,
+          "note": "상한가"
+        },
+        {
+          "name": "우리넷",
+          "sector": "사이버보안",
+          "changePct": 22.18,
+          "amountEok": 950,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "코위버",
+          "sector": "사이버보안",
+          "changePct": 20.97,
+          "amountEok": 276,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한컴위드",
+          "sector": "사이버보안",
+          "changePct": 7.36,
+          "amountEok": 614,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "HD현대중공업",
+          "sector": "조선",
+          "changePct": 6.18,
+          "amountEok": 1276,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "윈스테크넷",
+          "sector": "사이버보안",
+          "changePct": 6.12,
+          "amountEok": 1408,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 5.64,
+          "amountEok": 3165,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 5.52,
+          "amountEok": 3280,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성E&A",
+          "sector": "건설",
+          "changePct": 4.97,
+          "amountEok": 2174,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "샌즈랩",
+          "sector": "사이버보안",
+          "changePct": 4.43,
+          "amountEok": 137,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "두산에너빌리티",
+          "sector": "원전·SMR",
+          "changePct": 3.28,
+          "amountEok": 1748,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대차",
+          "sector": "자동차",
+          "changePct": 2.83,
+          "amountEok": 1727,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "하나금융지주",
+          "sector": "금융",
+          "changePct": 2.53,
+          "amountEok": 1908,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LS ELECTRIC",
+          "sector": "전력기기",
+          "changePct": 2.38,
+          "amountEok": 1321,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "모니터랩",
+          "sector": "사이버보안",
+          "changePct": 1.52,
+          "amountEok": 16,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "NAVER",
+          "sector": "유통·플랫폼",
+          "changePct": 1.14,
+          "amountEok": 1894,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK텔레콤",
+          "sector": "통신",
+          "changePct": 0.83,
+          "amountEok": 1295,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "포스코인터내셔널",
+          "sector": "무역·에너지",
+          "changePct": 0.5,
+          "amountEok": 1055,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 0.31,
+          "amountEok": 866,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "KB금융",
+          "sector": "금융",
+          "changePct": 0.15,
+          "amountEok": 1445,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG전자",
+          "sector": "가전·로봇",
+          "changePct": 0.12,
+          "amountEok": 1279,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 0.1,
+          "amountEok": 5846,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK하이닉스",
+          "sector": "반도체",
+          "changePct": 0.08,
+          "amountEok": 36615,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 -0.06%·코스닥 +0.47%. 다비오 상장 첫날 +180%, 정부 PQC 대책에 보안·신규주 강세."
+    },
+    "2026-12-21": {
+      "sectors": [
+        "자동차",
+        "방산",
+        "IT서비스",
+        "사이버보안"
+      ],
+      "stocks": [
+        {
+          "name": "인터엑스",
+          "sector": "신규상장",
+          "changePct": 58.5,
+          "amountEok": 8762,
+          "over100b": true,
+          "leader": true,
+          "note": "상장 첫날 · 공모가(8,000원) 대비"
+        },
+        {
+          "name": "삼미금속",
+          "sector": "철강·금속",
+          "changePct": 19.27,
+          "amountEok": 1310,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "프로티나",
+          "sector": "바이오",
+          "changePct": 18.51,
+          "amountEok": 1040,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지란지교시큐리티",
+          "sector": "사이버보안",
+          "changePct": 18.34,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "현대차",
+          "sector": "자동차",
+          "changePct": 15.23,
+          "amountEok": 6670,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대오토에버",
+          "sector": "IT서비스",
+          "changePct": 13.69,
+          "amountEok": 1542,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "한화에어로스페이스",
+          "sector": "방산",
+          "changePct": 11.48,
+          "amountEok": 1341,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엑스게이트",
+          "sector": "사이버보안",
+          "changePct": 10.94,
+          "amountEok": 1431,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "페스카로",
+          "sector": "사이버보안",
+          "changePct": 10.43,
+          "amountEok": 1346,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "우리넷",
+          "sector": "사이버보안",
+          "changePct": 10.37,
+          "amountEok": 965,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "아이씨티케이",
+          "sector": "사이버보안",
+          "changePct": 9.1,
+          "amountEok": 1072,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 8.5,
+          "amountEok": 3320,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "기아",
+          "sector": "자동차",
+          "changePct": 7.17,
+          "amountEok": 1004,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "윈스테크넷",
+          "sector": "사이버보안",
+          "changePct": 6.96,
+          "amountEok": 1230,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "드림시큐리티",
+          "sector": "사이버보안",
+          "changePct": 6.69,
+          "amountEok": 2270,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자우",
+          "sector": "반도체",
+          "changePct": 5.84,
+          "amountEok": 7381,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG전자",
+          "sector": "가전·로봇",
+          "changePct": 4.27,
+          "amountEok": 2185,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자",
+          "sector": "반도체",
+          "changePct": 4.21,
+          "amountEok": 34801,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "NAVER",
+          "sector": "유통·플랫폼",
+          "changePct": 3.78,
+          "amountEok": 1164,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "주성엔지니어링",
+          "sector": "반도체장비",
+          "changePct": 3.36,
+          "amountEok": 1127,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 3.09,
+          "amountEok": 2638,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 2.35,
+          "amountEok": 4117,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 2.13,
+          "amountEok": 7335,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "파이오링크",
+          "sector": "사이버보안",
+          "changePct": 2.06,
+          "amountEok": 93,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 1.93,
+          "amountEok": 2983,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK하이닉스",
+          "sector": "반도체",
+          "changePct": 1.8,
+          "amountEok": 27033,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 1.54,
+          "amountEok": 4967,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG씨엔에스",
+          "sector": "IT서비스",
+          "changePct": 1.34,
+          "amountEok": 3121,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "휴네시온",
+          "sector": "사이버보안",
+          "changePct": 0.99,
+          "amountEok": 67,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "삼성E&A",
+          "sector": "건설",
+          "changePct": 0.56,
+          "amountEok": 1193,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +2.72%·코스닥 +1.64%. 기관 1.4조 매수에 현대차 +15.23% 등 자동차·방산·IT서비스 주도."
+    },
+    "2026-12-22": {
+      "sectors": [
+        "사이버보안",
+        "우주항공·방산",
+        "신규상장",
+        "자동차"
+      ],
+      "stocks": [
+        {
+          "name": "데스틴파워",
+          "sector": "신규상장",
+          "changePct": 44.5,
+          "amountEok": 10319,
+          "over100b": true,
+          "leader": true,
+          "note": "상장 첫날"
+        },
+        {
+          "name": "AP위성",
+          "sector": "우주항공",
+          "changePct": 29.97,
+          "amountEok": 1417,
+          "over100b": true,
+          "leader": false,
+          "note": "상한가"
+        },
+        {
+          "name": "한컴위드",
+          "sector": "사이버보안",
+          "changePct": 25.86,
+          "amountEok": 2498,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "하나에어로",
+          "sector": "우주항공·방산",
+          "changePct": 23.58,
+          "amountEok": 1771,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성에피스홀딩스",
+          "sector": "바이오",
+          "changePct": 14.16,
+          "amountEok": 920,
+          "over100b": false,
+          "leader": false,
+          "note": "KRX 정규장 기준 · NXT 합산 1,004억"
+        },
+        {
+          "name": "코위버",
+          "sector": "사이버보안",
+          "changePct": 9.98,
+          "amountEok": 202,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "파수AI",
+          "sector": "사이버보안",
+          "changePct": 8.51,
+          "amountEok": 371,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "이글루",
+          "sector": "사이버보안",
+          "changePct": 8.16,
+          "amountEok": 78,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한국정보인증",
+          "sector": "사이버보안",
+          "changePct": 6.68,
+          "amountEok": 394,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "휴네시온",
+          "sector": "사이버보안",
+          "changePct": 6.62,
+          "amountEok": 21,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 4.79,
+          "amountEok": 5425,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지란지교시큐리티",
+          "sector": "사이버보안",
+          "changePct": 4.17,
+          "amountEok": 38,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한화에어로스페이스",
+          "sector": "방산",
+          "changePct": 3.86,
+          "amountEok": 1010,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 3.79,
+          "amountEok": 2267,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "기아",
+          "sector": "자동차",
+          "changePct": 3.68,
+          "amountEok": 1220,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LIG디펜스앤에어로스페이스",
+          "sector": "방산",
+          "changePct": 2.75,
+          "amountEok": 1038,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 1.03,
+          "amountEok": 1267,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 0.78,
+          "amountEok": 1873,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대차",
+          "sector": "자동차",
+          "changePct": 0.64,
+          "amountEok": 4725,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 -2.21%·코스닥 -1.97%. 보안·우주항공·신규주(데스틴파워 +44.5%)만 강세."
+    },
+    "2026-12-23": {
+      "sectors": [
+        "희토류·자석",
+        "원전·SMR",
+        "건설",
+        "신규상장",
+        "사이버보안"
+      ],
+      "stocks": [
+        {
+          "name": "유니온머티리얼",
+          "sector": "희토류·자석",
+          "changePct": 30.0,
+          "amountEok": null,
+          "over100b": false,
+          "leader": true,
+          "note": "상한가 · 거래대금 미확인(1,000억 미달)"
+        },
+        {
+          "name": "인터엑스",
+          "sector": "신규상장",
+          "changePct": 29.91,
+          "amountEok": 2107,
+          "over100b": true,
+          "leader": false,
+          "note": "상한가"
+        },
+        {
+          "name": "LS에코에너지",
+          "sector": "희토류·자석",
+          "changePct": 29.8,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false,
+          "note": "상한가 · 거래대금 미확인(1,000억 미달)"
+        },
+        {
+          "name": "엠디에스코리아",
+          "sector": "신규상장",
+          "changePct": 27.83,
+          "amountEok": 8400,
+          "over100b": true,
+          "leader": false,
+          "note": "상장 첫날 · 약 8,400억"
+        },
+        {
+          "name": "삼표시멘트",
+          "sector": "건설·건자재",
+          "changePct": 25.38,
+          "amountEok": 1363,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "제이에스링크",
+          "sector": "희토류·자석",
+          "changePct": 24.72,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false,
+          "note": "장중 상한 터치 후 풀림"
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 13.23,
+          "amountEok": 8558,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "라온시큐어",
+          "sector": "사이버보안",
+          "changePct": 11.29,
+          "amountEok": 695,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "포스코인터내셔널",
+          "sector": "무역·에너지",
+          "changePct": 11.07,
+          "amountEok": 585,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "한전기술",
+          "sector": "원전·SMR",
+          "changePct": 10.24,
+          "amountEok": 569,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "고려아연",
+          "sector": "비철금속",
+          "changePct": 9.18,
+          "amountEok": null,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "현대건설",
+          "sector": "건설",
+          "changePct": 8.55,
+          "amountEok": 840,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "두산에너빌리티",
+          "sector": "원전·SMR",
+          "changePct": 7.71,
+          "amountEok": 3312,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "다비오",
+          "sector": "신규상장",
+          "changePct": 5.35,
+          "amountEok": 2428,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 5.11,
+          "amountEok": 770,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "AP위성",
+          "sector": "우주항공",
+          "changePct": 3.92,
+          "amountEok": 1393,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 3.65,
+          "amountEok": 2245,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "기아",
+          "sector": "자동차",
+          "changePct": 2.71,
+          "amountEok": 1025,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "한화에어로스페이스",
+          "sector": "방산",
+          "changePct": 2.2,
+          "amountEok": 1049,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자",
+          "sector": "반도체",
+          "changePct": 1.06,
+          "amountEok": 27895,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 0.43,
+          "amountEok": 2488,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대차",
+          "sector": "자동차",
+          "changePct": 0.16,
+          "amountEok": 2964,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +0.97%·코스닥 -0.50%. 희토류·원전·건설·신규주에 수급 집중."
+    },
+    "2026-12-24": {
+      "sectors": [
+        "신규상장",
+        "스페이스X",
+        "로봇·스마트글래스",
+        "사이버보안"
+      ],
+      "stocks": [
+        {
+          "name": "제논",
+          "sector": "신규상장",
+          "changePct": 198.12,
+          "amountEok": 16130,
+          "over100b": true,
+          "leader": true,
+          "note": "상장 첫날"
+        },
+        {
+          "name": "아주IB투자",
+          "sector": "스페이스X",
+          "changePct": 24.27,
+          "amountEok": 3316,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "비에이치",
+          "sector": "로봇·스마트글래스",
+          "changePct": 21.22,
+          "amountEok": 1236,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 13.98,
+          "amountEok": 1884,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "이글루",
+          "sector": "사이버보안",
+          "changePct": 10.35,
+          "amountEok": 421,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "미래에셋벤처투자",
+          "sector": "스페이스X",
+          "changePct": 10.12,
+          "amountEok": 1996,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "화신정공",
+          "sector": "자동차부품",
+          "changePct": 10.09,
+          "amountEok": 1045,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대오토에버",
+          "sector": "로봇·스마트글래스",
+          "changePct": 8.73,
+          "amountEok": 1151,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "파이오링크",
+          "sector": "사이버보안",
+          "changePct": 8.41,
+          "amountEok": 64.5,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "LG이노텍",
+          "sector": "로봇·스마트글래스",
+          "changePct": 7.57,
+          "amountEok": 849,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "LG씨엔에스",
+          "sector": "IT서비스",
+          "changePct": 6.84,
+          "amountEok": 2774,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "휴네시온",
+          "sector": "사이버보안",
+          "changePct": 5.66,
+          "amountEok": 17.1,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "삼성에스디에스",
+          "sector": "IT서비스",
+          "changePct": 5.34,
+          "amountEok": 2177,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "LG전자",
+          "sector": "가전·로봇",
+          "changePct": 5.34,
+          "amountEok": 1794,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "샌즈랩",
+          "sector": "사이버보안",
+          "changePct": 4.4,
+          "amountEok": 95.5,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "인스피언",
+          "sector": "사이버보안",
+          "changePct": 3.93,
+          "amountEok": 59.2,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "현대모비스",
+          "sector": "자동차부품",
+          "changePct": 3.82,
+          "amountEok": 1690,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 3.31,
+          "amountEok": 7637,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "현대차",
+          "sector": "자동차",
+          "changePct": 3.16,
+          "amountEok": 4208,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "SK스퀘어",
+          "sector": "반도체",
+          "changePct": 2.45,
+          "amountEok": 2015,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "아톤",
+          "sector": "사이버보안",
+          "changePct": 2.38,
+          "amountEok": 106,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "모니터랩",
+          "sector": "사이버보안",
+          "changePct": 1.92,
+          "amountEok": 8.4,
+          "over100b": false,
+          "leader": false
+        },
+        {
+          "name": "삼성전자",
+          "sector": "반도체",
+          "changePct": 1.71,
+          "amountEok": 21396,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전자우",
+          "sector": "반도체",
+          "changePct": 1.49,
+          "amountEok": 5289,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 0.7,
+          "amountEok": 1750,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "주성엔지니어링",
+          "sector": "반도체장비",
+          "changePct": 0.5,
+          "amountEok": 1012,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "삼성전기",
+          "sector": "반도체",
+          "changePct": 0.32,
+          "amountEok": 2253,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +0.44%·코스닥 -0.45%. 제논 +198% 상장 첫날, 스페이스X·로봇·보안 강세."
+    }
+  }
 }

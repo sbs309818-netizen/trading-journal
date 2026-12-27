@@ -286,6 +286,93 @@
     .dpnl-note { margin: 10px 2px 0; font-size: 12px; line-height: 1.5; color: var(--subtle); }
     .dpnl-empty { padding: 26px 10px; text-align: center; color: var(--muted); font-size: 13px; }
     .dpnl-empty-cell { height: 64px; text-align: center !important; color: var(--muted); font-size: 12.5px; }
+    .dpnl-count { font-weight: 800; color: var(--text); }
+    .dpnl-count-line { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; font-size: 11.5px; line-height: 1.25; }
+    .dpnl-winloss-inline { display: flex; gap: 4px; }
+
+    /* ---------- daily market: 강세 섹터·종목 ---------- */
+    .dpnl-view-toggle { display: flex; gap: 6px; margin: 0 0 12px; }
+    .dpnl-vtab {
+      flex: 1 1 0; min-height: 44px; padding: 0 10px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--muted);
+      font-size: 13.5px; font-weight: 800; white-space: nowrap;
+    }
+    .dpnl-vtab.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+    .mkt-block { padding: 6px 8px 10px; border-bottom: 1px solid var(--border); margin-bottom: 2px; }
+    .dpnl-trades-title { padding: 8px 8px 2px; font-size: 12px; font-weight: 800; color: var(--muted); }
+    .mkt-head { font-size: 13px; font-weight: 800; color: var(--text); margin: 2px 2px 6px; }
+    .mkt-sectors { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 2px 6px; }
+    .mkt-sector {
+      font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      background: var(--up-bg); color: var(--up); white-space: nowrap;
+    }
+    .mkt-counts { margin: 0 2px 4px; font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .mkt-counts b { color: var(--text); font-weight: 800; }
+    .mkt-counts .c-big { color: var(--up); }
+    .mkt-counts .c-lead { color: var(--warn); }
+    .mkt-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 6px 4px; text-align: left;
+    }
+    .mkt-row + .mkt-row { border-top: 1px dashed var(--border); }
+    .mkt-main { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 6px; min-width: 0; }
+    .mkt-name { font-size: 12.5px; font-weight: 800; color: var(--text); overflow-wrap: anywhere; }
+    .mkt-badges { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+    .mkt-badge {
+      font-size: 10.5px; font-weight: 800; padding: 1px 6px; border-radius: 6px; white-space: nowrap;
+    }
+    .mkt-badge-leader { background: rgba(217,119,6,.16); color: var(--warn); }
+    .mkt-badge-100b { background: var(--up-bg); color: var(--up); }
+    .mkt-sector-tag { font-size: 10.5px; font-weight: 700; color: var(--subtle); }
+    .mkt-stock-note { font-size: 10.5px; color: var(--subtle); }
+    .mkt-right { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; white-space: nowrap; }
+    .mkt-chg { font-size: 12.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .mkt-amt { font-size: 10.5px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .mkt-more {
+      display: block; width: 100%; min-height: 40px; margin-top: 4px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--link);
+      font-size: 12.5px; font-weight: 800;
+    }
+    .mkt-note { margin: 6px 2px 0; font-size: 11.5px; line-height: 1.5; color: var(--subtle); }
+    .mkt-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; margin: 10px 2px; }
+    .mkt-filter {
+      min-height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-size: 12.5px; font-weight: 800; white-space: nowrap;
+    }
+    .mkt-filter.active { background: var(--up-bg); color: var(--up); border-color: var(--up); }
+    .mkt-cum {
+      margin: 2px 0 4px; padding: 12px 12px 6px; border-radius: 14px;
+      background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .mkt-cum-title { font-size: 12.5px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
+    .mkt-cum-row { display: flex; align-items: flex-start; gap: 8px; padding: 5px 0; }
+    .mkt-cum-row + .mkt-cum-row { border-top: 1px dashed var(--border); }
+    .mkt-cum-label { flex: 0 0 auto; min-width: 68px; font-size: 11px; font-weight: 800; color: var(--muted); padding-top: 3px; }
+    .mkt-chips { display: flex; flex-wrap: wrap; gap: 4px 5px; min-width: 0; }
+    .mkt-chip {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      background: var(--surface); border: 1px solid var(--border); color: var(--text); white-space: nowrap;
+    }
+    .mkt-chip b { font-weight: 800; color: var(--link); }
+    .mkt-chip.chip-big b { color: var(--up); }
+    .mkt-chip.chip-lead b { color: var(--warn); }
+    .mkt-chip.chip-sector b { color: var(--up); }
+    .mkt-day-list { display: flex; flex-direction: column; gap: 10px; }
+    .mkt-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      overflow: hidden;
+    }
+    .mkt-card-head {
+      display: flex; align-items: center; gap: 8px; width: 100%; min-height: 54px; padding: 8px 12px;
+      border: 0; background: transparent; color: var(--text); text-align: left;
+    }
+    .mkt-card-date { font-size: 14px; font-weight: 800; white-space: nowrap; }
+    .mkt-card-meta { flex: 1 1 auto; min-width: 0; font-size: 11.5px; font-weight: 700; color: var(--muted); overflow-wrap: anywhere; }
+    .mkt-card-body { padding: 0 12px 10px; border-top: 1px solid var(--border); background: var(--surface-2); }
+    .mkt-lead-line { margin: 0 2px 2px; font-size: 12px; font-weight: 700; color: var(--muted); }
+    .mkt-lead-line b { color: var(--warn); font-weight: 800; }
+    .mkt-card-rows { margin-top: 4px; }
+    .mkt-card-body .mkt-sectors { margin-top: 8px; }
 
     /* ---------- form ---------- */
     .edit-banner {
@@ -595,29 +682,46 @@
       <h2 id="dailyPnlTitle">일자별 손익</h2>
       <span class="section-tag" id="dailyPnlTag">계산 중…</span>
     </div>
-    <div class="dpnl-chart-scroll">
-      <div class="dpnl-chart" id="dailyPnlChart" role="img" aria-label="일자별 손익 막대 차트"></div>
+    <div class="dpnl-view-toggle" role="tablist" aria-label="일자별 보기 전환">
+      <button type="button" role="tab" class="dpnl-vtab active" id="dpnlViewPnl" aria-selected="true" aria-controls="dpnlPnlArea">일자별 손익 표</button>
+      <button type="button" role="tab" class="dpnl-vtab" id="dpnlViewMarket" aria-selected="false" aria-controls="marketArea">🔥 강세 섹터·종목</button>
     </div>
-    <div class="dpnl-hl" id="dailyPnlHl"></div>
-    <div class="dpnl-table-wrap">
-      <table class="dpnl-table">
-        <caption class="sr-only">일자별 손익 요약 표 (금액 단위: 원)</caption>
-        <colgroup>
-          <col style="width:30%"><col style="width:13%"><col style="width:21%"><col style="width:22%"><col style="width:14%">
-        </colgroup>
-        <thead>
-          <tr>
-            <th scope="col">날짜</th>
-            <th scope="col">승/패</th>
-            <th scope="col">일 손익</th>
-            <th scope="col">누적 손익</th>
-            <th scope="col">승률</th>
-          </tr>
-        </thead>
-        <tbody id="dailyPnlBody"></tbody>
-      </table>
+
+    <div id="dpnlPnlArea">
+      <div class="dpnl-chart-scroll">
+        <div class="dpnl-chart" id="dailyPnlChart" role="img" aria-label="일자별 손익 막대 차트"></div>
+      </div>
+      <div class="dpnl-hl" id="dailyPnlHl"></div>
+      <div class="dpnl-table-wrap">
+        <table class="dpnl-table">
+          <caption class="sr-only">일자별 손익 요약 표 (금액 단위: 원)</caption>
+          <colgroup>
+            <col style="width:27%"><col style="width:17%"><col style="width:20%"><col style="width:22%"><col style="width:14%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">날짜</th>
+              <th scope="col">횟수·승/패</th>
+              <th scope="col">일 손익</th>
+              <th scope="col">누적 손익</th>
+              <th scope="col">승률</th>
+            </tr>
+          </thead>
+          <tbody id="dailyPnlBody"></tbody>
+        </table>
+      </div>
+      <p class="dpnl-note">금액은 원 단위예요. 날짜 행을 누르면 그날 강세 섹터·주도주와 종목 내역이 함께 펼쳐져요. 누적 손익은 날짜순 합계예요.</p>
     </div>
-    <p class="dpnl-note">금액은 원 단위예요. 날짜 행을 누르면 그날 종목 내역이 펼쳐져요. 누적 손익은 날짜순 합계예요.</p>
+
+    <div id="marketArea" hidden>
+      <div class="mkt-cum" id="marketCum"></div>
+      <div class="mkt-tools">
+        <span class="section-tag" id="marketTag">불러오는 중…</span>
+        <button type="button" class="mkt-filter" id="marketFilter100b" aria-pressed="false">🔥 1,000억↑만 보기</button>
+      </div>
+      <div class="mkt-day-list" id="marketDayList"></div>
+      <p class="dpnl-note">👑 대장 = 그날 상승률 1위 종목 · 🔥 1,000억↑ = 정규장 거래대금 1,000억 원 이상. 날짜를 누르면 그날 강세 종목이 펼쳐져요.</p>
+    </div>
   </section>
 
   <!-- ===== 빠른 매매 기록 ===== -->
@@ -769,7 +873,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="application/json" id="embeddedData">{"app":"trading-journal-webapp","schema":1,"title":"단타 매매일지 기본 데이터 (12/14~12/24)","source":{"type":"pickle-mini-app","miniAppId":"61a2f885-d794-4080-a93f-3aa03b9fbd6b","name":"단타 매매일지","seen":"vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAYA","fetchedAt":"2026-12-27T14:28:58+09:00"},"updatedAt":"2026-12-24","goal":5000000,"cash":1866218,"cashUpdatedAt":"2026-12-24","summary":{"count":83,"days":9,"firstDate":"2026-12-14","lastDate":"2026-12-24","totalPnl":224916,"wins":53,"losses":30,"flat":0,"winRate":63.9,"buyTotal":272911470},"trades":[{"id":"20261214_1","date":"2026-12-14","name":"우리투자제1호스팩","sector":"국내 스팩","buy":1888530,"buyPrice":2346,"sellPrice":2320,"qty":805,"pnl":-24875,"memo":"09:00~09:02 매매 후 빠른 손절 (수수료+세금 4,290원)","createdAt":1797209797001},{"id":"20261214_2","date":"2026-12-14","name":"엔키화이트햇","sector":"국내 보안","buy":20139245,"buyPrice":58715,"sellPrice":58791,"qty":343,"pnl":-20265,"memo":"09:00~09:17 스캘핑 · 수수료+세금 46,365원 영향","createdAt":1797209797002},{"id":"20261214_3","date":"2026-12-14","name":"제주항공","sector":"국내 항공","buy":1546045,"buyPrice":11285,"sellPrice":11290,"qty":137,"pnl":-2923,"memo":"수수료+세금 3,553원","createdAt":1797209797003},{"id":"20261214_4","date":"2026-12-14","name":"인텔리빅스","sector":"국내 AI/보안","buy":388960,"buyPrice":11440,"sellPrice":11440,"qty":34,"pnl":-877,"memo":"본전 청산 · 수수료+세금 877원","createdAt":1797209797004},{"id":"20261214_5","date":"2026-12-14","name":"모니터랩","sector":"국내 보안","buy":1549800,"buyPrice":4200,"sellPrice":4220,"qty":369,"pnl":3808,"memo":"수수료+세금 3,572원","createdAt":1797209797005},{"id":"20261214_6","date":"2026-12-14","name":"한국정보","sector":"국내 보안/인증","buy":990190,"buyPrice":11930,"sellPrice":12030,"qty":83,"pnl":6064,"memo":"수수료+세금 2,276원","createdAt":1797209797006},{"id":"20261214_7","date":"2026-12-14","name":"에스투더블유","sector":"국내 보안","buy":799090,"buyPrice":19490,"sellPrice":19777,"qty":41,"pnl":9901,"memo":"수수료+세금 1,849원","createdAt":1797209797007},{"id":"20261214_8","date":"2026-12-14","name":"안랩","sector":"국내 보안","buy":1431000,"buyPrice":238500,"sellPrice":242000,"qty":6,"pnl":17676,"memo":"09:41 돌파 매수 -\u003e 09:44 매도 (수수료+세금 3,324원)","createdAt":1797209797008},{"id":"20261215_1","date":"2026-12-15","name":"매드업","sector":"국내 바이오","buy":3763264,"buyPrice":14816,"sellPrice":14973,"qty":254,"pnl":30985,"memo":"10:01·10:36 돌파 익절 · 최고가 부근 매도 (수수료+세금 8,735원)","createdAt":1797298900001},{"id":"20261215_2","date":"2026-12-15","name":"인텔리빅스","sector":"국내 AI/보안","buy":4261854,"buyPrice":12282,"sellPrice":12352,"qty":347,"pnl":14565,"memo":"수수료+세금 9,835원","createdAt":1797298900002},{"id":"20261215_3","date":"2026-12-15","name":"웹케시","sector":"국내 핀테크","buy":982440,"buyPrice":8187,"sellPrice":8310,"qty":120,"pnl":12497,"memo":"수수료+세금 2,273원","createdAt":1797298900003},{"id":"20261215_4","date":"2026-12-15","name":"안랩","sector":"국내 보안","buy":1385000,"buyPrice":277000,"sellPrice":278000,"qty":5,"pnl":1820,"memo":"수수료+세금 3,180원","createdAt":1797298900004},{"id":"20261215_5","date":"2026-12-15","name":"폴라리스","sector":"국내 AI/SW","buy":802030,"buyPrice":5770,"sellPrice":5796,"qty":139,"pnl":1819,"memo":"수수료+세금 1,851원","createdAt":1797298900005},{"id":"20261215_6","date":"2026-12-15","name":"깨끗한나라","sector":"국내 제지/생활","buy":1523223,"buyPrice":1833,"sellPrice":1839,"qty":831,"pnl":1495,"memo":"수수료+세금 3,491원","createdAt":1797298900006},{"id":"20261215_7","date":"2026-12-15","name":"한국피아이엠","sector":"국내 부품","buy":4785480,"buyPrice":85455,"sellPrice":85643,"qty":56,"pnl":-510,"memo":"매매차익 +10,500원 · 수수료+세금 11,010원 영향","createdAt":1797298900007},{"id":"20261215_8","date":"2026-12-15","name":"화신정공","sector":"국내 자동차부품","buy":1007385,"buyPrice":4215,"sellPrice":4185,"qty":239,"pnl":-9470,"memo":"09:23 즉시 손절로 추가 하락 회피 (수수료+세금 2,300원)","createdAt":1797298900008},{"id":"20261215_9","date":"2026-12-15","name":"코나아이","sector":"국내 핀테크","buy":966900,"buyPrice":29300,"sellPrice":29050,"qty":33,"pnl":-10447,"memo":"09:46 매수 -\u003e 09:47 손절 직후 09:54 최고 30,950원 급등","createdAt":1797298900009},{"id":"20261215_10","date":"2026-12-15","name":"에이엘로봇","sector":"국내 로봇","buy":1529500,"buyPrice":21850,"sellPrice":21700,"qty":70,"pnl":-13978,"memo":"09:59 매수 -\u003e 10:00 손절 직후 10:06 최고 23,550원 급등","createdAt":1797298900010},{"id":"20261215_11","date":"2026-12-15","name":"하나에어","sector":"국내 기타","buy":999530,"buyPrice":7630,"sellPrice":7530,"qty":131,"pnl":-15352,"memo":"수수료+세금 2,252원","createdAt":1797298900011},{"id":"20261215_12","date":"2026-12-15","name":"삼현","sector":"국내 로봇/모터","buy":8222112,"buyPrice":85647,"sellPrice":85642,"qty":96,"pnl":-19400,"memo":"96주 회전 · 수수료+세금 18,900원 영향","createdAt":1797298900012},{"id":"20261215_13","date":"2026-12-15","name":"엔키화이트햇","sector":"국내 보안","buy":10321155,"buyPrice":76453,"sellPrice":76383,"qty":135,"pnl":-33198,"memo":"135주 박스권 회전 · 수수료+세금 23,698원 영향","createdAt":1797298900013},{"id":"20261216_1","date":"2026-12-16","name":"카카오페이","sector":"국내 핀테크","buy":4687532,"buyPrice":44222,"sellPrice":44564,"qty":106,"pnl":25457,"memo":"08:03~08:04 NXT 고점(44,650원) 부근 익절 · 이후 38,700원 하락 회피 (수수료+세금 10,843원)","createdAt":1797380400001},{"id":"20261216_2","date":"2026-12-16","name":"엔키화이트햇","sector":"국내 보안","buy":2846706,"buyPrice":76938,"sellPrice":77397,"qty":37,"pnl":10436,"memo":"09:00~09:03 장초 고점(78,400원) 부근 익절 (수수료+세금 6,564원)","createdAt":1797380400002},{"id":"20261216_3","date":"2026-12-16","name":"위메이드","sector":"국내 게임","buy":1965600,"buyPrice":18900,"sellPrice":19040,"qty":104,"pnl":10020,"memo":"08:07 NXT 19,040원 익절 · 이후 17,210원 하락 회피 (수수료+세금 4,540원)","createdAt":1797380400003},{"id":"20261216_4","date":"2026-12-16","name":"삼현","sector":"국내 로봇/모터","buy":1024800,"buyPrice":85400,"sellPrice":86350,"qty":12,"pnl":9179,"memo":"전일 종베분 12주 매도 익절 +0.90% (수수료+세금 2,221원)","createdAt":1797380400004},{"id":"20261216_5","date":"2026-12-16","name":"플리토","sector":"국내 AI/SW","buy":770000,"buyPrice":10000,"sellPrice":10095,"qty":77,"pnl":5542,"memo":"수수료+세금 1,773원","createdAt":1797380400005},{"id":"20261216_6","date":"2026-12-16","name":"웹케시","sector":"국내 핀테크","buy":1018605,"buyPrice":9701,"sellPrice":9753,"qty":105,"pnl":3163,"memo":"수수료+세금 2,347원","createdAt":1797380400006},{"id":"20261216_7","date":"2026-12-16","name":"쿠콘","sector":"국내 핀테크","buy":6240494,"buyPrice":36926,"sellPrice":36996,"qty":169,"pnl":-2562,"memo":"08:01~08:03 NXT 2회전 · 매매차익 +11,800원이나 수수료+세금 14,362원으로 약손실","createdAt":1797380400007},{"id":"20261216_8","date":"2026-12-16","name":"코난테크놀로지","sector":"국내 AI/SW","buy":1563300,"buyPrice":19300,"sellPrice":19147,"qty":81,"pnl":-15971,"memo":"08:00 NXT 시초 매수 -\u003e 08:01 즉시 손절로 이후 17,250원 급락 회피 (수수료+세금 3,561원)","createdAt":1797380400008},{"id":"20261217_1","date":"2026-12-17","name":"안랩","sector":"국내 보안","buy":7025508,"buyPrice":260204,"sellPrice":261722,"qty":27,"pnl":24767,"memo":"프리장 2회 + 09:23~27 285k/287k/286.5k 분할 익절 (수수료+세금 16,233원)","createdAt":1797467400001},{"id":"20261217_2","date":"2026-12-17","name":"영광와이케이엠씨","sector":"국내 반도체/소부장","buy":2084775,"buyPrice":9975,"sellPrice":10079,"qty":209,"pnl":16789,"memo":"09:01·09:04 고점(10,080원) 익절 후 9,680원 하락 회피 (수수료+세금 4,831원)","createdAt":1797467400002},{"id":"20261217_3","date":"2026-12-17","name":"F\u0026F홀딩스","sector":"국내 지주/소비재","buy":372000,"buyPrice":18600,"sellPrice":18950,"qty":20,"pnl":6143,"memo":"소액 +1.65% 알짜 수익 (수수료+세금 857원)","createdAt":1797467400003},{"id":"20261217_4","date":"2026-12-17","name":"엔키화이트햇","sector":"국내 보안","buy":2345184,"buyPrice":68976,"sellPrice":68926,"qty":34,"pnl":-7083,"memo":"09:06·09:13 매매 후 71,130원 조기 매도 · 이후 74,300원 급등 (수수료+세금 5,383원)","createdAt":1797467400004},{"id":"20261218_1","date":"2026-12-18","name":"안랩","sector":"국내 보안","buy":2857500,"buyPrice":317500,"sellPrice":321333,"qty":9,"pnl":27866,"memo":"08:00 315k-\u003e322.75k 익절 · 08:06 322.5k-\u003e318.5k 칼손절로 299.5k 급락 회피 (수수료+세금 6,634원)","createdAt":1797553400001},{"id":"20261218_2","date":"2026-12-18","name":"엔키화이트햇","sector":"국내 보안","buy":2797656,"buyPrice":82284,"sellPrice":82876,"qty":34,"pnl":13686,"memo":"09:06~09:10 분할 매매 · 최고 87,600원 코앞 87,400원 고점 익절 (수수료+세금 6,464원)","createdAt":1797553400002},{"id":"20261218_3","date":"2026-12-18","name":"자화전자","sector":"국내 전자부품","buy":1056000,"buyPrice":24000,"sellPrice":24313,"qty":44,"pnl":11305,"memo":"08:07~08:08 NXT 1타 +1.07% 깔끔 익절 (수수료+세금 2,445원)","createdAt":1797553400003},{"id":"20261218_4","date":"2026-12-18","name":"윈스테크넷","sector":"국내 보안","buy":1333384,"buyPrice":25642,"sellPrice":25888,"qty":52,"pnl":9712,"memo":"09:04·09:08 2회전 · 최고 26,600원 직전 26,400원 익절 후 24,800원 하락 회피 (수수료+세금 3,088원)","createdAt":1797553400004},{"id":"20261218_5","date":"2026-12-18","name":"삼현","sector":"국내 로봇/모터","buy":3092400,"buyPrice":85900,"sellPrice":86300,"qty":36,"pnl":7267,"memo":"08:04 프리장 0.1% 회전 + 09:16 88,100원 익절 · 수수료+세금 7,133원으로 매매차익 절반 지출","createdAt":1797553400005},{"id":"20261218_6","date":"2026-12-18","name":"다비오","sector":"국내 신규상장","buy":1299473,"buyPrice":17801,"sellPrice":17911,"qty":73,"pnl":4998,"memo":"신규상장주 09:03 18,840원 익절 + 09:20 소량 단타 (수수료+세금 2,992원)","createdAt":1797553400006},{"id":"20261221_1","date":"2026-12-21","name":"다우데이타","sector":"국내 보안/핀테크","buy":2048200,"buyPrice":26950,"sellPrice":27452,"qty":76,"pnl":33368,"memo":"08:02 NXT 매수 -\u003e 08:02~08:03 최고가(27,650원) 코앞 분할 익절 (수수료+세금 4,782원)","createdAt":1797812662001},{"id":"20261221_2","date":"2026-12-21","name":"엔키화이트햇","sector":"국내 보안","buy":11525250,"buyPrice":90750,"sellPrice":91154,"qty":127,"pnl":24703,"memo":"09:00~09:16 다수 회전 · 매매차익 +51,300원이나 수수료+세금 26,597원으로 절반 지출","createdAt":1797812662002},{"id":"20261221_3","date":"2026-12-21","name":"엠로","sector":"국내 AI/SW","buy":4446771,"buyPrice":17169,"sellPrice":17262,"qty":259,"pnl":13636,"memo":"08:07~08:14 NXT 분할 익절 + 09:07 상한가 직전 단타 (수수료+세금 10,264원)","createdAt":1797812662003},{"id":"20261221_4","date":"2026-12-21","name":"인터엑스","sector":"국내 신규상장","buy":1738000,"buyPrice":21725,"sellPrice":21914,"qty":80,"pnl":11075,"memo":"신규상장주 09:04·09:22~23 2회전 깔끔 익절 (수수료+세금 4,025원)","createdAt":1797812662004},{"id":"20261221_5","date":"2026-12-21","name":"드림시큐리티","sector":"국내 보안","buy":2621062,"buyPrice":4187,"sellPrice":4199,"qty":626,"pnl":1614,"memo":"매매차익 +7,650원 · 수수료+세금 6,036원 영향으로 본전권","createdAt":1797812662005},{"id":"20261221_6","date":"2026-12-21","name":"윈스테크넷","sector":"국내 보안","buy":760500,"buyPrice":29250,"sellPrice":28900,"qty":26,"pnl":-10820,"memo":"09:18 당일 최고가(29,350원) 직전 추격 매수 후 즉시 손절 (수수료+세금 1,720원)","createdAt":1797812662006},{"id":"20261221_7","date":"2026-12-21","name":"안랩","sector":"국내 보안","buy":10348500,"buyPrice":344950,"sellPrice":345350,"qty":30,"pnl":-11821,"memo":"08:00~08:20 다수 회전 · 매매차익 +12,000원이나 수수료+세금 23,821원으로 손실 전환","createdAt":1797812662007},{"id":"20261222_1","date":"2026-12-22","name":"한컴위드","sector":"국내 보안/양자보안","buy":4166316,"buyPrice":7348,"sellPrice":7464,"qty":567,"pnl":56404,"memo":"09:18~09:29 분할 매매. 09:27 눌림 재진입 후 09:28 고점 부근 분할 익절 깔끔 (수수료+세금 9,706원)","createdAt":1797899856001},{"id":"20261222_2","date":"2026-12-22","name":"바이오다인","sector":"바이오/체외진단","buy":687648,"buyPrice":7163,"sellPrice":7415,"qty":96,"pnl":22617,"memo":"08:06 NXT 장대양봉 진입 -\u003e 같은 분 슈팅 구간에서 7,415원 깔끔한 단타 익절 (수수료+세금 1,623원)","createdAt":1797899856002},{"id":"20261222_3","date":"2026-12-22","name":"엠비디","sector":"신규상장/바이오","buy":1755000,"buyPrice":7500,"sellPrice":7612,"qty":234,"pnl":22199,"memo":"09:15 급등 돌파(7,500원) 진입 -\u003e 고점 8,000원 직전 7,612원 익절 (수수료+세금 4,081원)","createdAt":1797899856003},{"id":"20261222_4","date":"2026-12-22","name":"자화전자","sector":"휴머노이드 로봇/부품","buy":7598444,"buyPrice":25244,"sellPrice":25339,"qty":301,"pnl":11233,"memo":"08:07~08:17 NXT 구간 301주(약 760만 원) 회전 -\u003e 세전 +28,750원 중 수수료+세금 17,517원 차감","createdAt":1797899856004},{"id":"20261222_5","date":"2026-12-22","name":"태웅","sector":"원전·풍력 단조","buy":1147450,"buyPrice":21650,"sellPrice":21800,"qty":53,"pnl":5300,"memo":"21,650원 진입 -\u003e 21,800원(+0.69%) 짧은 익절 (수수료+세금 2,650원)","createdAt":1797899856005},{"id":"20261222_6","date":"2026-12-22","name":"인텔리안테크","sector":"우주항공/위성통신","buy":1086000,"buyPrice":72400,"sellPrice":72900,"qty":15,"pnl":4993,"memo":"72,400원 진입 -\u003e 72,900원(+0.69%) 짧은 익절 (수수료+세금 2,507원)","createdAt":1797899856006},{"id":"20261222_7","date":"2026-12-22","name":"우리넷","sector":"국내 보안/양자암호","buy":1808950,"buyPrice":15730,"sellPrice":15808,"qty":115,"pnl":4767,"memo":"15,730원 진입 -\u003e 15,808원(+0.50%) 짧은 익절 (수수료+세금 4,173원)","createdAt":1797899856007},{"id":"20261222_8","date":"2026-12-22","name":"비에이치아이","sector":"원전·에너지설비","buy":1093750,"buyPrice":43750,"sellPrice":43950,"qty":25,"pnl":2483,"memo":"43,750원 진입 -\u003e 43,950원(+0.46%) 약익절 (수수료+세금 2,517원)","createdAt":1797899856008},{"id":"20261222_9","date":"2026-12-22","name":"엔키화이트햇","sector":"국내 보안/사이버보안","buy":3224809,"buyPrice":87157,"sellPrice":87516,"qty":37,"pnl":5866,"memo":"오전 1분 손절(-3,843원) 후 재진입으로 추가 회전해 +5,866원 익절 전환 (수수료+세금 7,434원)","createdAt":1797899856009},{"id":"20261222_10","date":"2026-12-22","name":"데스틴파워","sector":"신규상장/ESS·전력기기","buy":1299676,"buyPrice":17101,"sellPrice":17006,"qty":76,"pnl":-10154,"memo":"09:05 상장 첫날 고점권 17,960원 추격 손절 후 09:25 반등 재매매 (수수료+세금 2,964원)","createdAt":1797899856010},{"id":"20261222_11","date":"2026-12-22","name":"AP위성","sector":"우주항공/위성통신","buy":1152270,"buyPrice":12390,"sellPrice":12150,"qty":93,"pnl":-24909,"memo":"09:24 고점 이후 반등 구간 12,390원 진입 -\u003e 같은 분 12,150원 1분 손절 (수수료+세금 2,589원)","createdAt":1797899856011},{"id":"20261222_12","date":"2026-12-22","name":"뷰노","sector":"AI 의료/비대면진료","buy":1310770,"buyPrice":9430,"sellPrice":9196,"qty":139,"pnl":-35533,"memo":"08:03~08:04 NXT 고점 직후 9,500·9,394원 추격 매수 -\u003e 08:04~08:07 분할 손절 (수수료+세금 2,933원)","createdAt":1797899856012},{"id":"20261222_13","date":"2026-12-22","name":"하나에어로","sector":"우주항공·방산","buy":9830184,"buyPrice":7716,"sellPrice":7706,"qty":1274,"pnl":-35606,"memo":"09:06~09:14 약 983만 원 회전 -\u003e 세전 -13,040원 손실 + 수수료+세금 22,566원 최대 손실","createdAt":1797899856013},{"id":"20261222_14","date":"2026-12-22","name":"루미르","sector":"우주항공/SAR위성","buy":19830,"buyPrice":6610,"sellPrice":6310,"qty":3,"pnl":-937,"memo":"3주 소액 매매 손절 (수수료+세금 37원)","createdAt":1797899856014},{"id":"20261222_15","date":"2026-12-22","name":"DSC인베스트먼트","sector":"창투사/AI·피클 투자사","buy":2172820,"buyPrice":7930,"sellPrice":8089,"qty":274,"pnl":38560,"memo":"애프터마켓 274주(약 217만 원) 깔끔한 익절 (+1.77%, 수수료+세금 5,080원)","createdAt":1797899856015},{"id":"20261223_1","date":"2026-12-23","name":"아이티센글로벌","sector":"양자내성암호/IT서비스","buy":2286600,"buyPrice":22200,"sellPrice":21550,"qty":103,"pnl":-72059,"memo":"08:01 NXT 프리마켓 최고점 추격 후 같은 분 즉시 손절 (-3.15%)","createdAt":1797970400001},{"id":"20261223_2","date":"2026-12-23","name":"엔키화이트햇","sector":"사이버보안","buy":12904210,"buyPrice":88385,"sellPrice":88336,"qty":146,"pnl":-36851,"memo":"단기과열 30분 단일가 중 추가 매매로 일부 만회 (-0.29%, 수수료 29,651원)","createdAt":1797970400002},{"id":"20261223_3","date":"2026-12-23","name":"데스틴파워","sector":"신규상장/전력·에너지","buy":7935920,"buyPrice":8626,"sellPrice":8583,"qty":920,"pnl":-57003,"memo":"투자주의 적용일, 09:31 1분 손절 및 과다 회전 (수수료 18,163원)","createdAt":1797970400003},{"id":"20261223_4","date":"2026-12-23","name":"아주IB투자","sector":"창투사/스페이스X","buy":4538180,"buyPrice":4406,"sellPrice":4363,"qty":1030,"pnl":-55178,"memo":"09:08 고점 부근 454만 원 진입 후 1분 만에 분할 손절","createdAt":1797970400004},{"id":"20261223_5","date":"2026-12-23","name":"DSC인베스트먼트","sector":"창투사/피클 투자사","buy":2230410,"buyPrice":8170,"sellPrice":8057,"qty":273,"pnl":-35789,"memo":"09:04 시초 추격 후 같은 분 즉시 손절 (-1.60%)","createdAt":1797970400005},{"id":"20261223_6","date":"2026-12-23","name":"라온시큐어","sector":"사이버보안/양자내성암호","buy":3511767,"buyPrice":27223,"sellPrice":27123,"qty":129,"pnl":-20934,"memo":"0.37% 틱 손실에 수수료 8,034원 누적","createdAt":1797970400006},{"id":"20261223_7","date":"2026-12-23","name":"다비오","sector":"신규상장/공간정보·AI","buy":3668366,"buyPrice":18434,"sellPrice":18435,"qty":199,"pnl":-8275,"memo":"매수가·매도가 1원 차이 본전 매매에 수수료 8,435원 손실","createdAt":1797970400007},{"id":"20261223_8","date":"2026-12-23","name":"안랩","sector":"사이버보안","buy":1772500,"buyPrice":354500,"sellPrice":357000,"qty":5,"pnl":8410,"memo":"5주 단타 깔끔한 익절 (+0.47%)","createdAt":1797970400008},{"id":"20261223_9","date":"2026-12-23","name":"오르비텍","sector":"원전해체/우주항공","buy":1697080,"buyPrice":5320,"sellPrice":5360,"qty":319,"pnl":8844,"memo":"소형 깔끔한 익절 (+0.52%)","createdAt":1797970400009},{"id":"20261223_10","date":"2026-12-23","name":"제이에스링크","sector":"바이오·헬스케어","buy":1788600,"buyPrice":27100,"sellPrice":27300,"qty":66,"pnl":9067,"memo":"VI 급등주 짧게 수익 실현 (+0.51%)","createdAt":1797970400010},{"id":"20261223_11","date":"2026-12-23","name":"인터엑스","sector":"신규상장/AI·자율제조","buy":6781560,"buyPrice":10938,"sellPrice":10980,"qty":620,"pnl":10596,"memo":"620주 회전 대비 수수료 15,644원 비중 큼","createdAt":1797970400011},{"id":"20261223_12","date":"2026-12-23","name":"하나에어로","sector":"우주항공·방산","buy":8913250,"buyPrice":8825,"sellPrice":8875,"qty":1010,"pnl":30114,"memo":"09:06~09:07 급등 구간 연속 익절 (수수료 20,586원)","createdAt":1797970400012},{"id":"20261223_13","date":"2026-12-23","name":"엠디에스코리아","sector":"신규상장/식품","buy":14199050,"buyPrice":24694,"sellPrice":24888,"qty":575,"pnl":79031,"memo":"오늘 상장주 09:08 저점 반등 구간 공략 최고 수익 (+0.56%, 수수료 32,869원)","createdAt":1797970400013},{"id":"20261223_14","date":"2026-12-23","name":"한컴위드","sector":"사이버보안/양자내성암호","buy":6328989,"buyPrice":8083,"sellPrice":8145,"qty":783,"pnl":34078,"memo":"783주 단타 익절로 손실 일부 만회 (+0.54%, 수수료 14,642원)","createdAt":1797970400014},{"id":"20261223_15","date":"2026-12-23","name":"두산에너빌리티","sector":"원전/SMR","buy":0,"buyPrice":0,"sellPrice":0,"qty":0,"pnl":17957,"memo":"오후 두산에너빌리티 +0.81% 익절 (매도금 2,226,900원, 수수료 5,443원)","createdAt":1797970400015},{"id":"20261224_1","date":"2026-12-24","name":"엔키화이트햇","sector":"사이버보안/AI보안","buy":2142800,"buyPrice":97400,"sellPrice":99150,"qty":22,"pnl":33498,"memo":"09:01 장초반 반등 구간 돌파 공략 후 1분 만에 익절 (+1.56%)","createdAt":1798071420001},{"id":"20261224_2","date":"2026-12-24","name":"두산에너빌리티","sector":"원전/SMR","buy":2203500,"buyPrice":56500,"sellPrice":57400,"qty":39,"pnl":30296,"memo":"전일(12/23) 종베 39주 홀딩 후 08:00 NXT 프리마켓 고점 부근 전량 익절 (+1.37%)","createdAt":1798071420002},{"id":"20261224_3","date":"2026-12-24","name":"씨메스로보틱스","sector":"AI·물류로봇","buy":902700,"buyPrice":26550,"sellPrice":27150,"qty":34,"pnl":18294,"memo":"08:04 NXT 급등 돌파 진입 후 08:05 빠른 익절 (+2.03%)","createdAt":1798071420003},{"id":"20261224_4","date":"2026-12-24","name":"데스틴파워","sector":"전력기기/신규주","buy":9780,"buyPrice":9780,"sellPrice":9800,"qty":1,"pnl":1,"memo":"1주 소액 테스트 후 본전 탈출 (+0.01%)","createdAt":1798071420004},{"id":"20261224_5","date":"2026-12-24","name":"제논","sector":"기업용 생성형AI/신규상장","buy":509500,"buyPrice":25475,"sellPrice":25375,"qty":20,"pnl":-3155,"memo":"09:00 신규상장 시초가 부근 소액 진입 후 급락 직전 즉시 손절 (-0.62%)","createdAt":1798071420005},{"id":"20261224_6","date":"2026-12-24","name":"LS에코에너지","sector":"희토류·자석/전력","buy":1104000,"buyPrice":48000,"sellPrice":47600,"qty":23,"pnl":-11709,"memo":"08:02 갭하락 후 반등 시도 불발 확인 뒤 08:03 칼손절 (-1.06%)","createdAt":1798071420006},{"id":"20261224_7","date":"2026-12-24","name":"지니언스","sector":"사이버보안","buy":1976858,"buyPrice":76033,"sellPrice":76462,"qty":26,"pnl":6596,"memo":"오후 사이버보안 수급 재유입 구간 단타 익절 (+0.33%, 76,033→76,462원)","createdAt":1798071420007}]}</script>
+<script type="application/json" id="embeddedData">{"app":"trading-journal-webapp","schema":1,"title":"단타 매매일지 기본 데이터 (12/14~12/24)","source":{"type":"pickle-mini-app","miniAppId":"61a2f885-d794-4080-a93f-3aa03b9fbd6b","name":"단타 매매일지","seen":"vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAYA","fetchedAt":"2026-12-27T14:28:58+09:00"},"updatedAt":"2026-12-24","goal":5000000,"cash":1866218,"cashUpdatedAt":"2026-12-24","summary":{"count":83,"days":9,"firstDate":"2026-12-14","lastDate":"2026-12-24","totalPnl":224916,"wins":53,"losses":30,"flat":0,"winRate":63.9,"buyTotal":272911470},"trades":[{"id":"20261214_1","date":"2026-12-14","name":"우리투자제1호스팩","sector":"국내 스팩","buy":1888530,"buyPrice":2346,"sellPrice":2320,"qty":805,"pnl":-24875,"memo":"09:00~09:02 매매 후 빠른 손절 (수수료+세금 4,290원)","createdAt":1797209797001},{"id":"20261214_2","date":"2026-12-14","name":"엔키화이트햇","sector":"국내 보안","buy":20139245,"buyPrice":58715,"sellPrice":58791,"qty":343,"pnl":-20265,"memo":"09:00~09:17 스캘핑 · 수수료+세금 46,365원 영향","createdAt":1797209797002},{"id":"20261214_3","date":"2026-12-14","name":"제주항공","sector":"국내 항공","buy":1546045,"buyPrice":11285,"sellPrice":11290,"qty":137,"pnl":-2923,"memo":"수수료+세금 3,553원","createdAt":1797209797003},{"id":"20261214_4","date":"2026-12-14","name":"인텔리빅스","sector":"국내 AI/보안","buy":388960,"buyPrice":11440,"sellPrice":11440,"qty":34,"pnl":-877,"memo":"본전 청산 · 수수료+세금 877원","createdAt":1797209797004},{"id":"20261214_5","date":"2026-12-14","name":"모니터랩","sector":"국내 보안","buy":1549800,"buyPrice":4200,"sellPrice":4220,"qty":369,"pnl":3808,"memo":"수수료+세금 3,572원","createdAt":1797209797005},{"id":"20261214_6","date":"2026-12-14","name":"한국정보","sector":"국내 보안/인증","buy":990190,"buyPrice":11930,"sellPrice":12030,"qty":83,"pnl":6064,"memo":"수수료+세금 2,276원","createdAt":1797209797006},{"id":"20261214_7","date":"2026-12-14","name":"에스투더블유","sector":"국내 보안","buy":799090,"buyPrice":19490,"sellPrice":19777,"qty":41,"pnl":9901,"memo":"수수료+세금 1,849원","createdAt":1797209797007},{"id":"20261214_8","date":"2026-12-14","name":"안랩","sector":"국내 보안","buy":1431000,"buyPrice":238500,"sellPrice":242000,"qty":6,"pnl":17676,"memo":"09:41 돌파 매수 -\u003e 09:44 매도 (수수료+세금 3,324원)","createdAt":1797209797008},{"id":"20261215_1","date":"2026-12-15","name":"매드업","sector":"국내 바이오","buy":3763264,"buyPrice":14816,"sellPrice":14973,"qty":254,"pnl":30985,"memo":"10:01·10:36 돌파 익절 · 최고가 부근 매도 (수수료+세금 8,735원)","createdAt":1797298900001},{"id":"20261215_2","date":"2026-12-15","name":"인텔리빅스","sector":"국내 AI/보안","buy":4261854,"buyPrice":12282,"sellPrice":12352,"qty":347,"pnl":14565,"memo":"수수료+세금 9,835원","createdAt":1797298900002},{"id":"20261215_3","date":"2026-12-15","name":"웹케시","sector":"국내 핀테크","buy":982440,"buyPrice":8187,"sellPrice":8310,"qty":120,"pnl":12497,"memo":"수수료+세금 2,273원","createdAt":1797298900003},{"id":"20261215_4","date":"2026-12-15","name":"안랩","sector":"국내 보안","buy":1385000,"buyPrice":277000,"sellPrice":278000,"qty":5,"pnl":1820,"memo":"수수료+세금 3,180원","createdAt":1797298900004},{"id":"20261215_5","date":"2026-12-15","name":"폴라리스","sector":"국내 AI/SW","buy":802030,"buyPrice":5770,"sellPrice":5796,"qty":139,"pnl":1819,"memo":"수수료+세금 1,851원","createdAt":1797298900005},{"id":"20261215_6","date":"2026-12-15","name":"깨끗한나라","sector":"국내 제지/생활","buy":1523223,"buyPrice":1833,"sellPrice":1839,"qty":831,"pnl":1495,"memo":"수수료+세금 3,491원","createdAt":1797298900006},{"id":"20261215_7","date":"2026-12-15","name":"한국피아이엠","sector":"국내 부품","buy":4785480,"buyPrice":85455,"sellPrice":85643,"qty":56,"pnl":-510,"memo":"매매차익 +10,500원 · 수수료+세금 11,010원 영향","createdAt":1797298900007},{"id":"20261215_8","date":"2026-12-15","name":"화신정공","sector":"국내 자동차부품","buy":1007385,"buyPrice":4215,"sellPrice":4185,"qty":239,"pnl":-9470,"memo":"09:23 즉시 손절로 추가 하락 회피 (수수료+세금 2,300원)","createdAt":1797298900008},{"id":"20261215_9","date":"2026-12-15","name":"코나아이","sector":"국내 핀테크","buy":966900,"buyPrice":29300,"sellPrice":29050,"qty":33,"pnl":-10447,"memo":"09:46 매수 -\u003e 09:47 손절 직후 09:54 최고 30,950원 급등","createdAt":1797298900009},{"id":"20261215_10","date":"2026-12-15","name":"에이엘로봇","sector":"국내 로봇","buy":1529500,"buyPrice":21850,"sellPrice":21700,"qty":70,"pnl":-13978,"memo":"09:59 매수 -\u003e 10:00 손절 직후 10:06 최고 23,550원 급등","createdAt":1797298900010},{"id":"20261215_11","date":"2026-12-15","name":"하나에어","sector":"국내 기타","buy":999530,"buyPrice":7630,"sellPrice":7530,"qty":131,"pnl":-15352,"memo":"수수료+세금 2,252원","createdAt":1797298900011},{"id":"20261215_12","date":"2026-12-15","name":"삼현","sector":"국내 로봇/모터","buy":8222112,"buyPrice":85647,"sellPrice":85642,"qty":96,"pnl":-19400,"memo":"96주 회전 · 수수료+세금 18,900원 영향","createdAt":1797298900012},{"id":"20261215_13","date":"2026-12-15","name":"엔키화이트햇","sector":"국내 보안","buy":10321155,"buyPrice":76453,"sellPrice":76383,"qty":135,"pnl":-33198,"memo":"135주 박스권 회전 · 수수료+세금 23,698원 영향","createdAt":1797298900013},{"id":"20261216_1","date":"2026-12-16","name":"카카오페이","sector":"국내 핀테크","buy":4687532,"buyPrice":44222,"sellPrice":44564,"qty":106,"pnl":25457,"memo":"08:03~08:04 NXT 고점(44,650원) 부근 익절 · 이후 38,700원 하락 회피 (수수료+세금 10,843원)","createdAt":1797380400001},{"id":"20261216_2","date":"2026-12-16","name":"엔키화이트햇","sector":"국내 보안","buy":2846706,"buyPrice":76938,"sellPrice":77397,"qty":37,"pnl":10436,"memo":"09:00~09:03 장초 고점(78,400원) 부근 익절 (수수료+세금 6,564원)","createdAt":1797380400002},{"id":"20261216_3","date":"2026-12-16","name":"위메이드","sector":"국내 게임","buy":1965600,"buyPrice":18900,"sellPrice":19040,"qty":104,"pnl":10020,"memo":"08:07 NXT 19,040원 익절 · 이후 17,210원 하락 회피 (수수료+세금 4,540원)","createdAt":1797380400003},{"id":"20261216_4","date":"2026-12-16","name":"삼현","sector":"국내 로봇/모터","buy":1024800,"buyPrice":85400,"sellPrice":86350,"qty":12,"pnl":9179,"memo":"전일 종베분 12주 매도 익절 +0.90% (수수료+세금 2,221원)","createdAt":1797380400004},{"id":"20261216_5","date":"2026-12-16","name":"플리토","sector":"국내 AI/SW","buy":770000,"buyPrice":10000,"sellPrice":10095,"qty":77,"pnl":5542,"memo":"수수료+세금 1,773원","createdAt":1797380400005},{"id":"20261216_6","date":"2026-12-16","name":"웹케시","sector":"국내 핀테크","buy":1018605,"buyPrice":9701,"sellPrice":9753,"qty":105,"pnl":3163,"memo":"수수료+세금 2,347원","createdAt":1797380400006},{"id":"20261216_7","date":"2026-12-16","name":"쿠콘","sector":"국내 핀테크","buy":6240494,"buyPrice":36926,"sellPrice":36996,"qty":169,"pnl":-2562,"memo":"08:01~08:03 NXT 2회전 · 매매차익 +11,800원이나 수수료+세금 14,362원으로 약손실","createdAt":1797380400007},{"id":"20261216_8","date":"2026-12-16","name":"코난테크놀로지","sector":"국내 AI/SW","buy":1563300,"buyPrice":19300,"sellPrice":19147,"qty":81,"pnl":-15971,"memo":"08:00 NXT 시초 매수 -\u003e 08:01 즉시 손절로 이후 17,250원 급락 회피 (수수료+세금 3,561원)","createdAt":1797380400008},{"id":"20261217_1","date":"2026-12-17","name":"안랩","sector":"국내 보안","buy":7025508,"buyPrice":260204,"sellPrice":261722,"qty":27,"pnl":24767,"memo":"프리장 2회 + 09:23~27 285k/287k/286.5k 분할 익절 (수수료+세금 16,233원)","createdAt":1797467400001},{"id":"20261217_2","date":"2026-12-17","name":"영광와이케이엠씨","sector":"국내 반도체/소부장","buy":2084775,"buyPrice":9975,"sellPrice":10079,"qty":209,"pnl":16789,"memo":"09:01·09:04 고점(10,080원) 익절 후 9,680원 하락 회피 (수수료+세금 4,831원)","createdAt":1797467400002},{"id":"20261217_3","date":"2026-12-17","name":"F\u0026F홀딩스","sector":"국내 지주/소비재","buy":372000,"buyPrice":18600,"sellPrice":18950,"qty":20,"pnl":6143,"memo":"소액 +1.65% 알짜 수익 (수수료+세금 857원)","createdAt":1797467400003},{"id":"20261217_4","date":"2026-12-17","name":"엔키화이트햇","sector":"국내 보안","buy":2345184,"buyPrice":68976,"sellPrice":68926,"qty":34,"pnl":-7083,"memo":"09:06·09:13 매매 후 71,130원 조기 매도 · 이후 74,300원 급등 (수수료+세금 5,383원)","createdAt":1797467400004},{"id":"20261218_1","date":"2026-12-18","name":"안랩","sector":"국내 보안","buy":2857500,"buyPrice":317500,"sellPrice":321333,"qty":9,"pnl":27866,"memo":"08:00 315k-\u003e322.75k 익절 · 08:06 322.5k-\u003e318.5k 칼손절로 299.5k 급락 회피 (수수료+세금 6,634원)","createdAt":1797553400001},{"id":"20261218_2","date":"2026-12-18","name":"엔키화이트햇","sector":"국내 보안","buy":2797656,"buyPrice":82284,"sellPrice":82876,"qty":34,"pnl":13686,"memo":"09:06~09:10 분할 매매 · 최고 87,600원 코앞 87,400원 고점 익절 (수수료+세금 6,464원)","createdAt":1797553400002},{"id":"20261218_3","date":"2026-12-18","name":"자화전자","sector":"국내 전자부품","buy":1056000,"buyPrice":24000,"sellPrice":24313,"qty":44,"pnl":11305,"memo":"08:07~08:08 NXT 1타 +1.07% 깔끔 익절 (수수료+세금 2,445원)","createdAt":1797553400003},{"id":"20261218_4","date":"2026-12-18","name":"윈스테크넷","sector":"국내 보안","buy":1333384,"buyPrice":25642,"sellPrice":25888,"qty":52,"pnl":9712,"memo":"09:04·09:08 2회전 · 최고 26,600원 직전 26,400원 익절 후 24,800원 하락 회피 (수수료+세금 3,088원)","createdAt":1797553400004},{"id":"20261218_5","date":"2026-12-18","name":"삼현","sector":"국내 로봇/모터","buy":3092400,"buyPrice":85900,"sellPrice":86300,"qty":36,"pnl":7267,"memo":"08:04 프리장 0.1% 회전 + 09:16 88,100원 익절 · 수수료+세금 7,133원으로 매매차익 절반 지출","createdAt":1797553400005},{"id":"20261218_6","date":"2026-12-18","name":"다비오","sector":"국내 신규상장","buy":1299473,"buyPrice":17801,"sellPrice":17911,"qty":73,"pnl":4998,"memo":"신규상장주 09:03 18,840원 익절 + 09:20 소량 단타 (수수료+세금 2,992원)","createdAt":1797553400006},{"id":"20261221_1","date":"2026-12-21","name":"다우데이타","sector":"국내 보안/핀테크","buy":2048200,"buyPrice":26950,"sellPrice":27452,"qty":76,"pnl":33368,"memo":"08:02 NXT 매수 -\u003e 08:02~08:03 최고가(27,650원) 코앞 분할 익절 (수수료+세금 4,782원)","createdAt":1797812662001},{"id":"20261221_2","date":"2026-12-21","name":"엔키화이트햇","sector":"국내 보안","buy":11525250,"buyPrice":90750,"sellPrice":91154,"qty":127,"pnl":24703,"memo":"09:00~09:16 다수 회전 · 매매차익 +51,300원이나 수수료+세금 26,597원으로 절반 지출","createdAt":1797812662002},{"id":"20261221_3","date":"2026-12-21","name":"엠로","sector":"국내 AI/SW","buy":4446771,"buyPrice":17169,"sellPrice":17262,"qty":259,"pnl":13636,"memo":"08:07~08:14 NXT 분할 익절 + 09:07 상한가 직전 단타 (수수료+세금 10,264원)","createdAt":1797812662003},{"id":"20261221_4","date":"2026-12-21","name":"인터엑스","sector":"국내 신규상장","buy":1738000,"buyPrice":21725,"sellPrice":21914,"qty":80,"pnl":11075,"memo":"신규상장주 09:04·09:22~23 2회전 깔끔 익절 (수수료+세금 4,025원)","createdAt":1797812662004},{"id":"20261221_5","date":"2026-12-21","name":"드림시큐리티","sector":"국내 보안","buy":2621062,"buyPrice":4187,"sellPrice":4199,"qty":626,"pnl":1614,"memo":"매매차익 +7,650원 · 수수료+세금 6,036원 영향으로 본전권","createdAt":1797812662005},{"id":"20261221_6","date":"2026-12-21","name":"윈스테크넷","sector":"국내 보안","buy":760500,"buyPrice":29250,"sellPrice":28900,"qty":26,"pnl":-10820,"memo":"09:18 당일 최고가(29,350원) 직전 추격 매수 후 즉시 손절 (수수료+세금 1,720원)","createdAt":1797812662006},{"id":"20261221_7","date":"2026-12-21","name":"안랩","sector":"국내 보안","buy":10348500,"buyPrice":344950,"sellPrice":345350,"qty":30,"pnl":-11821,"memo":"08:00~08:20 다수 회전 · 매매차익 +12,000원이나 수수료+세금 23,821원으로 손실 전환","createdAt":1797812662007},{"id":"20261222_1","date":"2026-12-22","name":"한컴위드","sector":"국내 보안/양자보안","buy":4166316,"buyPrice":7348,"sellPrice":7464,"qty":567,"pnl":56404,"memo":"09:18~09:29 분할 매매. 09:27 눌림 재진입 후 09:28 고점 부근 분할 익절 깔끔 (수수료+세금 9,706원)","createdAt":1797899856001},{"id":"20261222_2","date":"2026-12-22","name":"바이오다인","sector":"바이오/체외진단","buy":687648,"buyPrice":7163,"sellPrice":7415,"qty":96,"pnl":22617,"memo":"08:06 NXT 장대양봉 진입 -\u003e 같은 분 슈팅 구간에서 7,415원 깔끔한 단타 익절 (수수료+세금 1,623원)","createdAt":1797899856002},{"id":"20261222_3","date":"2026-12-22","name":"엠비디","sector":"신규상장/바이오","buy":1755000,"buyPrice":7500,"sellPrice":7612,"qty":234,"pnl":22199,"memo":"09:15 급등 돌파(7,500원) 진입 -\u003e 고점 8,000원 직전 7,612원 익절 (수수료+세금 4,081원)","createdAt":1797899856003},{"id":"20261222_4","date":"2026-12-22","name":"자화전자","sector":"휴머노이드 로봇/부품","buy":7598444,"buyPrice":25244,"sellPrice":25339,"qty":301,"pnl":11233,"memo":"08:07~08:17 NXT 구간 301주(약 760만 원) 회전 -\u003e 세전 +28,750원 중 수수료+세금 17,517원 차감","createdAt":1797899856004},{"id":"20261222_5","date":"2026-12-22","name":"태웅","sector":"원전·풍력 단조","buy":1147450,"buyPrice":21650,"sellPrice":21800,"qty":53,"pnl":5300,"memo":"21,650원 진입 -\u003e 21,800원(+0.69%) 짧은 익절 (수수료+세금 2,650원)","createdAt":1797899856005},{"id":"20261222_6","date":"2026-12-22","name":"인텔리안테크","sector":"우주항공/위성통신","buy":1086000,"buyPrice":72400,"sellPrice":72900,"qty":15,"pnl":4993,"memo":"72,400원 진입 -\u003e 72,900원(+0.69%) 짧은 익절 (수수료+세금 2,507원)","createdAt":1797899856006},{"id":"20261222_7","date":"2026-12-22","name":"우리넷","sector":"국내 보안/양자암호","buy":1808950,"buyPrice":15730,"sellPrice":15808,"qty":115,"pnl":4767,"memo":"15,730원 진입 -\u003e 15,808원(+0.50%) 짧은 익절 (수수료+세금 4,173원)","createdAt":1797899856007},{"id":"20261222_8","date":"2026-12-22","name":"비에이치아이","sector":"원전·에너지설비","buy":1093750,"buyPrice":43750,"sellPrice":43950,"qty":25,"pnl":2483,"memo":"43,750원 진입 -\u003e 43,950원(+0.46%) 약익절 (수수료+세금 2,517원)","createdAt":1797899856008},{"id":"20261222_9","date":"2026-12-22","name":"엔키화이트햇","sector":"국내 보안/사이버보안","buy":3224809,"buyPrice":87157,"sellPrice":87516,"qty":37,"pnl":5866,"memo":"오전 1분 손절(-3,843원) 후 재진입으로 추가 회전해 +5,866원 익절 전환 (수수료+세금 7,434원)","createdAt":1797899856009},{"id":"20261222_10","date":"2026-12-22","name":"데스틴파워","sector":"신규상장/ESS·전력기기","buy":1299676,"buyPrice":17101,"sellPrice":17006,"qty":76,"pnl":-10154,"memo":"09:05 상장 첫날 고점권 17,960원 추격 손절 후 09:25 반등 재매매 (수수료+세금 2,964원)","createdAt":1797899856010},{"id":"20261222_11","date":"2026-12-22","name":"AP위성","sector":"우주항공/위성통신","buy":1152270,"buyPrice":12390,"sellPrice":12150,"qty":93,"pnl":-24909,"memo":"09:24 고점 이후 반등 구간 12,390원 진입 -\u003e 같은 분 12,150원 1분 손절 (수수료+세금 2,589원)","createdAt":1797899856011},{"id":"20261222_12","date":"2026-12-22","name":"뷰노","sector":"AI 의료/비대면진료","buy":1310770,"buyPrice":9430,"sellPrice":9196,"qty":139,"pnl":-35533,"memo":"08:03~08:04 NXT 고점 직후 9,500·9,394원 추격 매수 -\u003e 08:04~08:07 분할 손절 (수수료+세금 2,933원)","createdAt":1797899856012},{"id":"20261222_13","date":"2026-12-22","name":"하나에어로","sector":"우주항공·방산","buy":9830184,"buyPrice":7716,"sellPrice":7706,"qty":1274,"pnl":-35606,"memo":"09:06~09:14 약 983만 원 회전 -\u003e 세전 -13,040원 손실 + 수수료+세금 22,566원 최대 손실","createdAt":1797899856013},{"id":"20261222_14","date":"2026-12-22","name":"루미르","sector":"우주항공/SAR위성","buy":19830,"buyPrice":6610,"sellPrice":6310,"qty":3,"pnl":-937,"memo":"3주 소액 매매 손절 (수수료+세금 37원)","createdAt":1797899856014},{"id":"20261222_15","date":"2026-12-22","name":"DSC인베스트먼트","sector":"창투사/AI·피클 투자사","buy":2172820,"buyPrice":7930,"sellPrice":8089,"qty":274,"pnl":38560,"memo":"애프터마켓 274주(약 217만 원) 깔끔한 익절 (+1.77%, 수수료+세금 5,080원)","createdAt":1797899856015},{"id":"20261223_1","date":"2026-12-23","name":"아이티센글로벌","sector":"양자내성암호/IT서비스","buy":2286600,"buyPrice":22200,"sellPrice":21550,"qty":103,"pnl":-72059,"memo":"08:01 NXT 프리마켓 최고점 추격 후 같은 분 즉시 손절 (-3.15%)","createdAt":1797970400001},{"id":"20261223_2","date":"2026-12-23","name":"엔키화이트햇","sector":"사이버보안","buy":12904210,"buyPrice":88385,"sellPrice":88336,"qty":146,"pnl":-36851,"memo":"단기과열 30분 단일가 중 추가 매매로 일부 만회 (-0.29%, 수수료 29,651원)","createdAt":1797970400002},{"id":"20261223_3","date":"2026-12-23","name":"데스틴파워","sector":"신규상장/전력·에너지","buy":7935920,"buyPrice":8626,"sellPrice":8583,"qty":920,"pnl":-57003,"memo":"투자주의 적용일, 09:31 1분 손절 및 과다 회전 (수수료 18,163원)","createdAt":1797970400003},{"id":"20261223_4","date":"2026-12-23","name":"아주IB투자","sector":"창투사/스페이스X","buy":4538180,"buyPrice":4406,"sellPrice":4363,"qty":1030,"pnl":-55178,"memo":"09:08 고점 부근 454만 원 진입 후 1분 만에 분할 손절","createdAt":1797970400004},{"id":"20261223_5","date":"2026-12-23","name":"DSC인베스트먼트","sector":"창투사/피클 투자사","buy":2230410,"buyPrice":8170,"sellPrice":8057,"qty":273,"pnl":-35789,"memo":"09:04 시초 추격 후 같은 분 즉시 손절 (-1.60%)","createdAt":1797970400005},{"id":"20261223_6","date":"2026-12-23","name":"라온시큐어","sector":"사이버보안/양자내성암호","buy":3511767,"buyPrice":27223,"sellPrice":27123,"qty":129,"pnl":-20934,"memo":"0.37% 틱 손실에 수수료 8,034원 누적","createdAt":1797970400006},{"id":"20261223_7","date":"2026-12-23","name":"다비오","sector":"신규상장/공간정보·AI","buy":3668366,"buyPrice":18434,"sellPrice":18435,"qty":199,"pnl":-8275,"memo":"매수가·매도가 1원 차이 본전 매매에 수수료 8,435원 손실","createdAt":1797970400007},{"id":"20261223_8","date":"2026-12-23","name":"안랩","sector":"사이버보안","buy":1772500,"buyPrice":354500,"sellPrice":357000,"qty":5,"pnl":8410,"memo":"5주 단타 깔끔한 익절 (+0.47%)","createdAt":1797970400008},{"id":"20261223_9","date":"2026-12-23","name":"오르비텍","sector":"원전해체/우주항공","buy":1697080,"buyPrice":5320,"sellPrice":5360,"qty":319,"pnl":8844,"memo":"소형 깔끔한 익절 (+0.52%)","createdAt":1797970400009},{"id":"20261223_10","date":"2026-12-23","name":"제이에스링크","sector":"바이오·헬스케어","buy":1788600,"buyPrice":27100,"sellPrice":27300,"qty":66,"pnl":9067,"memo":"VI 급등주 짧게 수익 실현 (+0.51%)","createdAt":1797970400010},{"id":"20261223_11","date":"2026-12-23","name":"인터엑스","sector":"신규상장/AI·자율제조","buy":6781560,"buyPrice":10938,"sellPrice":10980,"qty":620,"pnl":10596,"memo":"620주 회전 대비 수수료 15,644원 비중 큼","createdAt":1797970400011},{"id":"20261223_12","date":"2026-12-23","name":"하나에어로","sector":"우주항공·방산","buy":8913250,"buyPrice":8825,"sellPrice":8875,"qty":1010,"pnl":30114,"memo":"09:06~09:07 급등 구간 연속 익절 (수수료 20,586원)","createdAt":1797970400012},{"id":"20261223_13","date":"2026-12-23","name":"엠디에스코리아","sector":"신규상장/식품","buy":14199050,"buyPrice":24694,"sellPrice":24888,"qty":575,"pnl":79031,"memo":"오늘 상장주 09:08 저점 반등 구간 공략 최고 수익 (+0.56%, 수수료 32,869원)","createdAt":1797970400013},{"id":"20261223_14","date":"2026-12-23","name":"한컴위드","sector":"사이버보안/양자내성암호","buy":6328989,"buyPrice":8083,"sellPrice":8145,"qty":783,"pnl":34078,"memo":"783주 단타 익절로 손실 일부 만회 (+0.54%, 수수료 14,642원)","createdAt":1797970400014},{"id":"20261223_15","date":"2026-12-23","name":"두산에너빌리티","sector":"원전/SMR","buy":0,"buyPrice":0,"sellPrice":0,"qty":0,"pnl":17957,"memo":"오후 두산에너빌리티 +0.81% 익절 (매도금 2,226,900원, 수수료 5,443원)","createdAt":1797970400015},{"id":"20261224_1","date":"2026-12-24","name":"엔키화이트햇","sector":"사이버보안/AI보안","buy":2142800,"buyPrice":97400,"sellPrice":99150,"qty":22,"pnl":33498,"memo":"09:01 장초반 반등 구간 돌파 공략 후 1분 만에 익절 (+1.56%)","createdAt":1798071420001},{"id":"20261224_2","date":"2026-12-24","name":"두산에너빌리티","sector":"원전/SMR","buy":2203500,"buyPrice":56500,"sellPrice":57400,"qty":39,"pnl":30296,"memo":"전일(12/23) 종베 39주 홀딩 후 08:00 NXT 프리마켓 고점 부근 전량 익절 (+1.37%)","createdAt":1798071420002},{"id":"20261224_3","date":"2026-12-24","name":"씨메스로보틱스","sector":"AI·물류로봇","buy":902700,"buyPrice":26550,"sellPrice":27150,"qty":34,"pnl":18294,"memo":"08:04 NXT 급등 돌파 진입 후 08:05 빠른 익절 (+2.03%)","createdAt":1798071420003},{"id":"20261224_4","date":"2026-12-24","name":"데스틴파워","sector":"전력기기/신규주","buy":9780,"buyPrice":9780,"sellPrice":9800,"qty":1,"pnl":1,"memo":"1주 소액 테스트 후 본전 탈출 (+0.01%)","createdAt":1798071420004},{"id":"20261224_5","date":"2026-12-24","name":"제논","sector":"기업용 생성형AI/신규상장","buy":509500,"buyPrice":25475,"sellPrice":25375,"qty":20,"pnl":-3155,"memo":"09:00 신규상장 시초가 부근 소액 진입 후 급락 직전 즉시 손절 (-0.62%)","createdAt":1798071420005},{"id":"20261224_6","date":"2026-12-24","name":"LS에코에너지","sector":"희토류·자석/전력","buy":1104000,"buyPrice":48000,"sellPrice":47600,"qty":23,"pnl":-11709,"memo":"08:02 갭하락 후 반등 시도 불발 확인 뒤 08:03 칼손절 (-1.06%)","createdAt":1798071420006},{"id":"20261224_7","date":"2026-12-24","name":"지니언스","sector":"사이버보안","buy":1976858,"buyPrice":76033,"sellPrice":76462,"qty":26,"pnl":6596,"memo":"오후 사이버보안 수급 재유입 구간 단타 익절 (+0.33%, 76,033→76,462원)","createdAt":1798071420007}],"marketByDate":{"2026-12-14":{"sectors":["사이버보안","2차전지","바이오","반도체"],"stocks":[{"name":"엔키화이트햇","sector":"사이버보안","changePct":30.0,"amountEok":3986,"over100b":true,"leader":true},{"name":"한국전자인증","sector":"사이버보안","changePct":29.88,"amountEok":1780,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":23.95,"amountEok":3062,"over100b":true,"leader":false},{"name":"모니터랩","sector":"사이버보안","changePct":21.3,"amountEok":null,"over100b":false,"leader":false},{"name":"파이오링크","sector":"사이버보안","changePct":21.18,"amountEok":null,"over100b":false,"leader":false},{"name":"화신정공","sector":"자동차부품","changePct":17.19,"amountEok":1555,"over100b":true,"leader":false},{"name":"라온시큐어","sector":"사이버보안","changePct":16.94,"amountEok":null,"over100b":false,"leader":false},{"name":"윈스테크넷","sector":"사이버보안","changePct":15.79,"amountEok":null,"over100b":false,"leader":false},{"name":"한국정보통신","sector":"IT서비스","changePct":10.85,"amountEok":1204,"over100b":true,"leader":false},{"name":"엑스게이트","sector":"사이버보안","changePct":9.34,"amountEok":1454,"over100b":true,"leader":false},{"name":"지니언스","sector":"사이버보안","changePct":8.96,"amountEok":1734,"over100b":true,"leader":false},{"name":"삼성SDI","sector":"2차전지","changePct":6.84,"amountEok":2518,"over100b":true,"leader":false},{"name":"대한항공","sector":"항공","changePct":5.11,"amountEok":1766,"over100b":true,"leader":false},{"name":"LG에너지솔루션","sector":"2차전지","changePct":4.55,"amountEok":1005,"over100b":true,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":4.14,"amountEok":1354,"over100b":true,"leader":false},{"name":"셀트리온","sector":"바이오","changePct":4.14,"amountEok":1259,"over100b":true,"leader":false},{"name":"SK하이닉스","sector":"반도체","changePct":2.23,"amountEok":30117,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":2.12,"amountEok":2382,"over100b":true,"leader":false},{"name":"LG씨엔에스","sector":"IT서비스","changePct":1.65,"amountEok":1219,"over100b":true,"leader":false},{"name":"신한지주","sector":"금융","changePct":1.41,"amountEok":1086,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":1.32,"amountEok":2088,"over100b":true,"leader":false},{"name":"삼성전자우","sector":"반도체","changePct":1.22,"amountEok":3438,"over100b":true,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":0.36,"amountEok":1134,"over100b":true,"leader":false}],"note":"코스피 +1.32%·코스닥 +3.71% 반등. AI 해킹·PQC 이슈로 보안주 상한가 러시(샌즈랩·휴네시온도 상한가)."},"2026-12-15":{"sectors":["핀테크","로봇","AI·SW","IT서비스"],"stocks":[{"name":"코나아이","sector":"핀테크","changePct":21.75,"amountEok":1217,"over100b":true,"leader":true},{"name":"매드업","sector":"AI·SW","changePct":20.19,"amountEok":1653,"over100b":true,"leader":false},{"name":"원익홀딩스","sector":"반도체장비","changePct":8.75,"amountEok":1108,"over100b":true,"leader":false},{"name":"레인보우로보틱스","sector":"로봇","changePct":7.27,"amountEok":1550,"over100b":true,"leader":false},{"name":"에스피지","sector":"로봇","changePct":7.2,"amountEok":1165,"over100b":true,"leader":false},{"name":"삼현","sector":"로봇","changePct":4.51,"amountEok":1214,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":3.19,"amountEok":2194,"over100b":true,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":3.06,"amountEok":1552,"over100b":true,"leader":false},{"name":"주성엔지니어링","sector":"반도체장비","changePct":2.68,"amountEok":1174,"over100b":true,"leader":false},{"name":"빅웨이브로보틱스","sector":"로봇","changePct":2.56,"amountEok":1054,"over100b":true,"leader":false},{"name":"LG씨엔에스","sector":"IT서비스","changePct":1.4,"amountEok":1274,"over100b":true,"leader":false},{"name":"엔키화이트햇","sector":"사이버보안","changePct":1.37,"amountEok":8184,"over100b":true,"leader":false},{"name":"S-Oil","sector":"정유","changePct":0.94,"amountEok":1117,"over100b":true,"leader":false},{"name":"LG에너지솔루션","sector":"2차전지","changePct":0.14,"amountEok":1090,"over100b":true,"leader":false}],"note":"코스피 -2.36% 급락·코스닥 +0.86%. 핀테크·로봇·AI SW로 수급 이동(쿠콘·웹케시·더즌 상한가)."},"2026-12-16":{"sectors":["반도체","금융","로봇","2차전지"],"stocks":[{"name":"영광와이케이엠씨","sector":"반도체 소부장","changePct":29.92,"amountEok":1065,"over100b":true,"leader":true},{"name":"SFA반도체","sector":"반도체","changePct":15.57,"amountEok":1275,"over100b":true,"leader":false},{"name":"웹케시","sector":"핀테크","changePct":14.89,"amountEok":1065,"over100b":true,"leader":false},{"name":"한국피아이엠","sector":"로봇부품","changePct":14.27,"amountEok":1165,"over100b":true,"leader":false},{"name":"미래에셋벤처투자","sector":"벤처캐피탈","changePct":9.16,"amountEok":1871,"over100b":true,"leader":false},{"name":"빅웨이브로보틱스","sector":"로봇","changePct":6.83,"amountEok":2544,"over100b":true,"leader":false},{"name":"한미반도체","sector":"반도체","changePct":5.16,"amountEok":1426,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":4.07,"amountEok":5861,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":3.54,"amountEok":3748,"over100b":true,"leader":false},{"name":"주성엔지니어링","sector":"반도체장비","changePct":2.47,"amountEok":1323,"over100b":true,"leader":false},{"name":"SK하이닉스","sector":"반도체","changePct":1.82,"amountEok":38071,"over100b":true,"leader":false},{"name":"삼성SDI","sector":"2차전지","changePct":1.78,"amountEok":2156,"over100b":true,"leader":false},{"name":"삼성전자","sector":"반도체","changePct":1.34,"amountEok":26621,"over100b":true,"leader":false},{"name":"KB금융","sector":"금융","changePct":1.27,"amountEok":2214,"over100b":true,"leader":false},{"name":"신한지주","sector":"금융","changePct":1.12,"amountEok":1106,"over100b":true,"leader":false},{"name":"삼성전자우","sector":"반도체","changePct":0.96,"amountEok":4693,"over100b":true,"leader":false},{"name":"하나금융지주","sector":"금융","changePct":0.66,"amountEok":1097,"over100b":true,"leader":false}],"note":"코스피 +0.59%·코스닥 -1.08%. 반도체가 지수 방어, 보안주는 평균 -6.71% 차익 매물."},"2026-12-17":{"sectors":["사이버보안","IT서비스","반도체","전력기기·건설"],"stocks":[{"name":"윈스테크넷","sector":"사이버보안","changePct":26.6,"amountEok":1588,"over100b":true,"leader":true},{"name":"안랩","sector":"사이버보안","changePct":25.71,"amountEok":3805,"over100b":true,"leader":false},{"name":"엔키화이트햇","sector":"사이버보안","changePct":23.34,"amountEok":9835,"over100b":true,"leader":false},{"name":"파이오링크","sector":"사이버보안","changePct":16.73,"amountEok":142,"over100b":false,"leader":false},{"name":"한국정보통신","sector":"IT서비스","changePct":15.62,"amountEok":1241,"over100b":true,"leader":false},{"name":"라온시큐어","sector":"사이버보안","changePct":13.04,"amountEok":620,"over100b":false,"leader":false},{"name":"휴네시온","sector":"사이버보안","changePct":9.57,"amountEok":66,"over100b":false,"leader":false},{"name":"한국전자인증","sector":"사이버보안","changePct":8.04,"amountEok":131,"over100b":false,"leader":false},{"name":"LG전자","sector":"가전·로봇","changePct":7.81,"amountEok":1656,"over100b":true,"leader":false},{"name":"모니터랩","sector":"사이버보안","changePct":7.42,"amountEok":26,"over100b":false,"leader":false},{"name":"휴림로봇","sector":"로봇","changePct":7.31,"amountEok":1030,"over100b":true,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":6.97,"amountEok":2076,"over100b":true,"leader":false},{"name":"지니언스","sector":"사이버보안","changePct":6.94,"amountEok":2039,"over100b":true,"leader":false},{"name":"LG씨엔에스","sector":"IT서비스","changePct":6.72,"amountEok":2956,"over100b":true,"leader":false},{"name":"삼성E\u0026A","sector":"건설","changePct":5.23,"amountEok":1334,"over100b":true,"leader":false},{"name":"SK하이닉스","sector":"반도체","changePct":4.08,"amountEok":28811,"over100b":true,"leader":false},{"name":"삼성전자우","sector":"반도체","changePct":3.67,"amountEok":5355,"over100b":true,"leader":false},{"name":"HD현대일렉트릭","sector":"전력기기","changePct":3.59,"amountEok":1287,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":3.17,"amountEok":4340,"over100b":true,"leader":false},{"name":"주성엔지니어링","sector":"반도체장비","changePct":3.15,"amountEok":1236,"over100b":true,"leader":false},{"name":"샌즈랩","sector":"사이버보안","changePct":3.09,"amountEok":182,"over100b":false,"leader":false},{"name":"삼성전자","sector":"반도체","changePct":2.87,"amountEok":29653,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":2.56,"amountEok":3366,"over100b":true,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":2.09,"amountEok":1096,"over100b":true,"leader":false},{"name":"KB금융","sector":"금융","changePct":1.18,"amountEok":1208,"over100b":true,"leader":false},{"name":"NAVER","sector":"유통·플랫폼","changePct":1.02,"amountEok":1138,"over100b":true,"leader":false}],"note":"코스피 +2.26%·코스닥 +1.49%. 보안주 재폭등(51종목 평균 +5.77%)·IT서비스·전력기기 강세."},"2026-12-18":{"sectors":["신규상장","사이버보안","조선·원전","자동차부품"],"stocks":[{"name":"다비오","sector":"신규상장","changePct":180.0,"amountEok":16378,"over100b":true,"leader":true,"note":"상장 첫날 · 공모가(10,000원) 대비"},{"name":"페스카로","sector":"사이버보안","changePct":29.93,"amountEok":467,"over100b":false,"leader":false,"note":"상한가"},{"name":"다우데이타","sector":"사이버보안","changePct":29.85,"amountEok":731,"over100b":false,"leader":false,"note":"상한가"},{"name":"우리넷","sector":"사이버보안","changePct":22.18,"amountEok":950,"over100b":false,"leader":false},{"name":"코위버","sector":"사이버보안","changePct":20.97,"amountEok":276,"over100b":false,"leader":false},{"name":"한컴위드","sector":"사이버보안","changePct":7.36,"amountEok":614,"over100b":false,"leader":false},{"name":"HD현대중공업","sector":"조선","changePct":6.18,"amountEok":1276,"over100b":true,"leader":false},{"name":"윈스테크넷","sector":"사이버보안","changePct":6.12,"amountEok":1408,"over100b":true,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":5.64,"amountEok":3165,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":5.52,"amountEok":3280,"over100b":true,"leader":false},{"name":"삼성E\u0026A","sector":"건설","changePct":4.97,"amountEok":2174,"over100b":true,"leader":false},{"name":"샌즈랩","sector":"사이버보안","changePct":4.43,"amountEok":137,"over100b":false,"leader":false},{"name":"두산에너빌리티","sector":"원전·SMR","changePct":3.28,"amountEok":1748,"over100b":true,"leader":false},{"name":"현대차","sector":"자동차","changePct":2.83,"amountEok":1727,"over100b":true,"leader":false},{"name":"하나금융지주","sector":"금융","changePct":2.53,"amountEok":1908,"over100b":true,"leader":false},{"name":"LS ELECTRIC","sector":"전력기기","changePct":2.38,"amountEok":1321,"over100b":true,"leader":false},{"name":"모니터랩","sector":"사이버보안","changePct":1.52,"amountEok":16,"over100b":false,"leader":false},{"name":"NAVER","sector":"유통·플랫폼","changePct":1.14,"amountEok":1894,"over100b":true,"leader":false},{"name":"SK텔레콤","sector":"통신","changePct":0.83,"amountEok":1295,"over100b":true,"leader":false},{"name":"포스코인터내셔널","sector":"무역·에너지","changePct":0.5,"amountEok":1055,"over100b":true,"leader":false},{"name":"지니언스","sector":"사이버보안","changePct":0.31,"amountEok":866,"over100b":false,"leader":false},{"name":"KB금융","sector":"금융","changePct":0.15,"amountEok":1445,"over100b":true,"leader":false},{"name":"LG전자","sector":"가전·로봇","changePct":0.12,"amountEok":1279,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":0.1,"amountEok":5846,"over100b":true,"leader":false},{"name":"SK하이닉스","sector":"반도체","changePct":0.08,"amountEok":36615,"over100b":true,"leader":false}],"note":"코스피 -0.06%·코스닥 +0.47%. 다비오 상장 첫날 +180%, 정부 PQC 대책에 보안·신규주 강세."},"2026-12-21":{"sectors":["자동차","방산","IT서비스","사이버보안"],"stocks":[{"name":"인터엑스","sector":"신규상장","changePct":58.5,"amountEok":8762,"over100b":true,"leader":true,"note":"상장 첫날 · 공모가(8,000원) 대비"},{"name":"삼미금속","sector":"철강·금속","changePct":19.27,"amountEok":1310,"over100b":true,"leader":false},{"name":"프로티나","sector":"바이오","changePct":18.51,"amountEok":1040,"over100b":true,"leader":false},{"name":"지란지교시큐리티","sector":"사이버보안","changePct":18.34,"amountEok":null,"over100b":false,"leader":false},{"name":"현대차","sector":"자동차","changePct":15.23,"amountEok":6670,"over100b":true,"leader":false},{"name":"현대오토에버","sector":"IT서비스","changePct":13.69,"amountEok":1542,"over100b":true,"leader":false},{"name":"한화에어로스페이스","sector":"방산","changePct":11.48,"amountEok":1341,"over100b":true,"leader":false},{"name":"엑스게이트","sector":"사이버보안","changePct":10.94,"amountEok":1431,"over100b":true,"leader":false},{"name":"페스카로","sector":"사이버보안","changePct":10.43,"amountEok":1346,"over100b":true,"leader":false},{"name":"우리넷","sector":"사이버보안","changePct":10.37,"amountEok":965,"over100b":false,"leader":false},{"name":"아이씨티케이","sector":"사이버보안","changePct":9.1,"amountEok":1072,"over100b":true,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":8.5,"amountEok":3320,"over100b":true,"leader":false},{"name":"기아","sector":"자동차","changePct":7.17,"amountEok":1004,"over100b":true,"leader":false},{"name":"윈스테크넷","sector":"사이버보안","changePct":6.96,"amountEok":1230,"over100b":true,"leader":false},{"name":"드림시큐리티","sector":"사이버보안","changePct":6.69,"amountEok":2270,"over100b":true,"leader":false},{"name":"삼성전자우","sector":"반도체","changePct":5.84,"amountEok":7381,"over100b":true,"leader":false},{"name":"LG전자","sector":"가전·로봇","changePct":4.27,"amountEok":2185,"over100b":true,"leader":false},{"name":"삼성전자","sector":"반도체","changePct":4.21,"amountEok":34801,"over100b":true,"leader":false},{"name":"NAVER","sector":"유통·플랫폼","changePct":3.78,"amountEok":1164,"over100b":true,"leader":false},{"name":"주성엔지니어링","sector":"반도체장비","changePct":3.36,"amountEok":1127,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":3.09,"amountEok":2638,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":2.35,"amountEok":4117,"over100b":true,"leader":false},{"name":"엔키화이트햇","sector":"사이버보안","changePct":2.13,"amountEok":7335,"over100b":true,"leader":false},{"name":"파이오링크","sector":"사이버보안","changePct":2.06,"amountEok":93,"over100b":false,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":1.93,"amountEok":2983,"over100b":true,"leader":false},{"name":"SK하이닉스","sector":"반도체","changePct":1.8,"amountEok":27033,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":1.54,"amountEok":4967,"over100b":true,"leader":false},{"name":"LG씨엔에스","sector":"IT서비스","changePct":1.34,"amountEok":3121,"over100b":true,"leader":false},{"name":"휴네시온","sector":"사이버보안","changePct":0.99,"amountEok":67,"over100b":false,"leader":false},{"name":"삼성E\u0026A","sector":"건설","changePct":0.56,"amountEok":1193,"over100b":true,"leader":false}],"note":"코스피 +2.72%·코스닥 +1.64%. 기관 1.4조 매수에 현대차 +15.23% 등 자동차·방산·IT서비스 주도."},"2026-12-22":{"sectors":["사이버보안","우주항공·방산","신규상장","자동차"],"stocks":[{"name":"데스틴파워","sector":"신규상장","changePct":44.5,"amountEok":10319,"over100b":true,"leader":true,"note":"상장 첫날"},{"name":"AP위성","sector":"우주항공","changePct":29.97,"amountEok":1417,"over100b":true,"leader":false,"note":"상한가"},{"name":"한컴위드","sector":"사이버보안","changePct":25.86,"amountEok":2498,"over100b":true,"leader":false},{"name":"하나에어로","sector":"우주항공·방산","changePct":23.58,"amountEok":1771,"over100b":true,"leader":false},{"name":"삼성에피스홀딩스","sector":"바이오","changePct":14.16,"amountEok":920,"over100b":false,"leader":false,"note":"KRX 정규장 기준 · NXT 합산 1,004억"},{"name":"코위버","sector":"사이버보안","changePct":9.98,"amountEok":202,"over100b":false,"leader":false},{"name":"파수AI","sector":"사이버보안","changePct":8.51,"amountEok":371,"over100b":false,"leader":false},{"name":"이글루","sector":"사이버보안","changePct":8.16,"amountEok":78,"over100b":false,"leader":false},{"name":"한국정보인증","sector":"사이버보안","changePct":6.68,"amountEok":394,"over100b":false,"leader":false},{"name":"휴네시온","sector":"사이버보안","changePct":6.62,"amountEok":21,"over100b":false,"leader":false},{"name":"엔키화이트햇","sector":"사이버보안","changePct":4.79,"amountEok":5425,"over100b":true,"leader":false},{"name":"지란지교시큐리티","sector":"사이버보안","changePct":4.17,"amountEok":38,"over100b":false,"leader":false},{"name":"한화에어로스페이스","sector":"방산","changePct":3.86,"amountEok":1010,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":3.79,"amountEok":2267,"over100b":true,"leader":false},{"name":"기아","sector":"자동차","changePct":3.68,"amountEok":1220,"over100b":true,"leader":false},{"name":"LIG디펜스앤에어로스페이스","sector":"방산","changePct":2.75,"amountEok":1038,"over100b":true,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":1.03,"amountEok":1267,"over100b":true,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":0.78,"amountEok":1873,"over100b":true,"leader":false},{"name":"현대차","sector":"자동차","changePct":0.64,"amountEok":4725,"over100b":true,"leader":false}],"note":"코스피 -2.21%·코스닥 -1.97%. 보안·우주항공·신규주(데스틴파워 +44.5%)만 강세."},"2026-12-23":{"sectors":["희토류·자석","원전·SMR","건설","신규상장","사이버보안"],"stocks":[{"name":"유니온머티리얼","sector":"희토류·자석","changePct":30.0,"amountEok":null,"over100b":false,"leader":true,"note":"상한가 · 거래대금 미확인(1,000억 미달)"},{"name":"인터엑스","sector":"신규상장","changePct":29.91,"amountEok":2107,"over100b":true,"leader":false,"note":"상한가"},{"name":"LS에코에너지","sector":"희토류·자석","changePct":29.8,"amountEok":null,"over100b":false,"leader":false,"note":"상한가 · 거래대금 미확인(1,000억 미달)"},{"name":"엠디에스코리아","sector":"신규상장","changePct":27.83,"amountEok":8400,"over100b":true,"leader":false,"note":"상장 첫날 · 약 8,400억"},{"name":"삼표시멘트","sector":"건설·건자재","changePct":25.38,"amountEok":1363,"over100b":true,"leader":false},{"name":"제이에스링크","sector":"희토류·자석","changePct":24.72,"amountEok":null,"over100b":false,"leader":false,"note":"장중 상한 터치 후 풀림"},{"name":"엔키화이트햇","sector":"사이버보안","changePct":13.23,"amountEok":8558,"over100b":true,"leader":false},{"name":"라온시큐어","sector":"사이버보안","changePct":11.29,"amountEok":695,"over100b":false,"leader":false},{"name":"포스코인터내셔널","sector":"무역·에너지","changePct":11.07,"amountEok":585,"over100b":false,"leader":false},{"name":"한전기술","sector":"원전·SMR","changePct":10.24,"amountEok":569,"over100b":false,"leader":false},{"name":"고려아연","sector":"비철금속","changePct":9.18,"amountEok":null,"over100b":false,"leader":false},{"name":"현대건설","sector":"건설","changePct":8.55,"amountEok":840,"over100b":false,"leader":false},{"name":"두산에너빌리티","sector":"원전·SMR","changePct":7.71,"amountEok":3312,"over100b":true,"leader":false},{"name":"다비오","sector":"신규상장","changePct":5.35,"amountEok":2428,"over100b":true,"leader":false},{"name":"지니언스","sector":"사이버보안","changePct":5.11,"amountEok":770,"over100b":false,"leader":false},{"name":"AP위성","sector":"우주항공","changePct":3.92,"amountEok":1393,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":3.65,"amountEok":2245,"over100b":true,"leader":false},{"name":"기아","sector":"자동차","changePct":2.71,"amountEok":1025,"over100b":true,"leader":false},{"name":"한화에어로스페이스","sector":"방산","changePct":2.2,"amountEok":1049,"over100b":true,"leader":false},{"name":"삼성전자","sector":"반도체","changePct":1.06,"amountEok":27895,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":0.43,"amountEok":2488,"over100b":true,"leader":false},{"name":"현대차","sector":"자동차","changePct":0.16,"amountEok":2964,"over100b":true,"leader":false}],"note":"코스피 +0.97%·코스닥 -0.50%. 희토류·원전·건설·신규주에 수급 집중."},"2026-12-24":{"sectors":["신규상장","스페이스X","로봇·스마트글래스","사이버보안"],"stocks":[{"name":"제논","sector":"신규상장","changePct":198.12,"amountEok":16130,"over100b":true,"leader":true,"note":"상장 첫날"},{"name":"아주IB투자","sector":"스페이스X","changePct":24.27,"amountEok":3316,"over100b":true,"leader":false},{"name":"비에이치","sector":"로봇·스마트글래스","changePct":21.22,"amountEok":1236,"over100b":true,"leader":false},{"name":"지니언스","sector":"사이버보안","changePct":13.98,"amountEok":1884,"over100b":true,"leader":false},{"name":"이글루","sector":"사이버보안","changePct":10.35,"amountEok":421,"over100b":false,"leader":false},{"name":"미래에셋벤처투자","sector":"스페이스X","changePct":10.12,"amountEok":1996,"over100b":true,"leader":false},{"name":"화신정공","sector":"자동차부품","changePct":10.09,"amountEok":1045,"over100b":true,"leader":false},{"name":"현대오토에버","sector":"로봇·스마트글래스","changePct":8.73,"amountEok":1151,"over100b":true,"leader":false},{"name":"파이오링크","sector":"사이버보안","changePct":8.41,"amountEok":64.5,"over100b":false,"leader":false},{"name":"LG이노텍","sector":"로봇·스마트글래스","changePct":7.57,"amountEok":849,"over100b":false,"leader":false},{"name":"LG씨엔에스","sector":"IT서비스","changePct":6.84,"amountEok":2774,"over100b":true,"leader":false},{"name":"휴네시온","sector":"사이버보안","changePct":5.66,"amountEok":17.1,"over100b":false,"leader":false},{"name":"삼성에스디에스","sector":"IT서비스","changePct":5.34,"amountEok":2177,"over100b":true,"leader":false},{"name":"LG전자","sector":"가전·로봇","changePct":5.34,"amountEok":1794,"over100b":true,"leader":false},{"name":"샌즈랩","sector":"사이버보안","changePct":4.4,"amountEok":95.5,"over100b":false,"leader":false},{"name":"인스피언","sector":"사이버보안","changePct":3.93,"amountEok":59.2,"over100b":false,"leader":false},{"name":"현대모비스","sector":"자동차부품","changePct":3.82,"amountEok":1690,"over100b":true,"leader":false},{"name":"엔키화이트햇","sector":"사이버보안","changePct":3.31,"amountEok":7637,"over100b":true,"leader":false},{"name":"현대차","sector":"자동차","changePct":3.16,"amountEok":4208,"over100b":true,"leader":false},{"name":"SK스퀘어","sector":"반도체","changePct":2.45,"amountEok":2015,"over100b":true,"leader":false},{"name":"아톤","sector":"사이버보안","changePct":2.38,"amountEok":106,"over100b":false,"leader":false},{"name":"모니터랩","sector":"사이버보안","changePct":1.92,"amountEok":8.4,"over100b":false,"leader":false},{"name":"삼성전자","sector":"반도체","changePct":1.71,"amountEok":21396,"over100b":true,"leader":false},{"name":"삼성전자우","sector":"반도체","changePct":1.49,"amountEok":5289,"over100b":true,"leader":false},{"name":"안랩","sector":"사이버보안","changePct":0.7,"amountEok":1750,"over100b":true,"leader":false},{"name":"주성엔지니어링","sector":"반도체장비","changePct":0.5,"amountEok":1012,"over100b":true,"leader":false},{"name":"삼성전기","sector":"반도체","changePct":0.32,"amountEok":2253,"over100b":true,"leader":false}],"note":"코스피 +0.44%·코스닥 -0.45%. 제논 +198% 상장 첫날, 스페이스X·로봇·보안 강세."}}}</script>
 <script>
 (function () {
   'use strict';
@@ -823,6 +927,27 @@
     var p = (pnl / buy) * 100;
     var sign = p > 0 ? '+' : (p < 0 ? '\u2212' : '');
     return sign + Math.abs(p).toFixed(2) + '%';
+  }
+
+  function pctSigned(v) {
+    var n = Number(v);
+    if (!isFinite(n)) return '';
+    var sign = n > 0 ? '+' : (n < 0 ? '\u2212' : '');
+    return sign + Math.abs(n).toFixed(2) + '%';
+  }
+
+  function fmtEok(n) {
+    if (n === null || n === undefined) return '';
+    var v = Number(n);
+    if (!isFinite(v)) return '';
+    v = Math.round(v * 10) / 10;
+    if (v >= 10000) {
+      var jo = Math.floor(v / 10000);
+      var rem = Math.round(v - jo * 10000);
+      return jo + '\uc870' + (rem > 0 ? ' ' + fmt(rem) + '\uc5b5' : '');
+    }
+    if (v >= 100 || Math.round(v) === v) return fmt(Math.round(v)) + '\uc5b5';
+    return String(v).replace(/\.0$/, '') + '\uc5b5';
   }
 
   function pad2(n) { return String(n).padStart(2, '0'); }
@@ -916,13 +1041,61 @@
     return out;
   }
 
+  function normalizeMarketByDate(raw) {
+    var out = {};
+    if (!raw || typeof raw !== 'object') return out;
+    var keys = Object.keys(raw);
+    for (var i = 0; i < keys.length; i++) {
+      var date = normalizeDateStr(keys[i]);
+      var d = raw[keys[i]];
+      if (!date || !d || typeof d !== 'object') continue;
+      var sectors = [];
+      if (Array.isArray(d.sectors)) {
+        for (var j = 0; j < d.sectors.length; j++) {
+          var sv = String(d.sectors[j] == null ? '' : d.sectors[j]).trim();
+          if (sv) sectors.push(sv);
+        }
+      }
+      var stocks = [];
+      if (Array.isArray(d.stocks)) {
+        for (var k = 0; k < d.stocks.length; k++) {
+          var st = d.stocks[k];
+          if (!st || typeof st !== 'object') continue;
+          var nm = String(st.name == null ? '' : st.name).trim();
+          if (!nm) continue;
+          var chg = Number(st.changePct);
+          if (!isFinite(chg)) chg = 0;
+          var amt = (st.amountEok === null || st.amountEok === undefined || st.amountEok === '') ? null : Number(st.amountEok);
+          if (amt !== null && !isFinite(amt)) amt = null;
+          stocks.push({
+            name: nm,
+            sector: String(st.sector == null ? '' : st.sector).trim(),
+            changePct: chg,
+            amountEok: amt,
+            over100b: st.over100b === true || (amt !== null && amt >= 1000),
+            leader: st.leader === true,
+            note: String(st.note == null ? '' : st.note).trim()
+          });
+        }
+      }
+      stocks.sort(function (a, b) { return b.changePct - a.changePct; });
+      out[date] = {
+        sectors: sectors,
+        stocks: stocks,
+        note: String(d.note == null ? '' : d.note).trim()
+      };
+    }
+    return out;
+  }
+
   function normalizeBase(raw) {
-    var out = { cash: 0, goal: 0, updatedAt: '', cashUpdatedAt: '', trades: [] };
+    var out = { cash: 0, goal: 0, updatedAt: '', cashUpdatedAt: '', trades: [], marketByDate: {} };
     if (!raw || typeof raw !== 'object') return out;
     out.cash = toInt(raw.cash);
     out.goal = toInt(raw.goal);
     out.updatedAt = typeof raw.updatedAt === 'string' ? raw.updatedAt : '';
     out.cashUpdatedAt = typeof raw.cashUpdatedAt === 'string' ? raw.cashUpdatedAt : '';
+    out.marketByDate = normalizeMarketByDate(raw.marketByDate);
     var arr = Array.isArray(raw.trades) ? raw.trades : [];
     var seen = {};
     for (var i = 0; i < arr.length; i++) {
@@ -957,6 +1130,10 @@
   var monthFilterVal = 'all';
   var openDays = {};
   var openDailyPnl = {};
+  var dpnlView = 'pnl';
+  var marketOnly100b = false;
+  var openMarket = {};
+  var marketShowAll = {};
   var lastFocus = null;
   var toastTimer = null;
 
@@ -1174,8 +1351,8 @@
           '</button>' +
         '</th>' +
         '<td><div class="dpnl-record-inner">' +
-          '<span class="dpnl-win">' + d.st.wins + '승</span>' +
-          '<span class="dpnl-loss">' + d.st.losses + '패</span>' +
+          '<span class="dpnl-count">총 ' + d.st.count + '회</span>' +
+          '<span class="dpnl-winloss-inline"><span class="dpnl-win">' + d.st.wins + '승</span><span class="dpnl-loss">' + d.st.losses + '패</span></span>' +
           (d.st.flat ? '<span class="dpnl-flat">' + d.st.flat + '본전</span>' : '') +
         '</div></td>' +
         '<td class="dpnl-day-total ' + dpnlPnlClass(d.total) + '">' + esc(fmtSignedNum(d.total)) + '</td>' +
@@ -1183,7 +1360,9 @@
         '<td class="dpnl-rate">' + esc(rateText) + '</td>' +
       '</tr>' +
       '<tr class="dpnl-detail-row" id="dpnl-detail-' + esc(d.date) + '"' + (open ? '' : ' hidden') + '>' +
-        '<td colspan="5">' + dailyPnlDetailHtml(d.items) + '</td>' +
+        '<td colspan="5">' + marketDayBlockHtml(d.date) +
+          '<div class="dpnl-trades-title">📝 내 매매 내역 · ' + d.st.count + '건</div>' +
+          dailyPnlDetailHtml(d.items) + '</td>' +
       '</tr>';
   }
 
@@ -1242,6 +1421,199 @@
     var rows = '';
     for (var k = days.length - 1; k >= 0; k--) rows += dailyPnlRowHtml(days[k]);
     bodyEl.innerHTML = rows;
+  }
+
+  // ---------------------------------------------------------------- render: 강세 섹터·종목
+  function marketData() { return (base && base.marketByDate) ? base.marketByDate : {}; }
+
+  function marketStats(md) {
+    var big = 0, lead = 0, leadText = '';
+    for (var i = 0; i < md.stocks.length; i++) {
+      var s = md.stocks[i];
+      if (s.over100b) big++;
+      if (s.leader) {
+        lead++;
+        if (!leadText) leadText = s.name + ' ' + pctSigned(s.changePct);
+      }
+    }
+    return { big: big, lead: lead, leadText: leadText };
+  }
+
+  function marketSectorChipsHtml(sectors) {
+    var out = '';
+    for (var i = 0; i < sectors.length; i++) out += '<span class="mkt-sector">' + esc(sectors[i]) + '</span>';
+    return out;
+  }
+
+  function marketCountsHtml(md) {
+    var ms = marketStats(md);
+    return '강세 <b>' + md.stocks.length + '</b>종목' +
+      ' · <span class="c-big">🔥 1,000억↑ <b>' + ms.big + '</b>종목</span>' +
+      (ms.lead ? ' · <span class="c-lead">👑 대장 <b>' + ms.lead + '</b></span>' : '');
+  }
+
+  function marketStockHtml(s) {
+    var cls = s.changePct > 0 ? 'up' : (s.changePct < 0 ? 'down' : 'flat');
+    var badges = '';
+    if (s.leader) badges += '<span class="mkt-badge mkt-badge-leader">👑 대장</span>';
+    if (s.over100b) badges += '<span class="mkt-badge mkt-badge-100b">🔥 1,000억↑</span>';
+    var amt = s.amountEok !== null ? '<span class="mkt-amt">' + esc(fmtEok(s.amountEok)) + '</span>' : '';
+    return '<div class="mkt-row' + (s.leader ? ' is-leader' : '') + (s.over100b ? ' is-big' : '') + '">' +
+        '<div class="mkt-main">' +
+          '<span class="mkt-name">' + esc(s.name) + '</span>' +
+          (badges ? '<span class="mkt-badges">' + badges + '</span>' : '') +
+          (s.sector ? '<span class="mkt-sector-tag">' + esc(s.sector) + '</span>' : '') +
+          (s.note ? '<span class="mkt-stock-note">' + esc(s.note) + '</span>' : '') +
+        '</div>' +
+        '<div class="mkt-right">' +
+          '<span class="mkt-chg ' + cls + '">' + esc(pctSigned(s.changePct)) + '</span>' +
+          amt +
+        '</div>' +
+      '</div>';
+  }
+
+  function marketDayBlockHtml(date) {
+    var market = marketData();
+    var md = market[date];
+    if (!md || !md.stocks.length) return '';
+    var limit = 5;
+    var showAll = !!marketShowAll[date];
+    var list = showAll ? md.stocks : md.stocks.slice(0, limit);
+    var rows = '';
+    for (var i = 0; i < list.length; i++) rows += marketStockHtml(list[i]);
+    var html = '<div class="mkt-block">' +
+      '<div class="mkt-head">🔥 당일 강세 섹터 &amp; 주도주</div>' +
+      (md.sectors.length ? '<div class="mkt-sectors">' + marketSectorChipsHtml(md.sectors) + '</div>' : '') +
+      '<div class="mkt-counts">' + marketCountsHtml(md) + '</div>' +
+      '<div class="mkt-rows">' + rows + '</div>';
+    if (md.stocks.length > limit) {
+      html += '<button type="button" class="mkt-more" data-act="toggle-market-all" data-day="' + esc(date) + '">' +
+        (showAll ? '접기 ▴' : '나머지 ' + (md.stocks.length - limit) + '종목 더 보기 ▾') + '</button>';
+    }
+    if (md.note) html += '<p class="mkt-note">' + esc(md.note) + '</p>';
+    return html + '</div>';
+  }
+
+  function topCountEntries(obj, minCount, limit) {
+    var arr = [];
+    for (var k in obj) {
+      if (Object.prototype.hasOwnProperty.call(obj, k)) arr.push([k, obj[k]]);
+    }
+    arr.sort(function (a, b) {
+      if (b[1] !== a[1]) return b[1] - a[1];
+      return a[0] < b[0] ? -1 : (a[0] > b[0] ? 1 : 0);
+    });
+    var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      if (arr[i][1] >= minCount) out.push(arr[i]);
+      if (out.length >= limit) break;
+    }
+    return out;
+  }
+
+  function marketChipsHtml(list, unit, cls) {
+    var html = '';
+    for (var i = 0; i < list.length; i++) {
+      html += '<span class="mkt-chip' + (cls ? ' ' + cls : '') + '">' + esc(list[i][0]) + ' <b>' + list[i][1] + unit + '</b></span>';
+    }
+    return html;
+  }
+
+  function renderMarketView() {
+    var market = marketData();
+    var dates = Object.keys(market).sort().reverse();
+    var cumEl = byId('marketCum');
+    var listEl = byId('marketDayList');
+    var tagEl = byId('marketTag');
+    var filterBtn = byId('marketFilter100b');
+    if (filterBtn) {
+      filterBtn.classList.toggle('active', marketOnly100b);
+      filterBtn.setAttribute('aria-pressed', marketOnly100b ? 'true' : 'false');
+      filterBtn.textContent = marketOnly100b ? '🔥 1,000억↑만 보는 중' : '🔥 1,000억↑만 보기';
+    }
+    if (!dates.length) {
+      cumEl.innerHTML = '';
+      listEl.innerHTML = '<div class="dpnl-empty">아직 강세 섹터·종목 데이터가 없어요</div>';
+      tagEl.textContent = '기록 없음';
+      return;
+    }
+
+    var secDays = {}, bigCount = {}, leaderCount = {};
+    var totalStocks = 0, totalBig = 0, totalLeaders = 0;
+    for (var i = 0; i < dates.length; i++) {
+      var md = market[dates[i]];
+      for (var a = 0; a < md.sectors.length; a++) secDays[md.sectors[a]] = (secDays[md.sectors[a]] || 0) + 1;
+      for (var b = 0; b < md.stocks.length; b++) {
+        var s = md.stocks[b];
+        totalStocks++;
+        if (s.over100b) { bigCount[s.name] = (bigCount[s.name] || 0) + 1; totalBig++; }
+        if (s.leader) { leaderCount[s.name] = (leaderCount[s.name] || 0) + 1; totalLeaders++; }
+      }
+    }
+
+    var secTop = topCountEntries(secDays, 1, 8);
+    var bigTop = topCountEntries(bigCount, 1, 8);
+    var leaderTop = topCountEntries(leaderCount, 1, 9);
+    var cum = '<div class="mkt-cum-title">📈 ' + dates.length + '거래일 누적 — 자주 강했던 섹터·종목</div>' +
+      '<div class="mkt-cum-row"><span class="mkt-cum-label">강세 섹터</span><span class="mkt-chips">' + marketChipsHtml(secTop, '일', 'chip-sector') + '</span></div>' +
+      '<div class="mkt-cum-row"><span class="mkt-cum-label">🔥 1,000억↑</span><span class="mkt-chips">' + marketChipsHtml(bigTop, '회', 'chip-big') + '</span></div>' +
+      (leaderTop.length ? '<div class="mkt-cum-row"><span class="mkt-cum-label">👑 대장</span><span class="mkt-chips">' + marketChipsHtml(leaderTop, '회', 'chip-lead') + '</span></div>' : '');
+    cumEl.innerHTML = cum;
+
+    tagEl.textContent = dates.length + '거래일 · 강세 ' + totalStocks + '종목 · 🔥 1,000억↑ ' + totalBig + '종목 · 👑 대장 ' + totalLeaders + '종목';
+
+    var html = '';
+    for (var d = 0; d < dates.length; d++) {
+      var date = dates[d];
+      var dayMd = market[date];
+      if (!dayMd.stocks.length) continue;
+      if (marketOnly100b && !marketStats(dayMd).big) continue;
+      html += marketDayCardHtml(date, dayMd);
+    }
+    listEl.innerHTML = html || '<div class="dpnl-empty">🔥 1,000억↑ 종목이 있는 날이 없어요</div>';
+  }
+
+  function marketDayCardHtml(date, md) {
+    var ms = marketStats(md);
+    var open = !!openMarket[date] || marketOnly100b;
+    var list = [];
+    for (var i = 0; i < md.stocks.length; i++) {
+      if (!marketOnly100b || md.stocks[i].over100b) list.push(md.stocks[i]);
+    }
+    var rows = '';
+    for (var j = 0; j < list.length; j++) rows += marketStockHtml(list[j]);
+    var meta = marketOnly100b
+      ? '🔥 1,000억↑ ' + ms.big + '종목'
+      : md.stocks.length + '종목 · 🔥 1,000억↑ ' + ms.big + ' · 👑 ' + ms.lead;
+    return '<section class="mkt-card' + (open ? ' open' : '') + '" data-day="' + esc(date) + '">' +
+        '<button type="button" class="mkt-card-head" data-act="toggle-market-day" data-day="' + esc(date) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+          '<span class="mkt-card-date">' + esc(dateLabel(date)) + '</span>' +
+          '<span class="mkt-card-meta">' + meta + '</span>' +
+          '<span class="chev" aria-hidden="true">▾</span>' +
+        '</button>' +
+        '<div class="mkt-card-body">' +
+          (md.sectors.length ? '<div class="mkt-sectors">' + marketSectorChipsHtml(md.sectors) + '</div>' : '') +
+          (ms.leadText ? '<div class="mkt-lead-line">👑 대장 <b>' + esc(ms.leadText) + '</b></div>' : '') +
+          (md.note ? '<p class="mkt-note">' + esc(md.note) + '</p>' : '') +
+          '<div class="mkt-card-rows"' + (open ? '' : ' hidden') + '>' + rows + '</div>' +
+        '</div>' +
+      '</section>';
+  }
+
+  function renderDpnlView() {
+    var isMarket = dpnlView === 'market';
+    var pnlArea = byId('dpnlPnlArea'), marketArea = byId('marketArea');
+    if (pnlArea) pnlArea.hidden = isMarket;
+    if (marketArea) marketArea.hidden = !isMarket;
+    var b1 = byId('dpnlViewPnl'), b2 = byId('dpnlViewMarket');
+    if (b1) {
+      b1.classList.toggle('active', !isMarket);
+      b1.setAttribute('aria-selected', isMarket ? 'false' : 'true');
+    }
+    if (b2) {
+      b2.classList.toggle('active', isMarket);
+      b2.setAttribute('aria-selected', isMarket ? 'true' : 'false');
+    }
   }
 
   // ---------------------------------------------------------------- render: list & daily
@@ -1422,6 +1794,8 @@
     var all = mergedTrades();
     renderDashboard(all);
     renderDailyPnl(all);
+    renderMarketView();
+    renderDpnlView();
     renderList(all);
     renderSyncInfo();
   }
@@ -1430,7 +1804,7 @@
   function baseSignature(b) {
     var sum = 0;
     for (var i = 0; i < b.trades.length; i++) sum += b.trades[i].pnl;
-    return [b.cash, b.updatedAt, b.trades.length, sum].join('|');
+    return [b.cash, b.updatedAt, b.trades.length, sum, Object.keys(b.marketByDate || {}).length].join('|');
   }
 
   function syncBase(manual) {
@@ -2156,12 +2530,33 @@
     });
     on('dailyPnlBody', 'click', function (e) {
       var t = e && e.target;
-      var row = (t && t.closest) ? t.closest('[data-act="toggle-daily-pnl"]') : null;
-      if (!row) return;
-      var day = row.getAttribute('data-day');
+      var el = (t && t.closest) ? t.closest('[data-act]') : null;
+      if (!el) return;
+      var act = el.getAttribute('data-act');
+      var day = el.getAttribute('data-day');
       if (!day) return;
+      if (act === 'toggle-market-all') {
+        marketShowAll[day] = !marketShowAll[day];
+        renderDailyPnl(mergedTrades());
+        return;
+      }
+      if (act !== 'toggle-daily-pnl') return;
       openDailyPnl[day] = !openDailyPnl[day];
       renderDailyPnl(mergedTrades());
+    });
+
+    // daily PnL view toggle (손익 표 / 강세 섹터·종목)
+    on('dpnlViewPnl', 'click', function () { dpnlView = 'pnl'; renderDpnlView(); });
+    on('dpnlViewMarket', 'click', function () { dpnlView = 'market'; renderMarketView(); renderDpnlView(); });
+    on('marketFilter100b', 'click', function () { marketOnly100b = !marketOnly100b; renderMarketView(); });
+    on('marketDayList', 'click', function (e) {
+      var t = e && e.target;
+      var btn = (t && t.closest) ? t.closest('[data-act="toggle-market-day"]') : null;
+      if (!btn) return;
+      var day = btn.getAttribute('data-day');
+      if (!day) return;
+      openMarket[day] = !openMarket[day];
+      renderMarketView();
     });
 
     // delete modal
