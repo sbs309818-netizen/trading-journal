@@ -1975,6 +1975,99 @@
         }
       ],
       "note": "코스피 +0.44%·코스닥 -0.45%. 제논 +198% 상장 첫날, 스페이스X·로봇·보안 강세."
+    },
+    "2026-12-28": {
+      "sectors": [
+        "사이버보안",
+        "AI",
+        "로봇",
+        "희토류·자석"
+      ],
+      "stocks": [
+        {
+          "name": "제논",
+          "sector": "생성형 AI",
+          "changePct": 29.98,
+          "amountEok": 2365,
+          "marketCapEok": 4127,
+          "over100b": true,
+          "leader": true,
+          "note": "상한가 · 키페어 PQC MOU"
+        },
+        {
+          "name": "LS에코에너지",
+          "sector": "희토류·자석",
+          "changePct": 21.78,
+          "amountEok": 1501,
+          "marketCapEok": 16780,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "KH바텍",
+          "sector": "로봇부품",
+          "changePct": 15.12,
+          "amountEok": 1715,
+          "marketCapEok": 4435,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 14.53,
+          "amountEok": 5032,
+          "marketCapEok": 45619,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "다비오",
+          "sector": "공간정보 AI",
+          "changePct": 9.58,
+          "amountEok": 1086,
+          "marketCapEok": 1239,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "인터엑스",
+          "sector": "자율제조 AI",
+          "changePct": 9.44,
+          "amountEok": 1605,
+          "marketCapEok": 1650,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "로보티즈",
+          "sector": "로봇",
+          "changePct": 7.91,
+          "amountEok": 1223,
+          "marketCapEok": 42030,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 4.26,
+          "amountEok": 4751,
+          "marketCapEok": 11150,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 3.47,
+          "amountEok": 1124,
+          "marketCapEok": 7046,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 -2.05%·코스닥 +0.06%. 제논 +29.98% 상한가, 보안·AI·로봇·희토류 강세."
     }
   },
   "marketRule": {
