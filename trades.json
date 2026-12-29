@@ -1,29 +1,29 @@
 {
   "app": "trading-journal-webapp",
   "schema": 1,
-  "title": "단타 매매일지 기본 데이터 (12/14~12/28)",
+  "title": "단타 매매일지 기본 데이터 (12/14~12/29)",
   "source": {
     "type": "pickle-mini-app",
     "miniAppId": "61a2f885-d794-4080-a93f-3aa03b9fbd6b",
     "name": "단타 매매일지",
-    "seen": "vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAcQ",
-    "fetchedAt": "2026-12-28T09:47:45+09:00"
+    "seen": "vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAdg",
+    "fetchedAt": "2026-12-29T09:43:25+09:00"
   },
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "goal": 5000000,
-  "cash": 1918459,
-  "cashUpdatedAt": "2026-12-28",
+  "cash": 1994328,
+  "cashUpdatedAt": "2026-12-29",
   "summary": {
-    "count": 99,
-    "days": 10,
+    "count": 103,
+    "days": 11,
     "firstDate": "2026-12-14",
-    "lastDate": "2026-12-28",
-    "totalPnl": 277157,
-    "wins": 60,
-    "losses": 39,
+    "lastDate": "2026-12-29",
+    "totalPnl": 353026,
+    "wins": 62,
+    "losses": 41,
     "flat": 0,
-    "winRate": 60.6,
-    "buyTotal": 304558300
+    "winRate": 60.2,
+    "buyTotal": 315695110
   },
   "trades": [
     {
@@ -1312,6 +1312,58 @@
       "pnl": -22478,
       "memo": "09:06 윗꼬리 추격 매수 후 곧바로 손절 (-1.00%)",
       "createdAt": 1798418580016
+    },
+    {
+      "id": "20261229_1",
+      "date": "2026-12-29",
+      "name": "LS에코에너지",
+      "sector": "희토류·자석/전력",
+      "buy": 2856000,
+      "buyPrice": 54923,
+      "sellPrice": 56690,
+      "qty": 52,
+      "pnl": 85392,
+      "memo": "전일 종베 30주 + 당일 22주(57,000원) 합산 매도 · 수수료·제세금 6,508원 · +2.99% 익절",
+      "createdAt": 1798504980001
+    },
+    {
+      "id": "20261229_2",
+      "date": "2026-12-29",
+      "name": "인터엑스",
+      "sector": "신규상장/AI·자율제조",
+      "buy": 3127910,
+      "buyPrice": 13310,
+      "sellPrice": 13479,
+      "qty": 235,
+      "pnl": 32440,
+      "memo": "수수료·제세금 7,260원 · +1.04% 익절",
+      "createdAt": 1798504980002
+    },
+    {
+      "id": "20261229_3",
+      "date": "2026-12-29",
+      "name": "KH바텍",
+      "sector": "IT부품/스마트폰",
+      "buy": 2362800,
+      "buyPrice": 19690,
+      "sellPrice": 19620,
+      "qty": 120,
+      "pnl": -13807,
+      "memo": "수수료·제세금 5,407원 · -0.58% 손절",
+      "createdAt": 1798504980003
+    },
+    {
+      "id": "20261229_4",
+      "date": "2026-12-29",
+      "name": "엔키화이트햇",
+      "sector": "사이버보안/AI보안",
+      "buy": 2790100,
+      "buyPrice": 116254,
+      "sellPrice": 115346,
+      "qty": 24,
+      "pnl": -28156,
+      "memo": "수수료·제세금 6,356원 · -1.01% 손절",
+      "createdAt": 1798504980004
     }
   ],
   "marketByDate": {
