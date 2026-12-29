@@ -19,10 +19,13 @@
     "firstDate": "2026-12-14",
     "lastDate": "2026-12-29",
     "totalPnl": 353026,
-    "wins": 62,
-    "losses": 41,
+    "wins": 29,
+    "losses": 21,
     "flat": 0,
-    "winRate": 60.2,
+    "winRate": 58.0,
+    "winCount": 50,
+    "winMinBuy": 2000000,
+    "excluded": 53,
     "buyTotal": 315695110
   },
   "trades": [
