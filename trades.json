@@ -2120,6 +2120,128 @@
         }
       ],
       "note": "코스피 -2.05%·코스닥 +0.06%. 제논 +29.98% 상한가, 보안·AI·로봇·희토류 강세."
+    },
+    "2026-12-29": {
+      "sectors": [
+        "태양광·ESS·전력",
+        "사이버보안",
+        "스페이스X",
+        "AI",
+        "로봇"
+      ],
+      "stocks": [
+        {
+          "name": "제논",
+          "sector": "사이버보안",
+          "changePct": 29.97,
+          "amountEok": 5918,
+          "marketCapEok": 5364,
+          "over100b": true,
+          "leader": true,
+          "note": "상한가 · 키페어 PQC AI 플랫폼 MOU"
+        },
+        {
+          "name": "서진시스템",
+          "sector": "ESS·전력",
+          "changePct": 29.94,
+          "amountEok": 2347,
+          "marketCapEok": 22399,
+          "over100b": true,
+          "leader": false,
+          "note": "상한가 · SK증권 영업이익 4배 전망"
+        },
+        {
+          "name": "HD현대에너지솔루션",
+          "sector": "태양광",
+          "changePct": 27.33,
+          "amountEok": 1092,
+          "marketCapEok": 12477,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "인터엑스",
+          "sector": "자율제조 AI",
+          "changePct": 26.72,
+          "amountEok": 2794,
+          "marketCapEok": 2113,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "데스틴파워",
+          "sector": "AI 전력·ESS",
+          "changePct": 24.12,
+          "amountEok": 2167,
+          "marketCapEok": 1590,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "스피어",
+          "sector": "스페이스X",
+          "changePct": 22.27,
+          "amountEok": 1276,
+          "marketCapEok": 16213,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "OCI홀딩스",
+          "sector": "태양광",
+          "changePct": 17.82,
+          "amountEok": 1153,
+          "marketCapEok": 43422,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "다비오",
+          "sector": "우주·위성 AI",
+          "changePct": 11.66,
+          "amountEok": 1451,
+          "marketCapEok": 1239,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "KH바텍",
+          "sector": "로봇부품",
+          "changePct": 10.78,
+          "amountEok": 2553,
+          "marketCapEok": 4937,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 4.09,
+          "amountEok": 7288,
+          "marketCapEok": 11881,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "아주IB투자",
+          "sector": "스페이스X",
+          "changePct": 3.19,
+          "amountEok": 1346,
+          "marketCapEok": 6263,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엑스게이트",
+          "sector": "사이버보안",
+          "changePct": 2.26,
+          "amountEok": 1665,
+          "marketCapEok": 7935,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 +1.93%·코스닥 +3.27%. 배당락일 반등, 태양광·ESS·스페이스X·보안 강세. 제논·서진시스템 상한가."
     }
   },
   "marketRule": {
