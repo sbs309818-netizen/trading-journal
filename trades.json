@@ -2372,6 +2372,140 @@
         }
       ],
       "note": "코스피 +1.93%·코스닥 +3.27%. 배당락일 반등, 태양광·ESS·스페이스X·보안 강세. 제논·서진시스템 상한가."
+    },
+    "2026-12-30": {
+      "sectors": [
+        "사이버보안",
+        "AI",
+        "태양광·ESS·전력",
+        "스페이스X",
+        "2차전지"
+      ],
+      "stocks": [
+        {
+          "name": "제논",
+          "sector": "사이버보안",
+          "changePct": 29.79,
+          "amountEok": 1069,
+          "marketCapEok": 6962,
+          "over100b": true,
+          "leader": false,
+          "note": "양자보안 · 상한가 직전"
+        },
+        {
+          "name": "한컴위드",
+          "sector": "사이버보안",
+          "changePct": 24.01,
+          "amountEok": 1357,
+          "marketCapEok": 2435,
+          "over100b": true,
+          "leader": false,
+          "note": "보안 최고 상승률"
+        },
+        {
+          "name": "인터엑스",
+          "sector": "자율제조 AI",
+          "changePct": 22.14,
+          "amountEok": 2898,
+          "marketCapEok": 2580,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "페스카로",
+          "sector": "신규상장",
+          "changePct": 21.69,
+          "amountEok": 1511,
+          "marketCapEok": 1523,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "에코프로머티",
+          "sector": "2차전지",
+          "changePct": 18.13,
+          "amountEok": 1092,
+          "marketCapEok": 28078,
+          "over100b": true,
+          "leader": false,
+          "note": "2차전지 전구체 · 수출 환급 폐지·ESS 기대"
+        },
+        {
+          "name": "지니언스",
+          "sector": "사이버보안",
+          "changePct": 17.42,
+          "amountEok": 4785,
+          "marketCapEok": 8644,
+          "over100b": true,
+          "leader": true,
+          "note": "AI 보안 · 거래대금 1위"
+        },
+        {
+          "name": "데스틴파워",
+          "sector": "AI 전력·ESS",
+          "changePct": 10.93,
+          "amountEok": 2800,
+          "marketCapEok": 1718,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "미래에셋벤처투자",
+          "sector": "스페이스X",
+          "changePct": 10.22,
+          "amountEok": 1623,
+          "marketCapEok": 14263,
+          "over100b": true,
+          "leader": false,
+          "note": "SPCX 'Lunar Link' 위성 승인 신청"
+        },
+        {
+          "name": "다비오",
+          "sector": "우주·위성 AI",
+          "changePct": 8.8,
+          "amountEok": 1932,
+          "marketCapEok": 1506,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "서진시스템",
+          "sector": "ESS·전력",
+          "changePct": 7.97,
+          "amountEok": 2100,
+          "marketCapEok": 24215,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "한국정보인증",
+          "sector": "사이버보안",
+          "changePct": 6.07,
+          "amountEok": 1137,
+          "marketCapEok": 4158,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "엔키화이트햇",
+          "sector": "사이버보안",
+          "changePct": 5.39,
+          "amountEok": 4113,
+          "marketCapEok": 12209,
+          "over100b": true,
+          "leader": false
+        },
+        {
+          "name": "안랩",
+          "sector": "사이버보안",
+          "changePct": 0.92,
+          "amountEok": 4719,
+          "marketCapEok": 42615,
+          "over100b": true,
+          "leader": false
+        }
+      ],
+      "note": "코스피 -1.16%·코스닥 +2.27%. 반도체 약세 속 AI 코드 유출 이슈로 보안·2차전지·스페이스X 강세. 지니언스 +17.42% 👑 대장, 제논 상한가 직전."
     }
   },
   "marketRule": {
