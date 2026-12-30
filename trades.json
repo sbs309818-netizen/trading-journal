@@ -6,24 +6,24 @@
     "type": "pickle-mini-app",
     "miniAppId": "61a2f885-d794-4080-a93f-3aa03b9fbd6b",
     "name": "단타 매매일지",
-    "seen": "vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAfw",
-    "fetchedAt": "2026-12-30T09:43:05+09:00"
+    "seen": "vYaL4hdeUQICpPzqgO5-9awEAAAAAAAAAhA",
+    "fetchedAt": "2026-12-30T19:44:04+09:00"
   },
   "updatedAt": "2026-12-30",
   "goal": 5000000,
-  "cash": 2029535,
+  "cash": 2056480,
   "cashUpdatedAt": "2026-12-30",
   "summary": {
-    "count": 111,
+    "count": 113,
     "days": 12,
     "firstDate": "2026-12-14",
     "lastDate": "2026-12-30",
-    "totalPnl": 388233,
-    "wins": 66,
-    "losses": 45,
+    "totalPnl": 415178,
+    "wins": 67,
+    "losses": 46,
     "flat": 0,
-    "winRate": 59.5,
-    "buyTotal": 335185900
+    "winRate": 59.3,
+    "buyTotal": 339576650
   },
   "trades": [
     {
@@ -1468,6 +1468,32 @@
       "pnl": -21854,
       "memo": "박스권 쪼개기 매매 · 수수료·제세금 8,934원 · -0.56% 손절",
       "createdAt": 1798591500008
+    },
+    {
+      "id": "20261230_9",
+      "date": "2026-12-30",
+      "name": "엔키화이트햇",
+      "sector": "사이버보안",
+      "buy": 4266750,
+      "buyPrice": 112283,
+      "sellPrice": 113285,
+      "qty": 38,
+      "pnl": 28112,
+      "memo": "최종 수정 캡처 반영 · 수수료·제세금 약 9,984원 · +0.66% 익절 · 평단·수량 추정(미매도 6주 별도)",
+      "createdAt": 1798591500009
+    },
+    {
+      "id": "20261230_10",
+      "date": "2026-12-30",
+      "name": "한컴위드",
+      "sector": "사이버보안·보안솔루션",
+      "buy": 124000,
+      "buyPrice": 7750,
+      "sellPrice": 7694,
+      "qty": 16,
+      "pnl": -1167,
+      "memo": "최종 수정 캡처 반영 · 수수료·제세금 약 271원 · -0.94% 손절 · 평단·수량 추정",
+      "createdAt": 1798591500010
     }
   ],
   "marketByDate": {
